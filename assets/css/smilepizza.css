@@ -253,3 +253,25 @@
 .ch-diff td:nth-child(2) { color: #d6d6da; }
 .ch-diff td:nth-child(3) { color: var(--dim); }
 .ch-diff td:last-child { color: #fff; font-size: 14px; }
+
+/* CHROMA 콘텐츠 중심 개편 (12.02) */
+.ch-trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 22px; border: 1px solid var(--line); }
+.ch-trio li { padding: 22px 20px; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.ch-trio li + li { border-left: 1px solid var(--line); }
+.ch-trio em { margin-top: 12px; font-style: normal; font-family: var(--ui); font-size: 11px; letter-spacing: 0.18em; color: var(--red2); }
+.ch-trio b { font-size: 18px; color: #fff; }
+.ch-trio span { font-size: 14px; color: var(--mut); line-height: 1.6; }
+@media (max-width: 760px) { .ch-trio { grid-template-columns: 1fr; } .ch-trio li + li { border-left: 0; border-top: 1px solid var(--line); } }
+.ch-feats { display: grid; gap: 44px; }
+.ch-feat { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 28px; align-items: start; }
+.ch-feat figure { margin: 0; }
+.ch-feat img { width: 100%; display: block; border: 1px solid var(--line); }
+.ch-tag { font-family: var(--ui); font-size: 11px; letter-spacing: 0.18em; color: var(--red2); }
+.ch-feat h4 { margin-top: 8px; font-size: 21px; color: #fff; line-height: 1.35; }
+.ch-lead { margin-top: 10px; font-size: 14.5px; line-height: 1.7; color: #c9c9ce; }
+.ch-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 16px; padding-top: 14px; border-top: 1px dashed #2a2b31; }
+.ch-cols em { display: block; font-style: normal; font-family: var(--ui); font-size: 10.5px; letter-spacing: 0.16em; color: #8e8f95; margin-bottom: 6px; }
+.ch-cols li { position: relative; padding: 3px 0 3px 12px; font-size: 13.5px; line-height: 1.55; color: var(--mut); }
+.ch-cols li::before { content: ""; position: absolute; left: 0; top: 11px; width: 4px; height: 4px; background: #6b6c74; }
+@media (max-width: 900px) { .ch-feat { grid-template-columns: 1fr; } }
+@media (max-width: 520px) { .ch-cols { grid-template-columns: 1fr; } }
