@@ -130,7 +130,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 @media (max-width: 860px) { .svc-row { grid-template-columns: 40px 1fr 40px; } .svc-row p, .svc-row .tools { grid-column: 2 / 3; } .svc-row .arr { grid-row: 1; grid-column: 3; } }
 
 /* ═════════════ CORE PROJECTS ═════════════ */
-.work { background: linear-gradient(to bottom, #f4f4f2, #0b0c10 22vh, #0b0c10); padding: 26vh 0 120px; }
+.work { background: #0b0c10; border-top: 1px solid var(--line); padding: 140px 0 120px; }
 .work-head { text-align: center; margin-bottom: 120px; }
 .work-head h2 { font-size: clamp(40px, 5.4vw, 80px); letter-spacing: -0.03em; margin-top: 14px; }
 .work-grid { display: grid; grid-template-columns: 1fr 1fr; column-gap: clamp(24px, 5vw, 90px); }

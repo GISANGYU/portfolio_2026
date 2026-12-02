@@ -4,12 +4,12 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>SMILE PIZZA | 유기상 포트폴리오</title>
-    <meta name="description" content="SMILE PIZZA · 웃음꽃 피자 — Unity 미니게임 2종. 웹에서 바로 플레이하고 게임 로직과 제작 과정을 확인할 수 있습니다." />
+    <meta name="description" content="SMILE PIZZA(웃음꽃 피자). 혼자 만든 Unity 미니게임 2종을 웹에서 바로 해 볼 수 있습니다." />
     <meta name="theme-color" content="#060607" />
     <meta property="og:type" content="article" />
     <meta property="og:title" content="SMILE PIZZA | 유기상 포트폴리오" />
     <meta property="og:description" content="Unity 미니게임 2종 · 웹에서 바로 플레이" />
-    <meta property="og:url" content="https://gisangyu.github.io/portfolio_2026/smilepizza.html" />
+    <meta property="og:url" content="https://gisangyu.com/smilepizza.html" />
     <meta property="og:site_name" content="유기상 포트폴리오" />
     <meta property="og:locale" content="ko_KR" />
     <meta property="og:image" content="https://gisangyu.github.io/portfolio_2026/assets/kv/smilepizza.jpg" />
@@ -19,8 +19,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;500;600;700&family=Poppins:wght@600&display=swap" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-    <link rel="stylesheet" href="assets/css/style.css" />
-    <link rel="stylesheet" href="assets/css/smilepizza.css" />
+    <link rel="stylesheet" href="assets/css/style.css?v=1202c" />
+    <link rel="stylesheet" href="assets/css/smilepizza.css?v=1202c" />
   </head>
   <body class="page-work">
     <a class="skip" href="#main">본문으로 건너뛰기</a>
@@ -37,14 +37,14 @@
         <h2>SMILE PIZZA</h2>
         <p class="ko">웃음꽃 피자 · Unity 미니게임 2종</p>
         <p class="sp-lead">셰프가 되어 떨어지는 재료를 고르는 2D 게임과, 피자 트럭으로 손님이 원하는 피자를 던지는 3D 게임입니다. 기획, 그래픽 소스, 씬 구성, C# 로직, 빌드까지 혼자 만들었습니다.</p>
-        <p class="p-links"><a href="#play">바로 플레이 ↓</a><a href="#behind">비하인드 · 로직 ↓</a><a href="#delivery">배달 게임 영상 ↓</a></p>
+        <p class="p-links"><a href="#play">바로 플레이 ↓</a><a href="#process">제작 프로세스 ↓</a><a href="#behind">비하인드 · 로직 ↓</a><a href="#delivery">배달 게임 영상 ↓</a></p>
       </div>
 
       <!-- ── 플레이 ── -->
       <section class="sp-playwrap" id="play" aria-labelledby="play-h">
         <div class="sp-head">
           <h3 id="play-h"><em>PLAY</em>피자 만들기</h3>
-          <p>Unity 원본 C#의 규칙과 수치를 그대로 옮긴 웹 버전입니다. 오른쪽 패널에서 지금 돌아가는 로직을 함께 볼 수 있습니다.</p>
+          <p>Unity로 만든 원본의 규칙과 수치를 그대로 옮긴 웹 버전입니다. 플레이하는 동안 오른쪽 패널에 점수가 어느 스크립트에서 처리되는지 같이 뜹니다.</p>
         </div>
         <div class="sp-play" data-pizza>
           <div class="sp-cab">
@@ -66,7 +66,7 @@
                 <span data-e="bad" style="top: 82.54%"></span>
                 <button type="button" data-act="restart" class="sp-retry">다시하기</button>
               </div>
-              <button type="button" class="sp-pause" data-act="resume" hidden><b>PAUSED</b>화면 밖으로 나가 멈췄습니다. 누르면 이어서 합니다.</button>
+              <button type="button" class="sp-pause" data-act="resume" hidden><b>PAUSED</b>화면을 벗어나서 잠깐 멈췄습니다. 누르면 이어서 합니다.</button>
             </div>
             <div class="sp-touch" aria-label="터치 조작">
               <button type="button" data-touch="l" aria-label="왼쪽">◀</button>
@@ -96,21 +96,21 @@
               <caption>Spawner.cs · 경과 시간별 난이도</caption>
               <thead><tr><th>구간</th><th>간격</th><th>낙하</th><th>좋은 재료</th></tr></thead>
               <tbody>
-                <tr data-phase="0"><td>0–20s 워밍업</td><td>1.2s</td><td>2.0</td><td>70%</td></tr>
-                <tr data-phase="1"><td>20–40s 가속</td><td>0.9s</td><td>3.0</td><td>50%</td></tr>
-                <tr data-phase="2"><td>40–60s 폭주</td><td>0.6s</td><td>4.0</td><td>40%</td></tr>
+                <tr data-phase="0"><td>0~20s 워밍업</td><td>1.2s</td><td>2.0</td><td>70%</td></tr>
+                <tr data-phase="1"><td>20~40s 가속</td><td>0.9s</td><td>3.0</td><td>50%</td></tr>
+                <tr data-phase="2"><td>40~60s 폭주</td><td>0.6s</td><td>4.0</td><td>40%</td></tr>
               </tbody>
             </table>
-            <p class="sp-logcap">점수 이벤트 · 어느 스크립트가 처리했는지</p>
+            <p class="sp-logcap">점수가 바뀔 때마다 처리한 스크립트</p>
             <ol class="sp-log" data-l="log"></ol>
-            <p class="sp-note">웹 버전에서 더한 것: 터치 버튼, 화면을 벗어나면 일시정지, 충돌 박스 보기. 게임 규칙은 원본과 같습니다.</p>
+            <p class="sp-note">웹으로 옮기면서 터치 버튼, 화면을 벗어나면 멈추는 기능, 충돌 박스 보기를 더했습니다. 게임 규칙은 원본과 같습니다.</p>
           </aside>
         </div>
       </section>
 
       <dl class="p-meta">
         <div><dt>Type</dt><dd>게임</dd></div>
-        <div><dt>Year</dt><dd>2026.04 – 06</dd></div>
+        <div><dt>Year</dt><dd>2026.04~06</dd></div>
         <div><dt>Team</dt><dd>1인</dd></div>
         <div><dt>Role</dt><dd>기획 · 그래픽 소스 · 씬 구성 · C# · 빌드</dd></div>
         <div><dt>Tools</dt><dd>Unity 2D · 3D · C# · Photoshop</dd></div>
@@ -143,7 +143,7 @@
         <h2><em>02</em>Problem</h2>
         <div class="sp-body">
           <p class="sp-big">“다 쏘면 이기는 게임”이 되지 않게 하기</p>
-          <p>갤러그 같은 세로 슈팅은 보이는 대로 쏘는 쪽이 유리합니다. 피자 만들기에서는 매 순간 <b>쏠지 말지</b>를 판단하게 만들고 싶었습니다. 그래서 점수를 한 가지 숫자로만 두고, 행동마다 득실이 다르게 붙도록 정했습니다.</p>
+          <p>갤러그 같은 세로 슈팅은 보이는 대로 쏘는 쪽이 유리합니다. 피자 만들기에서는 매 순간 <b>쏠지 말지</b>를 판단하게 만들고 싶었습니다. 그래서 점수는 하나로 두고, 행동마다 더하고 빼는 값을 다르게 붙였습니다.</p>
           <table class="sp-score">
             <thead><tr><th>상황</th><th>의미</th><th>점수</th><th>처리 위치</th></tr></thead>
             <tbody>
@@ -153,7 +153,7 @@
               <tr><td>좋은 재료를 쏨</td><td>재료 낭비</td><td class="down">−10</td><td><code>Bullet.cs</code></td></tr>
             </tbody>
           </table>
-          <p class="sp-cap">좋은 재료 오발에 −10을 둬서 전부 쏘는 전략이 손해가 되게 했습니다. 재료는 색(밝음/탁함)과 실루엣(둥긂/각짐) 두 가지로 구분해 색만으로 판단하지 않아도 되게 했습니다.</p>
+          <p class="sp-cap">좋은 재료를 잘못 쏘면 10점이 깎이게 해서, 보이는 대로 다 쏘면 오히려 손해가 나게 했습니다. 재료는 색(밝음/탁함)과 모양(둥긂/각짐)이 같이 달라서 색만 보고 고르지 않아도 됩니다.</p>
         </div>
       </section>
 
@@ -171,17 +171,40 @@
         </div>
       </section>
 
-      <!-- ── 04 BEHIND ── -->
+      <!-- ── 04 PROCESS ── -->
+      <section class="cs" id="process">
+        <h2><em>04</em>Process</h2>
+        <div class="sp-body">
+          <p class="sp-big">만들고 나서 바로 확인하기</p>
+          <p>만든 것을 다음 단계로 넘기기 전에 하나씩 확인했고, 그때 확인한 내용을 각 단계 아래 ‘확인’에 적었습니다.</p>
+          <ol class="sp3-flow">
+            <li><svg class="sp3-ic" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5 H30 L37 12 V43 H12 Z M30 5 V12 H37"/><path d="M17 20 H31 M17 26 H31 M17 32 H25"/></g></svg><span class="n">01 · 06.04</span><b>기획</b><p class="mk">규칙 · 점수 · 난이도 · 화면 4종을 기획서로 정리</p><p class="ck">다 쏘면 이기는 구조가 아닌지 점수표로 계산</p></li>
+            <li><svg class="sp3-ic" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="18" y="4" width="12" height="9"/><rect x="4" y="34" width="12" height="9"/><rect x="18" y="34" width="12" height="9"/><rect x="32" y="34" width="12" height="9"/><path d="M24 13 V24 M10 34 V24 H38 V34 M24 24 V34"/></g></svg><span class="n">02 · 06</span><b>설계</b><p class="mk">스크립트를 역할별로 7개로 나눔</p><p class="ck">점수를 더하는 곳이 한 군데뿐인지 확인, 6개로 줄임</p></li>
+            <li><svg class="sp3-ic" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="9" width="38" height="30"/><path d="M5 16 H43"/><path d="M16 24 l-4 4 l4 4 M32 24 l4 4 l-4 4 M26 22 l-4 12"/></g></svg><span class="n">03 · 06</span><b>구현</b><p class="mk">C# 로직을 직접 작성 (NON-AI)</p><p class="ck">직접 플레이하며 등급 기준 · 쿨다운 · 총알 속도 조정</p></li>
+            <li><svg class="sp3-ic" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="8" width="38" height="30"/><circle cx="16" cy="18" r="3.5"/><path d="M5 33 L17 24 L25 30 L32 23 L43 32"/></g></svg><span class="n">04 · 06</span><b>그래픽</b><p class="mk">이미지 생성으로 시안 → Photoshop 정리</p><p class="ck">재료가 색 · 실루엣 두 가지로 구분되는지 확인</p></li>
+            <li><svg class="sp3-ic" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="8" width="38" height="32"/><path d="M5 15 H43"/><circle cx="9.5" cy="11.5" r="1"/><circle cx="13.5" cy="11.5" r="1"/><path d="M20 24 L30 29 L20 34 Z"/></g></svg><span class="n">05 · 11</span><b>웹 이식</b><p class="mk">같은 규칙을 JavaScript로 옮김</p><p class="ck">원본 플레이 영상과 위치 · 크기를 하나씩 비교</p></li>
+          </ol>
+          <h4 class="sp-sub" style="margin-top: 40px">AI를 쓴 곳과 안 쓴 곳</h4>
+          <div class="sp3-ai">
+            <article class="own"><svg class="sp3-ic" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 26 V12 a2.5 2.5 0 0 1 5 0 V24 M20 22 V9 a2.5 2.5 0 0 1 5 0 V23 M25 22 V11 a2.5 2.5 0 0 1 5 0 V24 M30 23 V15 a2.5 2.5 0 0 1 5 0 V30 q0 13 -11 13 q-7 0 -11 -7 L9 28 a2.5 2.5 0 0 1 4 -3 L15 27"/></g></svg><span class="chip nonai">NON-AI</span><h5>직접 만든 것</h5>
+              <p>게임 규칙, 점수 구조, 난이도 수치, C# 스크립트 6개는 AI 코드 도구 없이 직접 설계하고 작성했습니다. 처음부터 손으로 짜 본 경험이 있어서, 지금은 AI가 만든 코드도 직접 읽고 고칩니다.</p></article>
+            <article><svg class="sp3-ic" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M24 5 L27 19 L41 22 L27 25 L24 39 L21 25 L7 22 L21 19 Z"/><path d="M38 6 v6 M35 9 h6"/></g></svg><span class="chip ai">AI 시안</span><h5>AI로 시안 · 음악, 손으로 마무리</h5>
+              <p>캐릭터와 엔딩 패널은 이미지 생성으로 시안을 뽑았습니다. 그대로 쓰지 않고 Photoshop에서 배경을 지우고, 재료 크기를 통일하고, UI 패널 글자 자리를 다시 잡은 뒤 Unity에 넣었습니다. 과정은 B-05 영상에 있습니다. 배경음악 ‘Ukulele Arcade’는 Suno로 만들어 두 게임에 같이 썼습니다.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── 05 BEHIND ── -->
       <section class="sp-behind" id="behind" aria-labelledby="behind-h">
         <div class="sp-bhead">
-          <p class="eyebrow red"><span class="dot"></span>04 · BEHIND</p>
+          <p class="eyebrow red"><span class="dot"></span>05 · BEHIND</p>
           <h3 id="behind-h">로직을 만든 과정</h3>
-          <p>기획서에서 시작해 스크립트를 나누고, 테스트하며 숫자를 고친 기록입니다.</p>
+          <p>기획서에서 시작해 스크립트를 나누고, 직접 플레이하면서 숫자를 고친 기록입니다.</p>
         </div>
 
         <!-- 타임라인 -->
         <ol class="sp-time">
-          <li><time>2026.04 – 05</time><b>피자 배달 (중간)</b><span>3D 주행 · 발사 · 종류 매칭 구현</span></li>
+          <li><time>2026.04~05</time><b>피자 배달 (중간)</b><span>3D 주행 · 발사 · 종류 매칭 구현</span></li>
           <li><time>2026.06.04</time><b>피자 만들기 기획서</b><span>규칙 · 점수 · 난이도 · 스크립트 설계</span></li>
           <li><time>2026.06</time><b>소스 제작 · 씬 조립</b><span>재료 · 캐릭터 · 엔딩 6종 · UI 패널</span></li>
           <li><time>2026.06.11</time><b>빌드 · 제작 영상</b><span>Windows 빌드와 제작 과정 영상</span></li>
@@ -217,7 +240,7 @@
             <article>
               <h5>점수는 한 곳에서만 계산</h5>
               <p>총알과 재료가 부딪히면 두 오브젝트 모두 <code>OnTriggerEnter2D</code>가 불립니다. 양쪽에서 점수를 더하면 한 번 맞혔는데 점수가 두 번 들어갑니다. 격추 점수는 <code>Bullet</code>, 안착 점수는 <code>Ingredient</code>만 처리하도록 나눴습니다.</p>
-<pre><code><i>// Bullet.cs — 격추 점수는 여기서만</i>
+<pre><code><i>// Bullet.cs : 격추 점수는 여기서만</i>
 if (ing.isGood) AddScore(-10);   <i>// 좋은 재료 오발</i>
 else { AddScore(+5); badShot++; } <i>// 나쁜 재료 격추</i>
 Destroy(other.gameObject);
@@ -229,15 +252,15 @@ Destroy(gameObject);</code></pre>
             </article>
             <article>
               <h5>발사 모션 0.1초</h5>
-              <p>Space를 누르면 셰프 스프라이트를 발사 자세로 바꾸고 0.1초 뒤 되돌립니다. 연속으로 쏠 때 이전 복귀 예약이 먼저 실행되지 않도록 <code>CancelInvoke</code>로 지운 뒤 다시 예약합니다.</p>
+              <p>Space를 누르면 셰프 스프라이트를 발사 자세로 바꾸고 0.1초 뒤 되돌립니다. 연달아 쏘면 앞에서 걸어 둔 복귀가 먼저 실행돼 자세가 튀어서, <code>CancelInvoke</code>로 지우고 다시 걸었습니다.</p>
             </article>
             <article>
               <h5>난이도는 시간 구간으로</h5>
               <p><code>GameManager.Elapsed</code>(60 − 남은 시간)를 기준으로 20초마다 생성 간격, 낙하 속도, 좋은 재료 비율을 바꿉니다. 후반으로 갈수록 나쁜 재료가 많아져서 쏴야 할 일이 늘어납니다.</p>
               <div class="sp-curve" aria-hidden="true">
-                <div style="--h: 30%"><b>70%</b><span>0–20s</span></div>
-                <div style="--h: 50%"><b>50%</b><span>20–40s</span></div>
-                <div style="--h: 60%"><b>40%</b><span>40–60s</span></div>
+                <div style="--h: 30%"><b>70%</b><span>0~20s</span></div>
+                <div style="--h: 50%"><b>50%</b><span>20~40s</span></div>
+                <div style="--h: 60%"><b>40%</b><span>40~60s</span></div>
               </div>
               <p class="sp-cap">막대 = 나쁜 재료 비율 · 위 숫자 = 좋은 재료 비율</p>
             </article>
@@ -252,8 +275,8 @@ Destroy(gameObject);</code></pre>
             <thead><tr><th>항목</th><th>기획서</th><th>구현</th><th>메모</th></tr></thead>
             <tbody>
               <tr><td>등급 기준</td><td>A+ 400 · A 300 · B 200 · C 120 · D 50</td><td>A+ 480 · A 380 · B 280 · C 180 · D 80</td><td>기획서에 “플레이테스트 후 평균 = C, 잘하면 A가 되도록 조정”이라고 적어 둔 대로 기준을 올림</td></tr>
-              <tr><td>발사 쿨다운</td><td>0.2–0.3초</td><td>0.25초</td><td>범위 안에서 값 하나로 고정. 좋은 재료 오발 감점과 함께 신중하게 쏘도록 유도</td></tr>
-              <tr><td>총알 속도</td><td>—</td><td>스크립트 기본 12 → 프리팹 8</td><td>인스펙터에서 프리팹 값으로 조정</td></tr>
+              <tr><td>발사 쿨다운</td><td>0.2~0.3초</td><td>0.25초</td><td>범위 안에서 0.25초로 정함. 좋은 재료 오발 감점이랑 같이 걸려서 아무 때나 못 쏘게 됨</td></tr>
+              <tr><td>총알 속도</td><td>정하지 않음</td><td>스크립트 기본 12 → 프리팹 8</td><td>인스펙터에서 프리팹 값으로 조정</td></tr>
               <tr><td>도마 판정</td><td><code>CuttingBoard</code> 스크립트</td><td><code>Board</code> 태그</td><td>판정할 일이 하나뿐이라 스크립트를 늘리지 않음</td></tr>
               <tr><td>재료 종류</td><td>좋은 7 · 나쁜 7</td><td>좋은 6 · 나쁜 4</td><td>파인애플과 선택 항목으로 둔 나쁜 재료(벌레 · 압정 · 비누 · 신발)는 넣지 않음</td></tr>
             </tbody>
@@ -266,7 +289,7 @@ Destroy(gameObject);</code></pre>
           <div class="sp-notes">
             <article>
               <h5>길 밖으로 못 나가게</h5>
-              <p>이동 전 위치를 저장하고, 이동 후 <code>Physics.OverlapSphere</code>로 <code>Road</code> 트리거 안인지 확인합니다. 밖이면 저장한 위치로 되돌립니다. 도로 영역 트리거 하나로 이동 범위를 정합니다.</p>
+              <p>움직이기 전 위치를 저장해 두고, 움직인 뒤 <code>Physics.OverlapSphere</code>로 <code>Road</code> 트리거 안에 있는지 확인합니다. 밖이면 저장해 둔 위치로 되돌립니다. 도로 트리거 하나만으로 이동 범위가 정해집니다.</p>
             </article>
             <article>
               <h5>건물에 맞으면 반사</h5>
@@ -294,9 +317,9 @@ Destroy(gameObject);</code></pre>
         </div>
       </section>
 
-      <!-- ── 05 RESULT ── -->
+      <!-- ── 06 RESULT ── -->
       <section class="cs">
-        <h2><em>05</em>Result</h2>
+        <h2><em>06</em>Result</h2>
         <div class="sp-body">
           <h4 class="sp-sub">엔딩 6종</h4>
           <p>60초가 끝나면 점수에 맞는 피자 이미지가 엔딩 패널에 들어가고, 빈칸에 점수 · 토핑 성공 · 막은 재료 수가 채워집니다.</p>
@@ -313,27 +336,27 @@ Destroy(gameObject);</code></pre>
         </div>
       </section>
 
-      <!-- ── 06 REVIEW ── -->
+      <!-- ── 07 REVIEW ── -->
       <section class="cs">
-        <h2><em>06</em>Review</h2>
+        <h2><em>07</em>Review</h2>
         <div class="sp-body">
           <dl>
             <dt>배운 점</dt>
-            <dd>충돌 한 번에 양쪽 스크립트가 모두 반응하기 때문에, 결과를 처리할 쪽을 먼저 정하고 스크립트를 나눴습니다.</dd>
-            <dt>다시 만든다면</dt>
-            <dd>기획서에 있던 일시정지(P · Esc)를 넣고, 도마 위 피자에 받은 재료가 실제로 쌓이게 해서 점수 대신 피자 모양으로 결과가 보이게 하고 싶습니다.</dd>
+            <dd>충돌 한 번에 스크립트 두 개가 같이 반응한다는 걸 직접 겪고 나서, 결과를 어느 쪽이 처리할지부터 정하고 스크립트를 나누게 됐습니다.</dd>
+            <dt>아쉬운 점</dt>
+            <dd>기획서에 있던 일시정지(P · Esc)는 넣지 못했고, 받은 재료가 도마 위 피자에 실제로 쌓이는 연출도 빠졌습니다. 다음에는 점수 숫자 대신 완성된 피자 모양으로 결과가 보이게 만들어 보고 싶습니다.</dd>
             <dt>웹으로 옮기며</dt>
-            <dd>Unity 월드 좌표(카메라 y=1, 시야 60°)를 그대로 픽셀로 환산해서 원본과 같은 크기 · 속도로 움직이게 했습니다.</dd>
+            <dd>Unity 월드 좌표를 그대로 픽셀로 환산하고 원본 플레이 영상과 위치를 하나씩 맞춰서, 원본과 같은 크기와 속도로 움직이게 했습니다.</dd>
           </dl>
         </div>
       </section>
 
-      <nav class="p-nav" aria-label="다른 프로젝트"><a href="project.html?id=snooze-limen"><small>PREV</small>LIMEN</a><a href="project.html?id=chroma" style="text-align: right"><small>NEXT</small>CHROMA</a></nav>
+      <nav class="p-nav" aria-label="다른 프로젝트"><a href="limen.html"><small>PREV</small>LIMEN</a><a href="project.html?id=chroma" style="text-align: right"><small>NEXT</small>CHROMA</a></nav>
     </main>
 
     <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
-    <script src="assets/js/data.js"></script>
-    <script src="assets/js/main.js"></script>
+    <script src="assets/js/data.js?v=1202c"></script>
+    <script src="assets/js/main.js?v=1202c"></script>
     <script src="assets/work/smilepizza/game.js"></script>
     <script>
       /* 과정 영상: 화면에 들어오면 재생 */

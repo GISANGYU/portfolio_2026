@@ -174,9 +174,9 @@ window.PROJECTS = [
     period: "2026.07 – 11 · 전시 2026.11.20 – 22",
     team: "7인 팀 (SNOOZE)",
     role: "F01 개미 폭포 · F06 휴먼씬 개발, 키넥트 2대 합치기, Unity → Unreal 전환, NDI 출력",
-    stack: ["Unreal Engine 5", "C++", "Unity", "C#", "Kinect v2", "NDI", "MadMapper"],
+    stack: ["Unreal Engine 5", "C++", "Unity", "C#", "Kinect v2", "MadMapper"],
     tags: ["UNREAL", "KINECT V2", "PROJECTION"],
-    summary: "키넥트 2대와 Unreal Engine으로 만든 4면 실시간 인터랙션 전시 — 관객의 몸 모양대로 갈라지는 개미 폭포, 관객을 따라 걷고 몸짓을 따라 하는 군중",
+    summary: "관객이 움직이면 벽 세 면과 바닥이 함께 반응하는 SNOOZE 졸업 전시. 키넥트 두 대로 관객을 잡아 개미 폭포는 몸 둘레로 갈라지고, 빛으로 된 군중은 관객을 따라 걷습니다",
     problem: "",
     interaction: "관객 위치·손짓 감지 → 바닥·벽 입자 반응 (손이 벽 1m 안일 때 해당 벽 입자가 비켜났다가 복귀)",
     url: "",
@@ -598,8 +598,8 @@ window.CORE = ["snooze-limen", "smilepizza", "chroma", "weatherup"]; // 매체�
 
 /* 역량 (메인 목록 + skills.html) — 매체별로 할 수 있는 일, 도구, 관련 작업 */
 window.CAPS = [
-  { id: "installation", ko: "인터랙티브 전시", en: "INSTALLATION", desc: "관객의 손짓에 공간 전체가 반응하는 전시를 만듭니다.", tools: ["Unreal Engine", "Unity", "Kinect v2", "NDI", "MadMapper", "C++", "C#"], projects: ["snooze-limen"],
-    points: ["키넥트 2대 → 합치기 · 보정 → Unreal 장면 → NDI · MadMapper 4면 출력까지 한 흐름으로 구성", "사용자 테스트로 관객이 알아채는 반응 위치를 찾아 정면 벽의 몸 모양 반응으로 설계"] },
+  { id: "installation", ko: "인터랙티브 전시", en: "INSTALLATION", desc: "관객의 손짓에 공간 전체가 반응하는 전시를 만듭니다.", tools: ["Unreal Engine", "Unity", "Kinect v2", "MadMapper", "C++", "C#"], projects: ["snooze-limen"],
+    points: ["키넥트 두 대 입력부터 Unreal 장면, MadMapper 4면 출력까지 직접 연결", "사용자 테스트로 관객이 알아채는 반응 위치를 찾아 정면 벽의 몸 모양 반응으로 설계"] },
   { id: "game", ko: "게임", en: "GAME", desc: "기획부터 그래픽, 빌드까지 게임을 직접 만듭니다.", tools: ["Unity", "C#", "p5.js", "Photoshop"], projects: ["smilepizza", "windup-town", "filtered", "light-of-memory"],
     points: ["기획 · 그래픽 소스 · 씬 구성 · 빌드까지 1인 제작", "같은 게임을 p5.js와 순수 JavaScript로 각각 구현해 비교"] },
   { id: "web", ko: "인터랙티브 웹", en: "INTERACTIVE WEB", desc: "스크롤 · 드래그 · 물리 반응으로 웹을 연출합니다.", tools: ["JavaScript", "GSAP", "Matter.js", "HTML · CSS"], projects: ["chroma", "inside-gisang", "limen-site", "filtered"],
