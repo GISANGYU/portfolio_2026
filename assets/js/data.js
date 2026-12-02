@@ -41,6 +41,7 @@ window.PROJECTS = [
   /* ── 01~04 대표작 ───────────────────────────────────────── */
   {
     id: "chroma",
+    page: "chroma.html",
     kv: "assets/kv/chroma.jpg",
     title: "CHROMA",
     titleKo: "컬러 트렌드 브랜드 웹",

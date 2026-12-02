@@ -232,3 +232,24 @@
 .sp3-flow .n { margin-top: 10px; }
 .sp3-flow li + li::before { top: 28px; }
 .sp3-ai .chip { margin-top: 12px; }
+
+/* ── CHROMA 상세 (12.02) ── */
+.ch-hero { margin: 36px 0 0; border: 1px solid var(--line); overflow: hidden; }
+.ch-hero img { width: 100%; display: block; aspect-ratio: 16 / 8; object-fit: cover; }
+.ch-pages { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 18px; }
+.ch-page { margin: 0; min-width: 0; }
+.ch-page img { width: 100%; display: block; border: 1px solid var(--line); }
+.ch-page figcaption { margin-top: 10px; font-size: 14px; color: var(--mut); line-height: 1.6; }
+.ch-page em { font-style: normal; font-family: var(--ui); font-size: 11px; letter-spacing: 0.16em; color: var(--red2); margin-right: 8px; }
+.ch-page b { color: #fff; margin-right: 8px; }
+@media (max-width: 760px) { .ch-pages { grid-template-columns: 1fr; } }
+.ch-nums { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border: 1px solid var(--line); margin-top: 16px; }
+.ch-nums div { padding: 20px 18px; min-width: 0; }
+.ch-nums div + div { border-left: 1px solid var(--line); }
+.ch-nums b { display: block; font-family: var(--ui); font-size: clamp(20px, 2vw, 28px); font-weight: 700; color: #fff; letter-spacing: -0.01em; }
+.ch-nums small { font-size: 13px; color: var(--mut); margin-left: 3px; font-weight: 500; }
+.ch-nums span { display: block; margin-top: 6px; font-size: 13px; color: var(--mut); }
+@media (max-width: 860px) { .ch-nums { grid-template-columns: 1fr 1fr; } .ch-nums div:nth-child(3) { border-left: 0; } .ch-nums div:nth-child(n+3) { border-top: 1px solid var(--line); } }
+.ch-diff td:nth-child(2) { color: #d6d6da; }
+.ch-diff td:nth-child(3) { color: var(--dim); }
+.ch-diff td:last-child { color: #fff; font-size: 14px; }
