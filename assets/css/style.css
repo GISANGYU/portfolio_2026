@@ -449,3 +449,40 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
   .wcard { opacity: 1; transform: none; }
 }
+
+/* ═════════════ HERO · IDEA → ANY MEDIA (12.02 랜딩 개선) ═════════════ */
+.hx .circuit { opacity: 0.55; }
+.hx-cv { position: absolute; inset: 0; z-index: 1; touch-action: pan-y; }
+.hx-copy { position: absolute; z-index: 2; left: var(--gut); top: 50%; transform: translateY(-46%); width: min(36vw, 520px); pointer-events: none; }
+.hx-copy > * { pointer-events: auto; }
+.hx-title { margin-top: 22px; font-family: var(--kr); font-weight: 800; font-size: clamp(38px, 4.6vw, 76px); line-height: 1.12; letter-spacing: -0.04em; color: var(--white); }
+.hx-title em { font-style: normal; color: var(--red2); }
+.hx-lead { margin-top: 22px; font-size: clamp(15px, 1.15vw, 18px); line-height: 1.65; color: var(--mut); max-width: 30em; }
+.hx-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 34px; }
+.hx-tab { position: relative; overflow: hidden; display: inline-flex; align-items: center; gap: 8px; padding: 9px 14px 10px; border-radius: 999px;
+  border: 1px solid #2a2b31; background: rgba(12, 13, 16, 0.7); font-size: 14px; font-weight: 600; color: var(--mut); transition: color 0.25s, border-color 0.25s; }
+.hx-tab .n { font-family: var(--ui); font-size: 11px; letter-spacing: 0.12em; color: var(--dim); }
+.hx-tab:hover { color: var(--fg); border-color: #45464d; }
+.hx-tab.on { color: var(--fg); border-color: var(--red); }
+.hx-tab.on .n { color: var(--red2); }
+.hx-tab .bar { position: absolute; left: 0; bottom: 0; height: 2px; width: 100%; background: var(--red); transform-origin: left; transform: scaleX(0); }
+.hx-tab.on .bar { animation: hxbar var(--dur, 4600ms) linear forwards; }
+.hx.hold .hx-tab.on .bar { animation-play-state: paused; }
+@keyframes hxbar { to { transform: scaleX(1); } }
+.hx-cap { display: block; margin-top: 26px; padding-left: 16px; border-left: 2px solid var(--red); min-height: 92px; }
+.hx-cap .k { display: block; font-family: var(--ui); font-size: 12px; font-weight: 600; letter-spacing: 0.22em; color: var(--mut); }
+.hx-cap b { display: block; margin-top: 6px; font-family: var(--pj); font-size: clamp(20px, 1.8vw, 28px); font-weight: 600; color: var(--white); letter-spacing: -0.01em; }
+.hx-cap .d { display: block; margin-top: 4px; font-size: 14px; color: var(--mut); line-height: 1.5; }
+.hx-cap .go { display: inline-block; margin-top: 8px; font-size: 13px; font-weight: 700; color: var(--red2); }
+.hx-cap[href]:hover b { color: var(--red2); }
+.hx-side { position: absolute; z-index: 2; right: var(--gut); bottom: 34px; }
+@media (max-width: 859px) {
+  .hx { height: auto; min-height: 100svh; padding: calc(136px + 75vw) var(--gut) 56px; }
+  .hx .hero-meta { display: none; }
+  .hx-copy { position: relative; left: auto; top: auto; transform: none; width: auto; }
+  .hx .hero-meta { top: 92px; }
+  .hx .hero-meta .eyebrow:last-child { display: none; }
+  .hx-side { display: none; }
+  .hx-tab { font-size: 13px; padding: 8px 12px 9px; }
+}
+@media (prefers-reduced-motion: reduce) { .hx-tab.on .bar { animation: none; transform: scaleX(1); } }

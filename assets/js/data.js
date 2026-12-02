@@ -3,7 +3,9 @@
    기준: CREATIVE_DEVELOPER_PORTFOLIO_STANDARD.md
    - 확인한 사실만 적는다. 모르는 칸은 "" 또는 [] 로 비워 둔다 (화면에 빈칸으로 표시)
    - status: 운영 | 배포 | 로컬 실행 | 보관 | 진행 중 | 미확인
-   - ai: AI 도구가 작성·보조한 범위 (해당 시)
+   - ai: AI 도구가 작성·보조한 범위 (해당 시) → AI 협업 태그
+   - nonAi: AI 코드 도구 없이 직접 설계·구현한 범위 → NON-AI 태그
+   - loop: 상세 상단에 썸네일 대신 자동 재생할 루프 영상
    - CORE: "코어 프로젝트" 8개 순서. kv = 코어용 키 비주얼 썸네일, thumb = 화면 캡처
    - hide: true 인 항목은 목록에 표시하지 않음
    ───────────────────────────────────────────────────────────── */
@@ -306,6 +308,7 @@ window.PROJECTS = [
     status: "웹 플레이",
     thumb: "assets/thumbs/smilepizza.jpg",
     ai: "",
+    nonAi: "게임 규칙 · C# 스크립트 설계와 구현을 AI 코드 도구 없이 직접 작성",
     case: { flow: "타이틀 → 게임 선택 → 플레이(점수 · 타이머) → 점수별 엔딩", structure: "게임별 씬 · 스포너 · 점수/타이머 UI · 엔딩 씬", why: "Photoshop으로 캐릭터·배경·UI 소스를 직접 만들고 Unity 2D로 조립" },
   },
   {
