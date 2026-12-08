@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>MY DEPTH | 유기상 포트폴리오</title>
+    <meta name="description" content="나의 깊이 · 스크롤하면 잠수부가 바다로 내려가며 저를 소개하는 3D 웹. 제작 과정, AI 분업, Tripo 모델 생성, 리깅과 최적화 기록을 볼 수 있습니다." />
+    <meta name="theme-color" content="#060607" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="MY DEPTH | 유기상 포트폴리오" />
+    <meta property="og:description" content="스크롤로 잠수하는 3D 자기소개 웹 · 제작 과정과 AI 분업 기록" />
+    <meta property="og:url" content="https://gisangyu.github.io/portfolio_2026/my-depth/" />
+    <meta property="og:site_name" content="유기상 포트폴리오" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta property="og:image" content="https://gisangyu.github.io/portfolio_2026/assets/thumbs/my-depth.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpolygon points='16,2 29,9 29,23 16,30 3,23 3,9' fill='%23e5232b'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;500;600;700&family=Poppins:wght@600&display=swap" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+    <link rel="stylesheet" href="../assets/css/style.css?v=1209" />
+    <link rel="stylesheet" href="../assets/css/smilepizza.css?v=1209" />
+    <link rel="stylesheet" href="assets/md.css?v=1209" />
+  </head>
+  <body class="page-work">
+    <a class="skip" href="#main">본문으로 건너뛰기</a>
+    <header class="hd">
+      <h1 class="hd-h1"><a class="hd-logo" href="../" aria-label="유기상 포트폴리오 홈"><span class="mark" aria-hidden="true"><i></i></span>유기상 <small>YU GISANG</small></a></h1>
+      <nav class="hd-nav" aria-label="주요 메뉴"><a href="../about.html">소개</a><a href="../skills.html">역량</a><a href="../projects.html" aria-current="page">프로젝트</a><a href="../resume.html">이력</a></nav>
+      <a class="hd-cta" href="mailto:yu2647@gmail.com">연락하기 →</a>
+    </header>
+
+    <main id="main" class="wrap page sp md">
+      <!-- ── 상단 ── -->
+      <div class="p-top sp-top">
+        <p class="eyebrow red"><span class="dot"></span>INTERACTIVE WEB · 3D · AI WORKFLOW</p>
+        <h2>MY DEPTH</h2>
+        <p class="ko">나의 깊이 · 스크롤로 잠수하는 3D 자기소개 웹</p>
+        <p class="sp-lead">처음 만난 사람에게는 이름부터 말하고, 가까워질수록 하는 일과 고민을 이야기하게 됩니다. 그 순서를 바다의 수심으로 옮겼습니다. 스크롤하면 잠수부가 내려가며 제가 쓰는 도구, 해 온 작업, 평소 잘 꺼내지 않는 감정을 차례로 보여 주고, 4,000m 해저의 병 속 편지를 읽은 뒤 다시 수면으로 올라옵니다.</p>
+        <p class="p-links"><a href="https://gisangyu.github.io/my-depth/prototype/" target="_blank" rel="noopener">웹 체험하기 ↗</a><a href="#film">제작 과정 영상 ↓</a><a href="#team">AI 분업 구조 ↓</a><a href="#tripo">Tripo 모델 생성 ↓</a><a href="#compare">전후 비교 ↓</a></p>
+      </div>
+
+      <!-- ── 히어로 영상 ── -->
+      <section class="md-hero" aria-label="완성 웹 화면">
+        <video src="assets/vid/hero.mp4" poster="assets/vid/hero.jpg" muted loop playsinline autoplay preload="metadata"></video>
+        <ol class="md-depthbar" aria-hidden="true">
+          <li>0m 섬</li><li>0~200m 도구</li><li>200~1,000m 작업</li><li>1,000m~ 감정</li><li>4,000m 편지</li><li>다시 수면</li>
+        </ol>
+        <p class="md-cap">완성 웹을 그대로 녹화했습니다. 섬에서 입수, CHROMA 상자, SmilePizza 오락기, 초롱아귀, 해저 편지, 수면 복귀 순서입니다.</p>
+      </section>
+
+      <dl class="p-meta">
+        <div><dt>Type</dt><dd>인터랙티브 웹 · 3D</dd></div>
+        <div><dt>Year</dt><dd>2026.10~12</dd></div>
+        <div><dt>Team</dt><dd>1인 + AI 2팀</dd></div>
+        <div><dt>Role</dt><dd>기획 · 디렉팅 · 디자인 결정 · 검수</dd></div>
+        <div><dt>Tools</dt><dd>Three.js · SVG · JavaScript · Blender · Tripo · Claude Code · Codex</dd></div>
+      </dl>
+
+      <!-- ── 01 OVERVIEW ── -->
+      <section class="cs">
+        <h2><em>01</em>Overview</h2>
+        <div class="sp-body">
+          <p class="sp-big">소개할 순서를 수심으로 만들기</p>
+          <p>수면 가까이에서는 이름과 도구를 바로 볼 수 있습니다. 깊이 들어갈수록 보는 사람이 직접 눌러 열고, 램프를 비춰 찾아야 이야기가 나옵니다. 가까워지는 속도를 스크롤로, 꺼내기 어려운 정도를 빛의 양으로 정했습니다.</p>
+          <ol class="md-zones">
+            <li style="--z: #3a93bd"><b>0m</b><span>섬</span><small>해 질 녘 부두에서 잠수부가 손을 흔들고, 스크롤하면 뛰어듭니다.</small></li>
+            <li style="--z: #1a6292"><b>0~200m</b><span>도구</span><small>주황 물고기에 마우스를 올리면 제가 쓰는 도구와 쓴 곳이 나옵니다.</small></li>
+            <li style="--z: #123c62"><b>200~1,000m</b><span>작업</span><small>절벽에 가라앉은 유물 6개가 지난 작업입니다. 누르면 열리고 체험 영상과 링크가 뜹니다.</small></li>
+            <li style="--z: #041022"><b>1,000m~</b><span>감정</span><small>빛이 없는 구간입니다. 램프로 비춰야 감정 생물 5종과 이름표가 보입니다.</small></li>
+            <li style="--z: #000206"><b>4,000m</b><span>편지</span><small>빛나는 병을 열면 손글씨 편지가 한 줄씩 써집니다.</small></li>
+          </ol>
+          <div class="md-two">
+            <figure><img src="assets/img/section.webp" alt="세계관 단면도: 섬 아래로 수심별 구간이 나뉜 그림" loading="lazy" /><figcaption>기획 단계에서 그린 세계관 단면도</figcaption></figure>
+            <figure><img src="assets/img/storyboard.webp" alt="스토리보드 6컷: 섬, 입수, 도구, 유물, 심해, 편지" loading="lazy" /><figcaption>스토리보드 6컷. 무드 참고용 이미지는 이미지 생성 도구로 만들고 장면 순서는 직접 정했습니다.</figcaption></figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── 02 INTERACTION ── -->
+      <section class="cs">
+        <h2><em>02</em>Interaction</h2>
+        <div class="sp-body">
+          <p>스크롤 값 하나를 수심(m)으로 바꾸고, 그 값으로 잠수부 위치, 카메라, 물 색, SVG 깊이 미터를 함께 움직입니다. 깊을수록 m를 압축해서 구간마다 스크롤 길이가 비슷하게 느껴지게 했습니다.</p>
+          <div class="md-clips">
+            <figure><video src="assets/vid/web_intro.mp4" poster="assets/vid/web_intro.jpg" muted loop playsinline preload="none" data-auto></video><figcaption><b>입수와 인사</b>점프, 물보라, 수면 아래로 전환된 뒤 SVG 글자 외곽선을 그리고 색을 채웁니다. 오른쪽 미터 눈금도 같은 스크롤 값으로 움직입니다.</figcaption></figure>
+            <figure><video src="assets/vid/web_relic_chroma.mp4" poster="assets/vid/web_relic_chroma.jpg" muted loop playsinline preload="none" data-auto></video><figcaption><b>작업 유물 열기</b>상자를 누르면 경첩 액션으로 뚜껑이 열리고 CHROMA 로고가 올라옵니다. 카메라가 다가가고 반대편에 체험 영상 카드가 뜹니다.</figcaption></figure>
+            <figure><video src="assets/vid/web_relic_arcade.mp4" poster="assets/vid/web_relic_arcade.jpg" muted loop playsinline preload="none" data-auto></video><figcaption><b>오락기 화면</b>평소엔 꺼져 있다가 마우스를 올리면 SmilePizza 플레이 영상이 기울어진 화면 홈에 맞춰 켜집니다.</figcaption></figure>
+            <figure><video src="assets/vid/web_deep_jelly.mp4" poster="assets/vid/web_deep_jelly.jpg" muted loop playsinline preload="none" data-auto></video><figcaption><b>램프로 찾기</b>1,000m 아래는 램프 빛 안에 들어온 생물만 보입니다. 누르면 통통 튀며 한 바퀴 돌고, 손글씨 이름표가 뜹니다.</figcaption></figure>
+            <figure><video src="assets/vid/web_deep_angler.mp4" poster="assets/vid/web_deep_angler.jpg" muted loop playsinline preload="none" data-auto></video><figcaption><b>화면이 깨지는 아귀</b>“말 못 한 말” 아귀를 누르면 화면으로 돌진합니다. 카메라 앞 유리판을 코드로 조각내 물속 저항을 받으며 가라앉게 했습니다.</figcaption></figure>
+            <figure><video src="assets/vid/web_letter.mp4" poster="assets/vid/web_letter.jpg" muted loop playsinline preload="none" data-auto></video><figcaption><b>해저 편지</b>병을 열면 SVG 마스크 폭을 늘려 글자가 한 줄씩 드러나고, 펜촉이 쓰는 위치를 따라갑니다.</figcaption></figure>
+          </div>
+          <figure class="md-wide"><video src="assets/vid/web_ascend.mp4" poster="assets/vid/web_ascend.jpg" muted loop playsinline preload="none" data-auto></video><figcaption><b>다시 수면으로</b>버튼을 누르면 스크롤이 6초에 걸쳐 0으로 돌아가고, 잠수부는 조금 늦게 따라 올라와 섬 옆 수면에서 인사합니다.</figcaption></figure>
+        </div>
+      </section>
+
+      <!-- ── 03 MY ROLE ── -->
+      <section class="cs">
+        <h2><em>03</em>My Role</h2>
+        <div class="sp-body">
+          <ol class="sp-role">
+            <li><b>기획</b><span>“처음 보는 사람에게 나를 소개하는 순서”를 수심으로 옮기는 세계관과 구간별 내용(도구 · 작업 · 감정 · 편지)을 정함</span></li>
+            <li><b>디렉팅</b><span>AI 두 팀으로 나누고 팀끼리 만나는 지점을 납품 규격 하나로 정함. 짧은 명령으로 지시서를 읽게 하는 체계를 만듦</span></li>
+            <li><b>디자인 결정</b><span>첫 3D 잠수부를 반려하고 2D 비율 시트 3안 중 B안을 고름. Tripo 모델을 고치지 않고 그대로 쓰기로 결정</span></li>
+            <li><b>승인</b><span>Tripo 생성 전 컨셉 이미지와 크레딧 견적을 보고 승인. 리깅은 포즈 렌더를 보고 승인</span></li>
+            <li><b>검수</b><span>직접 웹을 내려가며 검은 면 번쩍임, 무릎 패드 늘어남, 옆구리 찢어짐 같은 문제를 찾아 수정 지시</span></li>
+            <li><b>AI 담당</b><span>Claude Code: 웹 구현 · 최적화 · 통합 · 지시서 / Codex: 컨셉 이미지 · 리깅 · 브레이크다운 렌더 / Tripo: 이미지에서 3D 모델 생성</span></li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ── 04 BEHIND ── -->
+      <section class="sp-behind" id="behind" aria-labelledby="behind-h">
+        <div class="sp-bhead">
+          <p class="eyebrow red"><span class="dot"></span>04 · BEHIND</p>
+          <h3 id="behind-h">중간 프로토타입에서 3D 웹 완성까지</h3>
+          <p>기본 도형으로 만든 중간 결과물을 기말에 Blender · Tripo 모델로 바꾸고, 버퍼링을 줄인 과정입니다.</p>
+        </div>
+
+        <ol class="sp-time md-time">
+          <li><time>10.20</time><b>B안 「나의 깊이」 결정</b><span>나 = 바다, 스크롤 = 잠수. 무드 이미지 30장</span></li>
+          <li><time>10.21</time><b>프로토타입 v1~v3</b><span>로우폴리 → 반사 수면 · 하늘 → 0~4,000m 전 구간</span></li>
+          <li><time>12.07</time><b>분석 · 분업</b><span>깊이별 draw call 측정, 최적화, 두 팀 업무분담</span></li>
+          <li><time>12.08</time><b>잠수부 다시 디자인</b><span>첫 3D 반려 → 2D 시트 → Tripo 모델 → 리깅</span></li>
+          <li><time>12.08</time><b>Tripo 오브젝트 39회</b><span>유물 · 생물 · 병 · 섬 · 해저를 견적 승인 후 생성</span></li>
+          <li><time>12.09</time><b>통합 · 검수</b><span>옆구리 수정, 리깅 4종 반영, 아귀 유리 깨짐, 최종 배포</span></li>
+        </ol>
+
+        <!-- FILM -->
+        <div class="sp-block" id="film">
+          <div class="sp-bt"><span>FILM</span><h4>3D 제작 과정 · 2분 33초</h4></div>
+          <p class="sp-bd">Tripo로 만든 모델 22개를 Blender에서 모델링 → 텍스처 → 셰이더 → 리깅 → 라이팅 → 발광 → 합성 순서로 쌓아 올리는 영상입니다. 리깅한 생물 4종은 마지막에 실제 반복 동작을 재생합니다.</p>
+          <div class="md-film"><video src="assets/vid/bd_reel.mp4" poster="assets/vid/bd_reel.jpg" muted playsinline controls preload="none"></video></div>
+          <ul class="md-chap" data-chap>
+            <li><button type="button" data-t="2">잠수부</button></li>
+            <li><button type="button" data-t="11">초롱아귀</button></li>
+            <li><button type="button" data-t="20">해파리</button></li>
+            <li><button type="button" data-t="29">오징어</button></li>
+            <li><button type="button" data-t="38">거북</button></li>
+            <li><button type="button" data-t="47">소라게</button></li>
+            <li><button type="button" data-t="53">보물상자</button></li>
+            <li><button type="button" data-t="59">거울</button></li>
+            <li><button type="button" data-t="71">오락기</button></li>
+            <li><button type="button" data-t="77">프로젝터</button></li>
+            <li><button type="button" data-t="89">병</button></li>
+            <li><button type="button" data-t="113">섬 · 부두</button></li>
+          </ul>
+        </div>
+
+        <!-- B-01 조직도 -->
+        <div class="sp-block" id="team">
+          <div class="sp-bt"><span>B-01</span><h4>AI 두 팀을 운영한 구조</h4></div>
+          <p class="sp-bd">개발과 3D 제작을 서로 다른 AI에 맡기고, 두 팀이 만나는 곳을 <b>납품 규격</b> 하나로 정했습니다. 파일 이름, 오브젝트 이름, 액션 이름, 좌표가 규격과 같으면 개발팀은 Blender 파일을 열지 않고도 모델을 웹에 넣을 수 있습니다.</p>
+          <div class="md-org" role="img" aria-label="조직도: 디렉터 아래 운영팀(Claude Code)과 3D 제작팀(Codex, Tripo, Blender). 두 팀은 납품 규격 contract.json에서 만나 웹에 반영된다.">
+            <div class="md-ceo">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.6" /><path d="M4.5 20c.8-4 3.8-6 7.5-6s6.7 2 7.5 6" /></svg>
+              <div><b>디렉터 · 유기상</b><small>세계관 · 스타일 결정 · 견적과 시안 승인 · 웹 검수 · 발표</small></div>
+            </div>
+            <div class="md-teams">
+              <div class="md-team" style="--c: #7fb2ff">
+                <p class="md-tn">운영팀 <small>Claude Code</small></p>
+                <ul>
+                  <li><em>기획</em>현황 분석 · 업무분담 · 작업 지시서 · 납품 규격</li>
+                  <li><em>개발</em>실시간 최적화 · GLB 로더 · 애니메이션 연결</li>
+                  <li><em>검수</em>납품물 구조 · 예산 검사 · 깊이별 성능 측정</li>
+                  <li><em>기록</em>결정과 반려 이유를 업무 기록에 남김</li>
+                </ul>
+                <p class="md-tw">수정 가능: <code>prototype/js</code> · <code>css</code> · <code>index.html</code></p>
+              </div>
+              <div class="md-hub">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l3 3v15H6z" /><path d="M9 10h6M9 14h6M9 18h4" /></svg>
+                <b>납품 규격</b><small><code>contract.json</code><br />이름 · 좌표 · 삼각형 예산<br /><code>validate_glb.mjs</code>가 자동 검사</small>
+              </div>
+              <div class="md-team" style="--c: #f2a65a">
+                <p class="md-tn">3D 제작팀 <small>Codex + Tripo + Blender</small></p>
+                <ul>
+                  <li><em>컨셉</em>2D 비율 시트 · 오브젝트 컨셉 · 부품 분리 이미지</li>
+                  <li><em>모델</em>견적 → 승인 → Tripo 생성 → 4방향 확인 렌더</li>
+                  <li><em>리깅</em>잠수부 본 15개 · 생물 4종 · 상자 경첩</li>
+                  <li><em>렌더</em>브레이크다운 영상 · 수정 전후 렌더</li>
+                </ul>
+                <p class="md-tw">수정 가능: <code>3D_작업/</code> · <code>prototype/assets/</code></p>
+              </div>
+            </div>
+            <div class="md-out"><b>웹</b><span>납품된 GLB를 압축해 기본 도형 자리에 교체 · <code>?oldModels</code>로 이전 모델과 비교</span></div>
+          </div>
+        </div>
+
+        <!-- B-02 명령 · 승인 -->
+        <div class="sp-block">
+          <div class="sp-bt"><span>B-02</span><h4>한 줄 명령과 승인 지점</h4></div>
+          <p class="sp-bd">지시서를 매번 붙여 넣지 않도록 <code>AGENTS.md</code>에 명령과 문서를 묶어 두었습니다. “WORK1 진행해”라고만 보내면 공통 규칙과 해당 지시서를 스스로 읽고 시작합니다. 크레딧을 쓰는 생성은 반드시 견적을 보여 주고 멈추게 했습니다.</p>
+          <div class="md-cmd">
+            <div class="md-chat">
+              <p class="md-cw">디렉터 → 3D 제작팀</p><p class="md-msg">WORK1 진행해</p>
+              <p class="md-ans">컨셉 6장 · 부품 이미지 10장 저장, 이미지 검사 완료.<br />견적: 12회 · 1회 25크레딧 · 합계 약 300크레딧.<br />승인 전에는 생성하지 않고 멈춥니다.</p>
+              <p class="md-cw">디렉터</p><p class="md-msg">승인</p>
+              <p class="md-ans">12회 모두 생성 성공 · 4방향 확인 이미지 · 리포트 <code>WORK1.md</code></p>
+            </div>
+<pre class="md-pre"><code><i># AGENTS.md · 명령 → 할 일</i>
+"WORK1 진행해"  → WORK0_공통.md → WORK1_유물.md
+                  1단계(컨셉 이미지 → 검사 → 견적)까지 하고 멈춘다
+"승인", "ㅇㅇ"   → 2단계(Tripo 생성 → 저장 → 확인 이미지 → 리포트)
+"T1 진행해"     → 01_Codex_작업지시서.md 3장의 T1
+
+<i># 꼭 지킬 것</i>
+1. Tripo 생성은 견적을 보여 주고 승인한 뒤에만
+3. 쓰기는 3D_작업/ 과 prototype/assets/ 에만
+5. 녹, 긁힘, 먼지, 사진 텍스처 금지
+   스타일 기준은 시안/B안_2등신.png</code></pre>
+          </div>
+          <ol class="md-gates">
+            <li><b>지시</b><span>운영팀이 지시서 작성</span></li>
+            <li><b>1단계</b><span>컨셉 이미지 · 견적</span></li>
+            <li class="gate"><b>승인</b><span>스타일 · 크레딧 확인</span></li>
+            <li><b>2단계</b><span>Tripo 생성 · 확인 렌더</span></li>
+            <li><b>리포트</b><span><code>reports/WORK번호.md</code></span></li>
+            <li class="gate"><b>검수</b><span>웹에 넣고 직접 확인</span></li>
+          </ol>
+        </div>
+
+        <!-- B-03 잠수부 디자인 -->
+        <div class="sp-block">
+          <div class="sp-bt"><span>B-03</span><h4>잠수부를 처음부터 다시 디자인</h4></div>
+          <p class="sp-bd">첫 3D 잠수부는 규격 검사를 모두 통과했지만 캐릭터가 예쁘지 않아 반려했습니다. 원인은 지시서가 중간 프로토타입의 어색한 비율을 치수로 고정한 데 있었습니다. 치수를 풀고 2D 비율 시트부터 다시 잡았습니다.</p>
+          <ol class="md-evo">
+            <li><figure><img src="assets/img/ba_300_old.webp" alt="중간 프로토타입: 코드로 만든 기본 도형 잠수부" loading="lazy" /><figcaption><em>10.21</em>코드로 만든 기본 도형</figcaption></figure></li>
+            <li class="no"><figure><img src="assets/img/t1_rejected.webp" alt="첫 3D 잠수부: 길쭉한 비율" loading="lazy" /><figcaption><em>12.08 반려</em>기존 비율을 따른 첫 3D</figcaption></figure></li>
+            <li><figure><img src="assets/img/sheet_b.webp" alt="B안 2등신 비율 시트: 정면, 측면, 뒷면, 3/4" loading="lazy" /><figcaption><em>채택</em>2D 비율 시트 B안</figcaption></figure></li>
+            <li><figure><img src="assets/img/tripo_4view.webp" alt="Tripo로 만든 잠수부 4방향 렌더와 흰 형태 렌더" loading="lazy" /><figcaption><em>Tripo</em>시트 → 3D, 4방향 검사</figcaption></figure></li>
+            <li><figure><img src="assets/img/ba_300_new.webp" alt="최종 웹의 잠수부" loading="lazy" /><figcaption><em>12.09</em>리깅 후 웹에 적용</figcaption></figure></li>
+          </ol>
+          <div class="md-sheets">
+            <figure><img src="assets/img/sheet_a.webp" alt="A안 2등신 시트" loading="lazy" /><figcaption>A안</figcaption></figure>
+            <figure class="on"><img src="assets/img/sheet_b.webp" alt="B안 2등신 시트" loading="lazy" /><figcaption>B안 · 채택</figcaption></figure>
+            <figure><img src="assets/img/sheet_c.webp" alt="C안 1.8등신 시트" loading="lazy" /><figcaption>C안</figcaption></figure>
+          </div>
+          <p class="sp-cap">A안과 B안 모두 헬멧이 키의 41~43%로 비슷하게 나왔습니다. B안은 실루엣과 뷰 정렬이 가장 깔끔했습니다. 이후 운영팀이 모델을 대폭 정리하는 지시서를 썼지만 “모델은 그대로, 리깅과 애니메이션만”으로 범위를 다시 정했습니다. 눈 표정과 헬멧 유리, 램프 빛은 웹 코드에서 처리했습니다.</p>
+        </div>
+
+        <!-- B-04 Tripo -->
+        <div class="sp-block" id="tripo">
+          <div class="sp-bt"><span>B-04</span><h4>Tripo로 모델 만들기</h4></div>
+          <p class="sp-bd">잠수부 시트와 상자 뚜껑 이미지를 Tripo Studio에 넣어 생성하는 실제 화면입니다. 같은 B안 시트로 다시 생성해 시트 한 장에서 모델이 나오는 과정을 기록했습니다.</p>
+          <div class="md-film"><video src="assets/vid/tripo_process.mp4" poster="assets/vid/tripo_process.jpg" muted playsinline controls preload="none"></video></div>
+          <div class="md-steps">
+            <article>
+              <p class="md-n">01</p>
+              <h5>움직일 부품은 따로</h5>
+              <p>클릭하면 열리는 상자는 처음부터 몸통과 뚜껑을 따로 생성했습니다. 컨셉 이미지를 먼저 만들고, 같은 디자인에서 부품만 남긴 이미지를 편집으로 뽑아 색과 비율이 맞게 했습니다.</p>
+              <div class="md-parts">
+                <figure><img src="assets/img/chest_concept.webp" alt="상자 컨셉 이미지" loading="lazy" /><figcaption>concept</figcaption></figure>
+                <figure><img src="assets/img/chest_base.webp" alt="상자 몸통만 남긴 이미지" loading="lazy" /><figcaption>part_base</figcaption></figure>
+                <figure><img src="assets/img/chest_lid.webp" alt="상자 뚜껑만 남긴 이미지" loading="lazy" /><figcaption>part_lid</figcaption></figure>
+              </div>
+            </article>
+            <article>
+              <p class="md-n">02</p>
+              <h5>면 수를 미리 정함</h5>
+              <p>제한 없이 생성하면 뚜껑 하나가 약 500만 면으로 나옵니다(위 영상). 웹에 올릴 수 있게 지시서에 부품마다 면 제한을 적었고, 뚜껑은 1,500 제한에 1,374면으로 나왔습니다.</p>
+              <table class="md-tbl">
+                <thead><tr><th>부품</th><th>제한</th><th>결과</th></tr></thead>
+                <tbody>
+                  <tr><td>상자 몸통</td><td>3,000</td><td>2,560</td></tr>
+                  <tr><td>상자 뚜껑</td><td>1,500</td><td>1,374</td></tr>
+                  <tr><td>오락기</td><td>3,000</td><td>2,884</td></tr>
+                  <tr><td>풍향계 화살표</td><td>800</td><td>774</td></tr>
+                </tbody>
+              </table>
+            </article>
+          </div>
+          <figure class="md-wide"><img src="assets/img/chest_check.webp" alt="상자 몸통과 뚜껑의 정면, 측면, 후면, 3/4 확인 렌더" loading="lazy" /><figcaption>생성 직후 Blender로 4방향을 렌더해 몸통과 뚜껑의 띠 위치 · 폭을 비교했습니다.</figcaption></figure>
+          <div class="md-two">
+            <figure><video src="assets/vid/blender_hinge.mp4" muted loop playsinline preload="none" data-auto></video><figcaption><b>경첩 축 맞추기</b>몸통이 위가 뚫린 통이라 뚜껑 높이를 가운데 광선으로 재면 안쪽 바닥에 맞아 뚜껑이 상자에 박혔습니다. 기준을 테두리 높이로 바꾸고 주황색 축에서 열리게 했습니다.</figcaption></figure>
+            <figure><video src="assets/vid/bd_07_relic_chest.mp4" poster="assets/vid/bd_07_relic_chest.jpg" muted loop playsinline preload="none" data-auto></video><figcaption><b>완성된 상자</b>덜컥 두 번 흔들린 뒤 100° 열리고 안쪽에서 주황 빛이 납니다.</figcaption></figure>
+          </div>
+          <dl class="md-num">
+            <div><dt>Tripo 생성</dt><dd>39<small>회</small></dd></div>
+            <div><dt>웹에 넣은 GLB</dt><dd>31<small>개</small></dd></div>
+            <div><dt>압축 전</dt><dd>17<small>MB</small></dd></div>
+            <div><dt>meshopt · WebP 압축 후</dt><dd>1.3<small>MB</small></dd></div>
+          </dl>
+        </div>
+
+        <!-- B-05 리깅 -->
+        <div class="sp-block">
+          <div class="sp-bt"><span>B-05</span><h4>움직일 수 있는 모델로</h4></div>
+          <p class="sp-bd">Tripo 모델은 UV 섬마다 메시가 쪼개져 있어 자동 웨이트가 불안정했습니다. 그래서 가중치를 직접 계산하고, 가장 많이 휘는 자세를 렌더해 검사했습니다.</p>
+          <div class="md-rigs">
+            <figure><video src="assets/vid/bd_03_creature_jelly.mp4" poster="assets/vid/bd_03_creature_jelly.jpg" muted loop playsinline preload="none" data-auto></video><figcaption><b>해파리 · 본 51개</b>Tripo에는 갓만 있었습니다. 촉수 9개와 입팔 4개를 직접 만들고 갓 수축과 함께 움직입니다.</figcaption></figure>
+            <figure><video src="assets/vid/bd_05_creature_turtle.mp4" poster="assets/vid/bd_05_creature_turtle.jpg" muted loop playsinline preload="none" data-auto></video><figcaption><b>거북 · 본 17개</b>지느러미를 움직이면 등껍질이 끌려왔습니다. 껍질 안을 강체로 묶고 이음새 면만 나눠 늘어나는 변을 72개에서 9개로 줄였습니다.</figcaption></figure>
+            <figure><video src="assets/vid/bd_02_creature_angler.mp4" poster="assets/vid/bd_02_creature_angler.jpg" muted loop playsinline preload="none" data-auto></video><figcaption><b>초롱아귀 · 본 9개</b>더듬이 3마디와 루어. 루어 면만 떼어 주황 발광 재질을 따로 줬습니다.</figcaption></figure>
+            <figure><video src="assets/vid/bd_04_creature_squid.mp4" poster="assets/vid/bd_04_creature_squid.jpg" muted loop playsinline preload="none" data-auto></video><figcaption><b>오징어 · 본 27개</b>깃 중심에서 일정 거리 밖을 잘라 다리 8개로 나눴습니다.</figcaption></figure>
+          </div>
+        </div>
+
+        <!-- B-06 FIX1 -->
+        <div class="sp-block">
+          <div class="sp-bt"><span>B-06</span><h4>팔을 들면 옆구리가 찢어지던 문제</h4></div>
+          <p class="sp-bd">웹에서 잠수부가 헤엄치거나 점프할 때 옆구리에 검은 판이 생겼습니다. Tripo 원본은 팔과 몸통이 한 표면이라 팔을 머리 위로 들면 옆구리가 길게 늘어났습니다. 웹이 실제로 쓰는 팔 각도 7자세를 그대로 재현해 놓고 고쳤습니다.</p>
+          <figure class="md-wide md-narrow"><img src="assets/img/fix1_compare.webp" alt="원본, 중간 수정본, 최종 수정본의 팔 자세 7종 비교 렌더" loading="lazy" /><figcaption>왼쪽부터 원본 · 중간 수정본 · 최종. 자세마다 정면과 측면.</figcaption></figure>
+          <table class="sp-score md-fix">
+            <thead><tr><th>자세</th><th>원본</th><th>최종</th></tr></thead>
+            <tbody>
+              <tr><td>헤엄 정점</td><td>3cm 넘게 늘어난 변 239개 · 최대 49.2cm</td><td class="up">0개 · 최대 0.7cm</td></tr>
+              <tr><td>헤엄 되돌림</td><td>336개 · 42.5cm</td><td class="up">0개 · 1.3cm</td></tr>
+              <tr><td>점프</td><td>390개 · 46.7cm</td><td class="up">0개 · 1.3cm</td></tr>
+              <tr><td>상승</td><td>296개 · 56.6cm</td><td class="up">0개 · 0.6cm</td></tr>
+            </tbody>
+          </table>
+          <p class="sp-cap">팔과 몸통을 떼고 어깨를 둥근 마개로 만들어 피규어 관절처럼 제자리에서 돌게 했습니다. 소매는 같은 모양의 고른 튜브로 다시 만들고 팔꿈치 웨이트를 넓게 섞었습니다. 본 추가나 셰이프 키는 쓰지 않았습니다. 웹은 뼈대 스키닝만 쓰기 때문입니다.</p>
+        </div>
+
+        <!-- B-07 검수 피드백 -->
+        <div class="sp-block">
+          <div class="sp-bt"><span>B-07</span><h4>직접 내려가 보며 걸린 것들</h4></div>
+          <p class="sp-bd">모델을 넣을 때마다 웹을 끝까지 내려가며 확인했습니다. 왼쪽이 제 검수 내용, 오른쪽이 원인과 조치입니다.</p>
+          <div class="md-fb">
+            <article>
+              <div class="md-fq"><span>검수</span>스크롤할 때 검은 면이 번쩍이며 얼굴을 가림</div>
+              <div class="md-fa"><h5>셰이더가 아니라 겹친 면</h5><p>눈 표정 원판이 헬멧 창 면과 같은 깊이에 놓여 서로 깜빡였습니다. 눈 주변만 덮는 작은 원판을 창보다 1cm 이상 앞에 두고 빛만 더하는 방식으로 그렸습니다.</p></div>
+              <figure><img src="assets/img/expr_happy.webp" alt="헬멧 창 안의 발광 눈 표정" loading="lazy" /></figure>
+            </article>
+            <article>
+              <div class="md-fq"><span>검수</span>팔을 들 때 겨드랑이와 무릎 사이에 판이 생김</div>
+              <div class="md-fa"><h5>원본에서 붙어 있던 면</h5><p>메시를 검사하니 장갑 안쪽이 벨트에, 좌우 무릎 안쪽이 서로 붙어 한 면으로 이어져 있었습니다. 연결 면 124개를 끊고 경계 정점에서 반대편 본 영향을 뺐습니다.</p></div>
+              <figure><img src="assets/img/t1_pose.webp" alt="리깅 포즈 검사: 쉬는 자세, 팔 들기, 개구리 차기, 고개 돌리기" loading="lazy" /></figure>
+            </article>
+            <article>
+              <div class="md-fq"><span>요청</span>유물 카드에 실제 사이트 체험 영상을 넣고, 아귀는 헤엄치며 미끼가 늘 빛나게</div>
+              <div class="md-fa"><h5>작업마다 18초 체험 영상</h5><p>CHROMA · inside_gisang · weatherUp · SmilePizza · 포트폴리오는 브라우저에서 직접 녹화하고, LIMEN은 전시 영상에서 잘라 카드에 넣었습니다. 아귀는 클릭하면 화면으로 돌진하는 반응까지 만들었습니다.</p></div>
+              <figure><img src="assets/img/ba_1200_new.webp" alt="램프 빛에 드러난 해파리" loading="lazy" /></figure>
+            </article>
+          </div>
+        </div>
+
+        <!-- B-08 최적화 -->
+        <div class="sp-block">
+          <div class="sp-bt"><span>B-08</span><h4>버퍼링 줄이기</h4></div>
+          <p class="sp-bd">모델을 바꾸기 전에 깊이별로 한 프레임의 WebGL draw call을 세었습니다. 같은 장면, 같은 방법으로 전후를 비교했습니다.</p>
+          <div class="md-perf">
+            <div class="md-bars" role="img" aria-label="draw call 전후: 섬 1,406에서 682, 120m 453에서 147, 600m 425에서 128, 4,000m 616에서 130">
+              <div><span>섬 0m</span><i style="--a: 1406; --b: 682"></i><b>1,406 → 682</b></div>
+              <div><span>120m</span><i style="--a: 453; --b: 147"></i><b>453 → 147</b></div>
+              <div><span>600m</span><i style="--a: 425; --b: 128"></i><b>425 → 128</b></div>
+              <div><span>4,000m</span><i style="--a: 616; --b: 130"></i><b>616 → 130</b></div>
+            </div>
+            <ul class="md-fixes">
+              <li><b>유리 재질</b>헬멧 · 기포 · 병의 투과 재질이 장면을 한 번 더 그림 → 반투명 + 가장자리 fresnel 가짜 유리</li>
+              <li><b>조명</b>발광 조명 8개 → 1개를 매 프레임 가장 밝은 발광원으로 옮김</li>
+              <li><b>구역 컬링</b>야자수는 물 위에서만, 해저는 2,600m부터 그림</li>
+              <li><b>인스턴싱</b>발광 줄기 80개 · 해조류 60개를 묶어서 한 번에</li>
+              <li><b>멈칫거림</b>처음 보이는 순간의 셰이더 컴파일 → 시작할 때 미리 컴파일</li>
+              <li><b>측정</b>주소에 <code>?perf</code>를 붙이면 FPS · draw call · 삼각형 수 표시</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- B-09 전후 비교 -->
+        <div class="sp-block" id="compare">
+          <div class="sp-bt"><span>B-09</span><h4>중간 결과물과 비교</h4></div>
+          <p class="sp-bd">같은 깊이, 같은 카메라에서 기본 도형 모델(<code>?oldModels&amp;oldDiver</code>)과 최종 모델을 찍었습니다. 가운데 손잡이를 좌우로 움직여 비교합니다.</p>
+          <div class="md-tabs" role="tablist">
+            <button type="button" role="tab" aria-selected="true" data-cmp="island">0m 섬</button>
+            <button type="button" role="tab" data-cmp="300">300m 유물</button>
+            <button type="button" role="tab" data-cmp="1200">1,200m 심해</button>
+            <button type="button" role="tab" data-cmp="4000">4,000m 해저</button>
+          </div>
+          <div class="md-cmp" data-compare style="--x: 50%">
+            <img data-new src="assets/img/ba_island_new.webp" alt="최종 모델" />
+            <img class="top" data-old src="assets/img/ba_island_old.webp" alt="중간 프로토타입 모델" />
+            <span class="md-cl">중간 · 기본 도형</span><span class="md-cr">기말 · Tripo + Blender</span>
+            <input type="range" min="0" max="100" value="50" aria-label="중간 모델과 최종 모델 비교" />
+            <i class="md-handle" aria-hidden="true"></i>
+          </div>
+          <div class="md-vers">
+            <figure><img src="assets/img/ver_v1.webp" alt="프로토타입 v1 로우폴리 섬" loading="lazy" /><figcaption><em>v1</em>로우폴리</figcaption></figure>
+            <figure><img src="assets/img/ver_v3.webp" alt="프로토타입 v3 반사 수면과 노이즈 섬" loading="lazy" /><figcaption><em>v3 · 중간 발표</em>반사 수면 · 대기 산란 하늘</figcaption></figure>
+            <figure><img src="assets/img/ba_island_new.webp" alt="기말 최종 섬" loading="lazy" /><figcaption><em>기말</em>Tripo 섬 세트 · 리깅 잠수부</figcaption></figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── 05 RESULT ── -->
+      <section class="cs">
+        <h2><em>05</em>Result</h2>
+        <div class="sp-body">
+          <figure class="md-wide"><img src="assets/img/env_overview.webp" alt="섬과 바다 단면을 한 번에 보여 주는 Blender 쇼케이스 렌더" loading="lazy" /><figcaption>웹에 들어간 섬 세트를 Blender에서 한 장면으로 모은 쇼케이스 렌더</figcaption></figure>
+          <div class="md-two">
+            <figure><img src="assets/img/env_relics.webp" alt="작업 유물 6개를 모은 렌더" loading="lazy" /><figcaption>작업 유물을 받침 바위에 올려 한 장면에서 크기와 색을 맞춰 본 렌더</figcaption></figure>
+            <figure><img src="assets/img/env_seabed.webp" alt="유물과 생물을 함께 놓은 물속 렌더" loading="lazy" /><figcaption>유물과 생물을 함께 놓고 어두운 물속에서 실루엣이 읽히는지 확인한 렌더</figcaption></figure>
+          </div>
+          <dl class="md-num">
+            <div><dt>수심 구간</dt><dd>5</dd></div>
+            <div><dt>작업 유물</dt><dd>6</dd></div>
+            <div><dt>감정 생물</dt><dd>5</dd></div>
+            <div><dt>리깅 · 액션 모델</dt><dd>6</dd></div>
+            <div><dt>4,000m draw call</dt><dd>616 → 130</dd></div>
+          </dl>
+          <p class="p-links"><a href="https://gisangyu.github.io/my-depth/prototype/" target="_blank" rel="noopener">웹 체험하기 ↗</a><a href="https://gisangyu.github.io/my-depth/presentation/" target="_blank" rel="noopener">기획 발표 자료 ↗</a><a href="https://github.com/GISANGYU/my-depth" target="_blank" rel="noopener">GitHub ↗</a></p>
+        </div>
+      </section>
+
+      <!-- ── 06 REVIEW ── -->
+      <section class="cs">
+        <h2><em>06</em>Review</h2>
+        <div class="sp-body">
+          <dl>
+            <dt>배운 점</dt>
+            <dd>정지 화면에서 예쁜 모델도 실제로 열리고 휘고 헤엄칠 때 문제가 드러났습니다. 이후에는 모델을 만들기 전에 무엇이 열리는지, 어디가 접히는지, 어떤 자세까지 버텨야 하는지를 먼저 적었습니다.</dd>
+            <dt>AI 분업에서 정한 것</dt>
+            <dd>두 팀이 서로의 파일을 고치지 않게 수정 범위를 나누고, 만나는 곳을 규격 파일 하나로 줄였습니다. 크레딧을 쓰는 작업은 항상 견적 뒤에 승인하게 해서 생성 횟수를 제가 관리했습니다.</dd>
+            <dt>제가 바로잡은 판단</dt>
+            <dd>첫 잠수부 반려, 모델 정리 대신 그대로 쓰기, 옆구리 문제를 외부 작업으로 넘기기처럼 방향이 갈릴 때마다 기준을 다시 정했고, 그 이유를 업무 기록에 남겼습니다.</dd>
+          </dl>
+        </div>
+      </section>
+
+      <nav class="p-nav" aria-label="다른 프로젝트"><a href="../windup.html"><small>PREV</small>WINDUP TOWN</a><a href="../filtered.html" style="text-align: right"><small>NEXT</small>FILTERED</a></nav>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+    <script src="../assets/js/data.js?v=1209"></script>
+    <script src="../assets/js/main.js?v=1209"></script>
+    <script src="assets/md.js?v=1209"></script>
+  </body>
+</html>
