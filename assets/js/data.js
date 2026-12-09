@@ -41,6 +41,7 @@ window.PROJECTS = [
   /* ── 01~04 대표작 ───────────────────────────────────────── */
   {
     id: "chroma",
+    nonAi: "2023 원본의 기획 · 디자인 · jQuery 코드를 AI 도구 없이 직접 작성",
     page: "chroma.html",
     kv: "assets/kv/chroma.jpg",
     title: "CHROMA",

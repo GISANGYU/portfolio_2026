@@ -194,8 +194,8 @@
       (function f() { vx += (mouse.x - vx) * 0.2; vy += (mouse.y - vy) * 0.2; vc.style.left = vx + "px"; vc.style.top = vy + "px"; requestAnimationFrame(f); })();
     }
 
-    /* WALL: 나머지 작업 카드 벽 */
-    var rest = P.filter(function (p) { return p.thumb && (window.CORE || []).indexOf(p.id) < 0; });
+    /* WALL: 전체 작업 카드 벽 (대표작 포함, 세 줄에 고르게 나눔) */
+    var rest = P.filter(function (p) { return p.thumb; });
     var plane = document.querySelector(".wall-plane");
     var cnt = document.querySelector("[data-all]");
     if (cnt) cnt.textContent = "(" + P.length + ")";
