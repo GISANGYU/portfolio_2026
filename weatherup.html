@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>WEATHERUP | 유기상 포트폴리오</title>
+    <meta name="description" content="외출 전에 옷차림과 비 소식을 확인하는 날씨 앱. React 화면, Supabase의 Postgres 함수와 Edge Functions를 연결한 설계·개발 기록." />
+    <meta name="theme-color" content="#060607" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="WEATHERUP | 유기상 포트폴리오" />
+    <meta property="og:description" content="외출 전에 옷차림과 비 소식을 확인하는 날씨 앱. React 화면, Supabase의 Postgres 함수와 Edge Functions를 연결한 설계·개발 기록." />
+    <meta property="og:site_name" content="유기상 포트폴리오" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta property="og:image" content="https://gisangyu.github.io/portfolio_2026/assets/kv/weatherup.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpolygon points='16,2 29,9 29,23 16,30 3,23 3,9' fill='%23e5232b'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;500;600;700&family=Poppins:wght@600&display=swap" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+    <link rel="stylesheet" href="assets/css/style.css?v=1202c" />
+    <link rel="stylesheet" href="assets/css/smilepizza.css?v=1202f" />
+    <link rel="stylesheet" href="assets/css/chroma.css?v=1209c" />
+    <link rel="stylesheet" href="assets/css/weatherup.css?v=1209a" />
+    <style>
+      html { scroll-padding-top: 108px; }
+      .wu-revision .p-top h1 {
+        margin-top: 16px;
+        font: 600 clamp(44px, 7vw, 112px)/1.04 var(--pj);
+        letter-spacing: -.02em;
+      }
+      .wu-revision .ch-hero img { height: auto; aspect-ratio: 16 / 10; object-fit: contain; }
+      .wu-revision .sp-body { line-height: 1.72; }
+      .wu-revision .wu-feat h3 { margin-bottom: 8px; font-size: 21px; color: var(--fg); }
+      .wu-revision .wu-feat video, .wu-revision .wu-side video { height: auto; object-fit: contain; }
+      .wu-revision .wu-feat figure, .wu-revision .wu-side figure { min-width: 0; margin: 0; }
+      .wu-revision .wu-side { margin-bottom: 20px; }
+      .wu-revision .wu-side .fx-shot { max-width: 260px; }
+      .wu-revision .wu-tbl th { color: var(--mut); overflow-wrap: anywhere; }
+      .wu-revision .sp-body pre.cd { margin: 12px 0; }
+      .wu-revision .sp-body pre.cd code { white-space: pre-wrap; overflow-wrap: anywhere; }
+      .wu-revision .wu-detail { margin-top: 20px; padding: 12px 0; border-top: 1px solid var(--line); }
+      .wu-revision .wu-detail summary { color: var(--fg); cursor: pointer; font-weight: 600; }
+      .wu-revision .wu-detail .wu-feat { margin-top: 10px; }
+      .wu-revision .wu-detail .wu-feat:last-child { border-bottom: 0; }
+      .wu-revision .wu-detail > p { margin-top: 12px; }
+      .wu-revision .wu-section-gap { margin-top: 26px; }
+      .wu-revision .wu-case { margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--line); }
+      .wu-revision .wu-case h4 { color: var(--fg); font-size: 17px; margin-bottom: 6px; }
+      .wu-revision .wu-case p + p, .wu-revision .wu-side p + p { margin-top: 12px; }
+      @media (max-width: 760px) {
+        html { scroll-padding-top: 126px; }
+        .wu-revision .wu-side .fx-shot { margin: 0 auto; }
+        .wu-revision .wu-feat.wide video { width: 100%; }
+        .wu-revision .wu-tbl td, .wu-revision .wu-tbl th { padding: 10px 8px; }
+        .wu-revision .wu-tbl td:first-child { white-space: normal; }
+      }
+    </style>
+  </head>
+  <body class="page-work">
+    <a class="skip" href="#main">본문으로 건너뛰기</a>
+    <header class="hd">
+      <div class="hd-h1"><a class="hd-logo" href="./" aria-label="유기상 포트폴리오 홈"><span class="mark" aria-hidden="true"><i></i></span>유기상 <small>YU GISANG</small></a></div>
+      <nav class="hd-nav" aria-label="주요 메뉴"><a href="about.html">소개</a><a href="skills.html">역량</a><a href="projects.html" aria-current="page">프로젝트</a><a href="resume.html">이력</a></nav>
+      <a class="hd-cta" href="mailto:yu2647@gmail.com">연락하기 →</a>
+    </header>
+
+    <main id="main" class="wrap page sp wu-revision">
+      <header class="p-top sp-top">
+        <p class="eyebrow red"><span class="dot"></span>04 · WEB SERVICE</p>
+        <h1>WEATHERUP</h1>
+        <p class="ko">오늘 뭐 입을지 알려 주는 날씨 앱</p>
+        <p class="sp-lead">WeatherUp은 선택한 지역의 예보를 바탕으로 오늘 입을 옷과 챙길 물건을 보여 주는 웹앱입니다. 쉽게 확인할 수 있도록 비 소식과 옷차림을 첫 화면에 배치하고, 추천 탭에는 날씨에 맞는 음식·활동·음악을 모았습니다. React로 날씨 앱을 만들면서 화면 상태를 관리하고, 추천이나 사용자 응답처럼 서버에서 처리할 기능을 직접 연결해 보고자 했습니다.</p>
+        <nav class="p-links" aria-label="WeatherUp 링크와 목차">
+          <a href="https://gisangyu.github.io/weatherUp/" target="_blank" rel="noopener">사이트 열기 ↗</a>
+          <a href="https://github.com/GISANGYU/weatherUp/tree/v2" target="_blank" rel="noopener">GitHub ↗</a>
+          <a href="#try">주요 화면 ↓</a>
+          <a href="#data">구현 구조 ↓</a>
+        </nav>
+      </header>
+
+      <figure class="ch-hero">
+        <img src="assets/work/weatherup/d_today.jpg" width="1440" height="900" alt="WeatherUp 데스크톱 화면. 장소 목록 옆에 현재 날씨와 옷차림, 예보가 표시된다">
+      </figure>
+      <dl class="p-meta">
+        <div><dt>Type</dt><dd>웹 서비스 · PWA</dd></div>
+        <div><dt>Year</dt><dd>2026.04~06</dd></div>
+        <div><dt>Team</dt><dd>1인</dd></div>
+        <div><dt>Role</dt><dd>기획 · UI 디자인 · React 구현 · DB 설계 · 서버 함수 구현</dd></div>
+        <div><dt>Tools</dt><dd>React · React Router · Vite · Supabase</dd></div>
+      </dl>
+
+      <section class="cs" id="plan">
+        <h2><em>01</em>Concept</h2>
+        <div class="sp-body">
+          <h3 class="sp-big">외출 준비에 필요한 정보를 먼저</h3>
+          <p>날씨를 확인하는 상황을 외출 직전으로 잡았습니다. 이때는 습도나 자외선 수치를 한 번에 보는 것보다, 지금 입을 옷과 우산 여부를 빨리 알 수 있는 쪽이 중요하다고 판단했습니다. 체감온도와 강수 예보를 옷차림과 준비물로 풀어 첫 화면에 배치하고, 자세한 예보는 아래에서 이어서 볼 수 있게 구성하였습니다.</p>
+          <p>현재 위치를 허용해야만 사용할 수 있으면 첫 화면부터 막힐 수 있어 도시 검색도 함께 제공했습니다. 위치를 사용하면 좌표와 지역명을 브라우저의 장소 목록에 저장합니다.</p>
+        </div>
+      </section>
+
+      <section class="cs" id="try">
+        <h2><em>02</em>Screens</h2>
+        <div class="sp-body" id="screens">
+          <article class="wu-feat">
+            <figure><video data-loop src="assets/work/weatherup/today.mp4" poster="assets/work/weatherup/today_poster.jpg" muted loop playsinline preload="none" aria-label="오늘 날씨와 옷차림 화면"></video></figure>
+            <div><h3>오늘 날씨와 옷차림</h3><p>현재 기온 아래에 앞으로의 비 소식을 요약했습니다. 이어서 겉옷·상의·하의·신발을 제안하고, 비나 눈이 올 때 필요한 준비물을 함께 표시했습니다. 더 자세히 보고 싶을 때는 같은 화면에서 시간별 예보와 7일 예보를 확인할 수 있습니다.</p></div>
+          </article>
+          <article class="wu-feat">
+            <figure><video data-loop src="assets/work/weatherup/week.mp4" poster="assets/work/weatherup/week_poster.jpg" muted loop playsinline preload="none" aria-label="주간 예보와 날짜 상세 화면"></video></figure>
+            <div><h3>주간 예보와 날짜별 상세</h3><p>한 주의 최고·최저기온은 막대로 비교하고, 날짜를 누르면 그날의 시간별 예보와 옷차림을 바로 확인할 수 있게 하였습니다.</p></div>
+          </article>
+          <article class="wu-feat">
+            <figure><video data-loop src="assets/work/weatherup/picks.mp4" poster="assets/work/weatherup/picks_poster.jpg" muted loop playsinline preload="none" aria-label="날짜별 추천과 상세 화면"></video></figure>
+            <div><h3>날씨에 맞는 음식·활동·음악</h3><p>날짜를 고르면 그날의 날씨에 맞는 코디, 음식, 활동, 음악이 나옵니다. 음식과 활동의 상세 화면에는 추천 이유를 넣고, 장소를 찾아볼 수 있는 항목에는 주변 검색 결과를 함께 표시했습니다.</p></div>
+          </article>
+
+          <details class="wu-detail">
+            <summary>장소 설정과 데스크톱 화면</summary>
+            <article class="wu-feat">
+              <figure><video data-loop src="assets/work/weatherup/onboarding.mp4" poster="assets/work/weatherup/onboarding_poster.jpg" muted loop playsinline preload="none" aria-label="처음 시작할 때 도시를 검색하는 화면"></video></figure>
+              <div><h3>현재 위치 또는 도시 검색</h3><p>처음 접속하면 위치를 쓰는 이유를 설명한 뒤 두 가지 시작 방법을 보여 줍니다.</p></div>
+            </article>
+            <article class="wu-feat">
+              <figure><video data-loop src="assets/work/weatherup/places.mp4" poster="assets/work/weatherup/places_poster.jpg" muted loop playsinline preload="none" aria-label="장소를 저장하고 전환하는 화면"></video></figure>
+              <div><h3>저장한 장소별 날씨</h3><p>집이나 학교처럼 자주 확인하는 지역을 저장할 수 있습니다. 연결이 느린 경우 저장된 예보부터 표시합니다.</p></div>
+            </article>
+            <article class="wu-feat wide">
+              <figure><video data-loop src="assets/work/weatherup/desktop.mp4" poster="assets/work/weatherup/desktop_poster.jpg" muted loop playsinline preload="none" aria-label="데스크톱 날씨 화면"></video></figure>
+              <div><h3>넓은 화면에서 장소와 예보 비교</h3><p>데스크톱은 왼쪽에 장소 목록, 오른쪽에 예보를 두었습니다. 날짜와 추천 상세는 가운데 창으로 열립니다.</p></div>
+            </article>
+          </details>
+        </div>
+      </section>
+
+      <section class="cs" id="data">
+        <h2><em>03</em>Architecture</h2>
+        <div class="sp-body">
+          <h3 class="sp-big">날씨 화면, 추천 데이터, 사용자 응답</h3>
+          <p>어떤 결과가 화면에서 바로 필요한지, 어떤 정보가 DB에 남아야 하는지 먼저 나눴습니다. 예보가 들어오면 오늘의 옷차림을 계산해 바로 표시하도록 React에서 구현했습니다. 콘텐츠 조회와 사용자 응답 저장·집계는 Supabase의 Postgres 함수로 구성하였습니다. 근처 장소처럼 같은 조건의 요청이 반복되는 외부 API 호출에는 Edge Function을 작성했습니다.</p>
+          <table class="wu-tbl">
+            <thead><tr><th scope="col">실행 위치</th><th scope="col">구현한 기능</th></tr></thead>
+            <tbody>
+              <tr><td>브라우저</td><td>Open-Meteo 예보 조회, 옷차림과 비 소식 계산, 날짜·장소 전환</td></tr>
+              <tr><td>Postgres 함수</td><td>추천 콘텐츠 정렬, 피드백 저장·집계와 개인 보정값 계산</td></tr>
+              <tr><td>Edge Functions</td><td>Overpass 장소 검색과 iTunes 앨범 커버 조회, 결과 캐시</td></tr>
+            </tbody>
+          </table>
+          <details class="wu-detail" id="recommend">
+            <summary>추천 조건은 어떻게 전달했나요?</summary>
+            <p>React에서 선택한 날짜의 예보를 평균 체감온도, 비·눈 여부, 바람으로 정리해 추천 함수에 전달했습니다. SQL에서 체감온도와 비 대응 여부로 코디를, 메뉴의 따뜻함과 날씨 조건으로 음식을, 실내외 조건으로 활동을 정렬했습니다. DB 응답을 받을 수 없을 때는 앱에 포함된 목록에서 추천을 골라 보여 주고, 결과가 어디에서 왔는지 화면에 표시했습니다.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="cs" id="react">
+        <h2><em>04</em>Frontend</h2>
+        <div class="sp-body">
+          <h3 class="sp-big">날짜를 바꿔도 예보 탐색이 이어지도록</h3>
+          <p>처음에는 날짜 상세를 React 상태로만 열었습니다. 그 상태에서 휴대폰 뒤로 가기를 누르면 상세가 닫히는 대신 앱을 벗어났습니다. 상세를 연 동작도 브라우저 기록에 남길 수 있도록 React Router에서 날짜마다 주소를 만들었습니다.</p>
+          <pre class="cd cd-l"><code><i>// App.jsx · 현재 화면 위에 날짜 상세 열기</i>
+navigate(path, { state: { bg: bg || location } });</code></pre>
+          <p>앱 안에서 이 주소를 열 때는 이전 화면을 함께 전달해 그 위에 상세를 표시합니다. 뒤로 가면 이전 화면이 다시 보입니다. 상세 링크로 바로 들어왔을 때는 주간 예보가 상세 뒤에 오도록 구성하였습니다.</p>
+          <div class="wu-case">
+            <h4>장소를 바꿀 때 예보를 다시 받는 기준</h4>
+            <p>저장한 장소를 오갈 때 매번 예보를 불러오면 기다리는 시간이 생깁니다. 예보 훅에서 장소별로 마지막 응답을 먼저 표시하고, 진행 중인 같은 요청은 재사용했습니다. 일반 조회는 10분 안의 예보를 다시 쓰고, 사용자가 당겨서 새로고침하면 바로 새 요청을 보냅니다.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="cs" id="feedback">
+        <h2><em>05</em>Backend</h2>
+        <div class="sp-body">
+          <h3 class="sp-big">사용자 반응을 반영하는 옷차림 추천</h3>
+          <p>같은 기온이라도 사람마다 추위를 다르게 느낍니다. 그래서 오늘 옷차림이 추웠는지, 적당했는지, 더웠는지 응답할 수 있게 했습니다. 그 응답을 다음 추천 기준에 반영하려면 화면에서 선택한 값이 DB까지 전달되고, 계산 결과가 다시 앱으로 돌아와야 했습니다.</p>
+          <div class="wu-side">
+            <figure><video data-loop src="assets/work/weatherup/feedback.mp4" poster="assets/work/weatherup/feedback_poster.jpg" muted loop playsinline preload="none" aria-label="옷차림 피드백과 지역 집계 화면"></video></figure>
+            <div>
+              <ul class="wu-list">
+                <li><b>응답 저장</b>브라우저 ID와 날짜를 기준으로 하루에 한 건만 저장하도록 테이블에 제약을 두었습니다. 응답을 다시 선택하면 기존 행을 갱신합니다.</li>
+                <li><b>옷차림 기준 보정</b>최근 최대 20개 응답으로 체감온도 보정값을 계산하고, 지역별 집계와 함께 반환하도록 SQL 함수를 구성하였습니다. 추웠다는 응답은 기준 체감온도를 낮춰 더 따뜻한 옷을 고르는 데 반영합니다.</li>
+                <li><b>화면 반영</b>React에서는 선택을 바로 표시합니다. 서버 저장이 성공하면 반환된 집계와 보정값을 반영하고, 실패하면 선택을 이전 상태로 되돌립니다.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="wu-case">
+            <h4>응답이 없는 사람에게 보정값이 생긴 문제</h4>
+            <p>피드백을 남긴 적 없는 브라우저에서 보정값이 +4로 나왔습니다. 평균을 낼 행이 없어서 <code>avg</code>가 <code>NULL</code>을 반환했고, 상한을 적용하는 <code>least(4, NULL)</code>이 4를 반환하는 게 원인이었습니다. 평균의 기본값을 0으로 채운 다음 범위를 제한하도록 수정했습니다.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="cs" id="server">
+        <h2><em>06</em>Server Functions</h2>
+        <div class="sp-body">
+          <h3 class="sp-big">근처 장소 검색과 외부 API 캐시</h3>
+          <p>음식이나 활동을 추천한 뒤 바로 갈 곳도 찾아볼 수 있게 하고 싶었습니다. 카페를 추천받은 경우에는 상세 화면에서 해당 지역의 카페를 볼 수 있습니다. 같은 곳을 여러 사람이 조회할 때마다 외부 서버에 요청하지 않도록 서버 함수에 검색과 캐시를 구성하였습니다.</p>
+          <div class="wu-side">
+            <figure class="fx-shot"><img src="assets/work/weatherup/m_food_nearby.jpg" loading="lazy" alt="라떼 추천 상세에서 표시하는 근처 카페 목록"></figure>
+            <div>
+              <p>React에서 장소 종류와 좌표를 보내면 <code>nearby</code> 함수는 종류와 반올림한 좌표로 저장 결과를 찾습니다. 7일 안에 조회한 데이터가 있으면 그대로 반환하고, 없으면 Overpass API에서 장소를 조회해 저장합니다. 모든 후보가 실패하면 이전 결과를 사용하고, 남아 있는 데이터가 없으면 근처 장소 영역만 숨깁니다.</p>
+              <p>로컬에서 되던 요청이 Edge Function에서는 실패했습니다. 서버별 HTTP 오류, 시간 초과, 응답 형식 오류를 나눠 기록한 뒤 후보 서버의 호출 순서를 조정했습니다. 커버 조회도 Edge Function으로 구성해 iTunes 검색 결과를 30일간 재사용했습니다.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cs" id="process">
+        <h2><em>07</em>Reflection</h2>
+        <div class="sp-body">
+          <h3 class="sp-big">화면에서 보인 문제를 요청과 응답까지 따라가기</h3>
+          <p>React에서 먼저 표시할 상태와 서버 응답을 기다려야 하는 상태를 구분하는 연습이 됐습니다. 예보의 경우 이전에 받은 값을 먼저 보여 줘도 되지만, 피드백은 서버 저장이 끝났는지에 따라 화면에 남길 값이 다릅니다. 두 기능을 다르게 구현하면서 읽기와 저장의 실패를 각각 어떻게 다룰지 익혔습니다.</p>
+          <p>정보 배치, 추천 조건, 피드백 범위는 제가 정했습니다. 코드 작성에는 AI 도구를 함께 사용했고 커밋에 공동 작성 표기를 남겼습니다. 날짜 상세의 뒤로 가기, 첫 피드백 전 보정값, 외부 API가 실패했을 때 표시되는 화면을 기준으로 결과를 확인했습니다.</p>
+        </div>
+      </section>
+
+      <nav class="p-nav" aria-label="다른 프로젝트">
+        <a href="chroma.html"><small>PREV</small>CHROMA</a>
+        <a href="limen.html"><small>NEXT</small>LIMEN</a>
+      </nav>
+    </main>
+    <script src="assets/js/data.js?v=1209w"></script>
+    <script src="assets/js/main.js?v=1202c"></script>
+    <script src="assets/js/weatherup.js?v=1209a"></script>
+  </body>
+</html>
