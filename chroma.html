@@ -4,11 +4,11 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>CHROMA | 유기상 포트폴리오</title>
-    <meta name="description" content="CHROMA. 올해의 트렌드 컬러를 보고, 조합해 보고, 브랜드가 쓴 모습까지 확인하는 4페이지 색상 추천 웹사이트." />
+    <meta name="description" content="CHROMA. 2023년에 jQuery로 직접 짠 4페이지 색상 추천 웹사이트와, 2026년에 같은 코드를 다시 열어 고친 유지보수 기록." />
     <meta name="theme-color" content="#060607" />
     <meta property="og:type" content="article" />
     <meta property="og:title" content="CHROMA | 유기상 포트폴리오" />
-    <meta property="og:description" content="색을 보고 · 고르고 · 쓰임을 보는 색상 추천 웹" />
+    <meta property="og:description" content="2023년에 직접 짠 색상 추천 웹, 2026년에 다시 열어 고친 기록" />
     <meta property="og:url" content="https://gisangyu.com/chroma.html" />
     <meta property="og:site_name" content="유기상 포트폴리오" />
     <meta property="og:locale" content="ko_KR" />
@@ -21,6 +21,7 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
     <link rel="stylesheet" href="assets/css/style.css?v=1202c" />
     <link rel="stylesheet" href="assets/css/smilepizza.css?v=1202f" />
+    <link rel="stylesheet" href="assets/css/chroma.css?v=1209c" />
   </head>
   <body class="page-work">
     <a class="skip" href="#main">본문으로 건너뛰기</a>
@@ -36,31 +37,53 @@
         <p class="eyebrow red"><span class="dot"></span>03 · INTERACTIVE WEB</p>
         <h2>CHROMA</h2>
         <p class="ko">색을 보고, 고르고, 쓰임까지 보는 색상 추천 사이트</p>
-        <p class="sp-lead">CHROMA는 ‘물체가 빛을 받을 때 파장에 따라 나타나는 고유한 빛’이라는 뜻입니다. 올해 어떤 색이 뜨는지 보고(TREND), 그 색으로 조합을 만들어 보고(RECOMMEND), 실제 브랜드가 그 색을 어떻게 쓰는지 확인하는(BRAND) 흐름을 한 사이트에 담았습니다. 기획부터 디자인, 퍼블리싱까지 혼자 만들었습니다.</p>
-        <p class="p-links"><a href="https://gisangyu.github.io/CHROMA/" target="_blank" rel="noopener">사이트 열기 ↗</a><a href="https://github.com/GISANGYU/CHROMA" target="_blank" rel="noopener">GitHub ↗</a><a href="#pages">페이지 구성 ↓</a><a href="#process">제작 프로세스 ↓</a></p>
+        <p class="sp-lead">2023년 10월에 혼자 기획하고 디자인하고 코드를 짠 4페이지 웹사이트입니다. AI 도구는 쓰지 않았고, 원하는 움직임이 생기면 예제를 검색하고 jQuery 문서를 읽고 숫자를 바꿔 가며 브라우저에서 하나씩 맞췄습니다. 그리고 3년 뒤인 2026년, 같은 코드를 다시 열어 그때 찾지 못한 버그를 먼저 고쳤고, 이어서 스크롤 · 모바일 · 첫 화면 로딩을 다시 짠 CHROMA 2026을 따로 만들었습니다.</p>
+        <p class="p-links"><a href="https://gisangyu.github.io/CHROMA/" target="_blank" rel="noopener">사이트 열기 ↗</a><a href="https://github.com/GISANGYU/CHROMA" target="_blank" rel="noopener">GitHub ↗</a><a href="#naming">이름과 로고 ↓</a><a href="#code2023">2023 코드 ↓</a><a href="#y2026">2026 유지보수 ↓</a><a href="https://gisangyu.github.io/CHROMA2026/" target="_blank" rel="noopener">CHROMA 2026 열기 ↗</a><a href="https://github.com/GISANGYU/CHROMA2026" target="_blank" rel="noopener">2026 GitHub ↗</a></p>
       </div>
 
       <figure class="ch-hero"><img src="assets/work/chroma/index.jpg?v=3" alt="CHROMA 첫 화면: 잉크 영상 위의 CHROMA 로고" /></figure>
 
       <dl class="p-meta">
         <div><dt>Type</dt><dd>인터랙티브 웹 · 4페이지</dd></div>
-        <div><dt>Year</dt><dd>2023.10</dd></div>
+        <div><dt>Year</dt><dd>2023.10 제작 · 2026.12 유지보수 · 반응형</dd></div>
         <div><dt>Team</dt><dd>1인</dd></div>
         <div><dt>Role</dt><dd>기획 · 디자인 · 퍼블리싱 · 인터랙션</dd></div>
-        <div><dt>Tools</dt><dd>HTML · CSS · jQuery · jQuery UI · TweenMax · Photoshop</dd></div>
+        <div><dt>Tools</dt><dd>HTML · CSS · jQuery · jQuery UI · Photoshop · 2026: Lenis · ffmpeg</dd></div>
         <div><dt>Font</dt><dd>Pretendard · SBAggroB</dd></div>
       </dl>
 
-      <!-- ── 01 CONCEPT ── -->
+      <!-- ── 01 NAMING ── -->
+      <section class="cs" id="naming">
+        <h2><em>01</em>Naming</h2>
+        <div class="sp-body">
+          <p class="sp-big">색채에서 시작되는 새로운 영감</p>
+          <p>CHROMA는 색을 뜻하는 그리스어 χρῶμα에서 온 단어입니다. 색채학에서는 색이 얼마나 선명하게 느껴지는지를 말하는 용어로 쓰입니다. COLOR가 색 자체를 부르는 일반적인 말이라면 CHROMA는 그 색이 얼마나 또렷하게 드러나는지를 말하는 단어라서, 색 정보를 나열하는 사이트보다 색이 가진 표현력을 보여 주는 사이트에 맞는 이름이라고 생각했습니다. 메인 화면에는 이 방향을 “CHROMA is a site that recommends colors”라는 문장으로 적었습니다.</p>
+          <table class="nm-tbl">
+            <thead><tr><th>페이지</th><th>담은 것</th><th>이름과의 연결</th></tr></thead>
+            <tbody>
+              <tr><td>TREND</td><td>연도별 트렌드 컬러</td><td>시대를 반영하는 색</td></tr>
+              <tr><td>RECOMMEND</td><td>색 추천과 배색 조합</td><td>새 조합을 만드는 색</td></tr>
+              <tr><td>BRAND</td><td>브랜드 제품 사진과 대표색</td><td>정체성을 드러내는 색</td></tr>
+            </tbody>
+          </table>
+          <p>세 페이지 모두 색 하나의 정보보다 조합, 흐름, 실제 쓰임을 보여 줍니다. 사용자가 색을 고르고 끝나는 게 아니라 디자인에 쓸 영감을 얻어 가는 사이트를 목표로 했고, 특정 기능에 묶이지 않는 이름이라 트렌드 · 배색 · 패션 · 브랜드로 내용을 넓히기에도 맞았습니다.</p>
+          <div class="nm-logo">
+            <svg viewBox="-170 -170 580 580" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="15"><rect x="19.2" y="19.2" width="361.6" height="361.6"/><circle cx="200" cy="200" r="180.8"/><circle cx="40" cy="40" r="180.8" class="nm-out"/></g></svg>
+            <p><b>로고</b>사각형 안에 원을 그린 뒤, 그 원을 하나 복사해 왼쪽 위로 빼낸 모양입니다. 사용자가 CHROMA에서 색과 미감을 가져간다는 뜻을 담았고, 첫 화면에서도 이 순서대로 로고가 그려집니다.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── 03 CONCEPT ── -->
       <section class="cs">
-        <h2><em>01</em>Concept</h2>
+        <h2><em>02</em>Concept</h2>
         <div class="sp-body">
           <p class="sp-big">색 이름과 코드 번호보다, 그 색의 분위기를 먼저</p>
           <p>색상 사이트를 찾아보면 대부분 팔레트 목록과 코드 번호가 중심입니다. 디자인을 시작할 때 실제로 궁금한 건 ‘이 색이 어떤 느낌인지, 무엇과 어울리는지, 어디에 쓰이는지’였습니다. 그래서 CHROMA는 색을 보는 순서대로 페이지를 나눴습니다.</p>
           <ol class="ch-trio">
-            <li><svg class="sp3-ic" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 24 Q24 6 44 24 Q24 42 4 24 Z"/><circle cx="24" cy="24" r="6"/></g></svg><em>TREND</em><b>보기</b><span>올해 어떤 색이 뜨는지, 브랜드 세 곳의 발표를 모아서</span></li>
+            <li><svg class="sp3-ic" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 24 Q24 6 44 24 Q24 42 4 24 Z"/><circle cx="24" cy="24" r="6"/></g></svg><em>TREND</em><b>보기</b><span>세 브랜드가 발표한 2024 트렌드 컬러를 모아서</span></li>
             <li><svg class="sp3-ic" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="20" r="10"/><circle cx="30" cy="20" r="10"/><circle cx="24" cy="30" r="10"/></g></svg><em>RECOMMEND</em><b>고르기</b><span>세 가지 색을 직접 넣어 조합을 만들어 보기</span></li>
-            <li><svg class="sp3-ic" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 16 H39 L36 43 H12 Z"/><path d="M17 16 V12 a7 7 0 0 1 14 0 V16"/></g></svg><em>BRAND</em><b>쓰임 보기</b><span>그 색을 실제 제품에 쓰는 브랜드 네 곳</span></li>
+            <li><svg class="sp3-ic" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 16 H39 L36 43 H12 Z"/><path d="M17 16 V12 a7 7 0 0 1 14 0 V16"/></g></svg><em>BRAND</em><b>쓰임 보기</b><span>패션 브랜드 4곳의 제품 사진과 대표색</span></li>
           </ol>
           <p class="sp-cap">첫 화면(INDEX)은 세 페이지를 미리 보여 주는 입구 역할입니다. 모든 이미지 · 영상은 출처를 푸터에 밝히고 비영리 목적으로만 썼습니다.</p>
         </div>
@@ -68,7 +91,7 @@
 
       <!-- ── 02 PAGES ── -->
       <section class="cs" id="pages">
-        <h2><em>02</em>Pages</h2>
+        <h2><em>03</em>Pages</h2>
         <div class="sp-body ch-feats">
           <article class="ch-feat">
             <figure><img src="assets/work/chroma/index.jpg?v=3" alt="CHROMA 첫 화면" loading="lazy" /></figure>
@@ -76,7 +99,7 @@
               <p class="ch-tag">01 · INDEX</p>
               <h4>첫 화면부터 색으로</h4>
               <p class="ch-lead">잉크가 물속에서 퍼지는 영상 위로 로고가 떠오르고, 스크롤하면 연도별 팔레트와 색 조합 카드로 이어집니다.</p>
-              <div class="ch-cols"><div><em>담은 것</em><ul><li>2021~2024 연도별 트렌드 팔레트 15색</li><li>색 조합 4세트(이름 · HEX)</li><li>구찌 · 발렌시아가 · 톰 브라운 · 루이비통 포스트</li></ul></div><div><em>구현</em><ul><li>연도 탭을 누르면 팔레트가 바뀜</li><li>화살표로 조합 카드를 넘기면 뒤집히듯 다음 세트로</li><li>첫 진입 잉크 전환, 전체 메뉴 문구는 3초마다 교체</li></ul></div></div>
+              <div class="ch-cols"><div><em>담은 것</em><ul><li>2021~2024 연도별 트렌드 팔레트 15색</li><li>색 조합 4세트(이름 · HEX)</li><li>구찌 · 발렌시아가 · 톰 브라운 · 루이비통 포스트</li></ul></div><div><em>구현</em><ul><li>연도 탭을 누르면 팔레트가 옆으로 넘어감</li><li>화살표로 조합 카드를 넘기면 흐려지며 다음 세트로</li><li>로고 선 그리기, 제목 글자 순서대로 올라오기</li></ul></div></div>
             </div>
           </article>
           <article class="ch-feat">
@@ -93,8 +116,8 @@
             <div>
               <p class="ch-tag">INDEX · RECOMMEND</p>
               <h4>세 가지 색을 한 세트로</h4>
-              <p class="ch-lead">추천 색은 하나씩이 아니라 세 가지를 한 세트로 보여 줍니다. 위아래 화살표로 넘기면 카드가 돌아가며 다음 조합이 나옵니다.</p>
-              <div class="ch-cols"><div><em>담은 것</em><ul><li>Saffron Orange · French Fry · Pale Coral 외 3세트</li></ul></div><div><em>구현</em><ul><li>세트 번호를 기억해 두고 위 · 아래 방향 모두 순환</li><li>카드가 넘어가는 0.6초 뒤에 색과 글자를 교체</li></ul></div></div>
+              <p class="ch-lead">추천 색은 하나씩이 아니라 세 가지를 한 세트로 보여 줍니다. 위아래 화살표로 넘기면 카드가 흐려지며 다음 조합이 나옵니다.</p>
+              <div class="ch-cols"><div><em>담은 것</em><ul><li>Saffron Orange · French Fry · Pale Coral 외 3세트</li></ul></div><div><em>구현</em><ul><li>세트 번호를 기억해 두고 위 · 아래 방향 모두 순환</li><li>카드가 사라지는 0.6초 지점에 색과 글자를 교체</li></ul></div></div>
             </div>
           </article>
           <article class="ch-feat">
@@ -102,8 +125,8 @@
             <div>
               <p class="ch-tag">02 · TREND</p>
               <h4>올해의 색과 그 분위기</h4>
-              <p class="ch-lead">페인트 · 컬러 브랜드 세 곳이 발표한 2024 트렌드 컬러를 카드로 모았고, 그중 네 가지를 골라 ‘차분함’이라는 키워드로 풀었습니다.</p>
-              <div class="ch-cols"><div><em>담은 것</em><ul><li>벤자민무어 · 팬톤 · 셔윈 윌리엄스 트렌드 컬러 카드</li><li>2024 베스트 4색과 키워드 설명 4줄</li><li>2025 트렌드 컬러 3색</li></ul></div><div><em>구현</em><ul><li>브랜드별 토글로 카드 필터링(ALL · 브랜드 3개)</li><li>카드나 견본을 누르면 HEX가 클립보드에 복사</li><li>누를 때 물방울이 터지는 버튼 효과</li></ul></div></div>
+              <p class="ch-lead">페인트 · 컬러 브랜드 세 곳이 발표한 2024 트렌드 컬러를 카드로 모았고, 그중 4가지를 골라 ‘차분함’이라는 키워드로 풀었습니다.</p>
+              <div class="ch-cols"><div><em>담은 것</em><ul><li>벤자민무어 · 팬톤 · 셔윈 윌리엄스 트렌드 컬러 카드</li><li>2024 베스트 4색과 키워드 설명 4줄</li><li>2025 트렌드 컬러 3색</li></ul></div><div><em>구현</em><ul><li>브랜드별 토글로 카드 필터링(ALL · 브랜드 3개)</li><li>카드 견본을 누르면 HEX가 클립보드에 복사</li><li>누를 때 물방울이 터지는 버튼 효과</li></ul></div></div>
             </div>
           </article>
           <article class="ch-feat">
@@ -119,17 +142,148 @@
             <figure><img src="assets/work/chroma/br_2.jpg?v=3" alt="발렌시아가 브랜드 섹션" loading="lazy" /></figure>
             <div>
               <p class="ch-tag">04 · BRAND</p>
-              <h4>그 색을 실제로 쓰는 브랜드</h4>
-              <p class="ch-lead">트렌드 컬러가 실제 제품에서 어떻게 보이는지 브랜드 네 곳으로 보여 줍니다. 브랜드마다 이야기 한 단락, 제품 사진, 대표 색 칩 네 개를 붙였습니다.</p>
+              <h4>제품 사진과 브랜드 대표색</h4>
+              <p class="ch-lead">구찌 · 발렌시아가 · 톰 브라운 · 루이비통의 제품 사진을 모았습니다. 브랜드마다 이야기 한 단락과 대표 색 칩 4개를 붙여, 사진과 색을 한 화면에서 같이 보게 했습니다.</p>
               <div class="ch-cols"><div><em>담은 것</em><ul><li>구찌 · 발렌시아가 · 톰 브라운 · 루이비통</li><li>브랜드 역사와 디자인 특징을 정리한 글</li></ul></div><div><em>구현</em><ul><li>섹션에 닿으면 사진이 좌우에서 들어오고</li><li>색 칩이 0.1초 간격으로 하나씩 올라옴</li></ul></div></div>
             </div>
           </article>
         </div>
       </section>
 
-      <!-- ── 03 MY ROLE ── -->
+      <!-- ── 03 CODE 2023 ── -->
+      <section class="cs" id="code2023">
+        <h2><em>04</em>Code 2023</h2>
+        <div class="sp-body">
+          <p class="sp-big">검색창과 jQuery 문서만 열어 두고 짠 코드</p>
+          <p>움직임 하나를 만들 때마다 순서는 같았습니다. 비슷한 예제를 검색해서 읽고, 쓰려는 함수를 jQuery 문서에서 찾아보고, 시간과 거리 값을 조금씩 바꿔 가며 화면에서 맞을 때까지 확인했습니다. 아래 코드는 2023년에 GitHub에 올린 원본에서 설명에 필요한 부분만 발췌했습니다. 줄을 줄인 곳은 <code>...</code>로 표시했습니다.</p>
+
+          <article class="c23">
+            <div class="c23-hd"><span class="c23-n">01</span><h4>첫 화면: 시간표를 숫자로 짜기</h4><span class="c23-f">script.js</span></div>
+            <div class="c23-grid">
+              <div>
+<pre class="cd"><code>setTimeout(function(){
+  $("#visual .wrap").css({display:"flex"})
+},1000)
+
+setTimeout(function () {
+  $(".wrap .c2").addClass("on");
+}, 3300);
+
+setTimeout(function(){
+  $("#visual .wrap").css({transform:"translateX(-72%)",transition:"1.5s"})
+  title = setInterval(up, 200);
+},4200)</code></pre>
+                <div class="c23-demo" data-logo-demo>
+                  <div class="ld-stage" aria-hidden="true">
+                    <div class="ld-wrap">
+                      <div class="ld-logo">
+                        <svg class="ld-sq" viewBox="0 0 400 400"><rect x="19.2" y="19.2" width="361.6" height="361.6" /></svg>
+                        <svg class="ld-c1" viewBox="0 0 400 400"><circle cx="200" cy="200" r="180.8" /></svg>
+                        <svg class="ld-c2" viewBox="0 0 400 400"><circle cx="200" cy="200" r="180.8" /></svg>
+                      </div>
+                      <p class="ld-word"><span>C</span><span>H</span><span>R</span><span>O</span><span>M</span><span>A</span></p>
+                    </div>
+                  </div>
+                  <div class="ld-bar"><span class="ld-t">0.0s</span><button type="button" class="ld-play">다시 보기</button></div>
+                </div>
+              </div>
+              <ul class="c23-notes">
+                <li><b>1.0초</b>첫 진입 잉크 전환이 화면을 덮은 뒤 로고 영역을 켭니다.</li>
+                <li><b>1초 · 1.5초</b>사각형을 먼저 그리고, 사각형이 끝나는 1초 뒤에 그 안에 원을 그립니다. 둘 다 CSS <code>stroke-dashoffset</code>을 1450에서 0으로 줄여 선이 그려지는 것처럼 보이게 했습니다.</li>
+                <li><b>3.3초</b>원을 하나 더 복사해 1초 동안 왼쪽 위로 40% 빼냅니다. 사용자가 이 사이트에서 색을 가져간다는 뜻으로 만든 동작입니다.</li>
+                <li><b>4.2초</b>로고와 제목 묶음이 1.5초 동안 왼쪽으로 밀리고, 로고 바로 옆에서 제목 글자가 0.2초 간격으로 0.4초씩 나타납니다.</li>
+                <li class="c23-q">위 미리보기는 원본 숫자를 그대로 옮겨 다시 만든 것입니다.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="c23">
+            <div class="c23-hd"><span class="c23-n">02</span><h4>추천 보드: 상태 번호로 순환시키기</h4><span class="c23-f">script.js</span></div>
+            <div class="c23-grid">
+<pre class="cd"><code>let count = 0;
+$("#con2 .up").on("click", function () {
+  $(".color_board").addClass("on");
+  setTimeout(remove, 700);
+  if (count == 0) {
+    count++;
+    setTimeout(case1, 600);
+  } else if (count == 1) {
+    count++;
+    setTimeout(case2, 600);
+  } else if (count == 2) {
+    count++;
+    setTimeout(case3, 600);
+  } else if (count == 3) {
+    count = 0;
+    setTimeout(case0, 600);
+  }
+});</code></pre>
+              <ul class="c23-notes">
+                <li><b>count 0~3</b>지금 보이는 조합 번호입니다. 위 화살표는 0→1→2→3→0, 아래 화살표는 0→3→2→1→0으로 돕니다.</li>
+                <li><b>on · onR</b>올릴 때는 위로, 내릴 때는 아래로 흐려지며 사라지는 CSS 애니메이션을 따로 만들었습니다. 카드 세 장은 0.1초씩 늦게 출발합니다.</li>
+                <li><b>0.6초</b>카드가 거의 다 사라진 시점에 색과 이름을 바꿔서, 바뀌는 순간이 보이지 않게 했습니다.</li>
+                <li><b>0.7초</b>클래스를 떼면 카드에 원래 걸려 있던 등장 애니메이션이 처음부터 다시 재생됩니다. 이걸 이용해 새 조합이 아래에서 올라오게 했습니다.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="c23">
+            <div class="c23-hd"><span class="c23-n">03</span><h4>연도 탭: 이동 거리를 레이아웃에서 계산하기</h4><span class="c23-f">script.js</span></div>
+            <div class="c23-grid">
+<pre class="cd"><code>for (let j = 0; j &lt;= 3; j++) {
+  $(link[j]).on("click", function () {
+    $(link).removeClass("on");
+    $(this).addClass("on");
+
+    $("#con1 .inner a").css({
+      transform: `translateY(-${54 * j + "px"})`,
+      transition: "0.5s",
+    });
+    $(".flex_palette").css({
+      transform: `translateX(-${1020 * j + "px"})`,
+      transition: "0.5s",
+    });</code></pre>
+              <ul class="c23-notes">
+                <li><b>54px</b>탭 목록 전체를 위로 올려서, 누른 연도가 항상 기준선 위에 오게 합니다. 탭 한 칸 간격에 맞춘 값입니다.</li>
+                <li><b>1020px</b>연도별 팔레트 4장을 가로로 붙여 두고 한 장씩 옆으로 넘깁니다. 팔레트 너비 880px + 안쪽 여백 40px + 사이 간격 100px입니다.</li>
+                <li><b>0.5초</b>탭과 팔레트가 같은 시간 동안 움직여서 하나의 동작으로 보이게 했습니다.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="c23">
+            <div class="c23-hd"><span class="c23-n">04</span><h4>섹션 단위 휠 이동</h4><span class="c23-f">script.js · year.js · recommend.js · brand.js</span></div>
+            <div class="c23-grid">
+<pre class="cd"><code>$(this).on("mousewheel DOMMouseScroll", function (e) {
+  e.preventDefault();
+  if (!event) event = window.event;
+  if (event.wheelDelta) {
+    delta = event.wheelDelta / 120;
+    if (window.opera) delta = -delta;
+  }
+  else if (event.detail)
+    delta = -event.detail / 3;
+  ...
+  if (delta &lt; 0) {
+    moveTop = $(elmSelecter).next().offset().top;
+  }
+  $("html,body").stop().animate({
+    scrollTop: moveTop + 'px'
+  }, { duration: 800 });
+});</code></pre>
+              <ul class="c23-notes">
+                <li><b>wheelDelta · detail</b>브라우저마다 휠 값을 주는 방식이 달라서, 둘 다 받아 위 · 아래 방향만 남겼습니다.</li>
+                <li><b>preventDefault</b>기본 스크롤을 막고, 휠 한 번에 다음 섹션 위치까지 0.8초 동안 이동합니다.</li>
+                <li><b>4개 페이지</b>같은 코드를 페이지마다 붙여 넣어 썼습니다. 2026년에 이 부분부터 손봤습니다.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ── 04 MY ROLE ── -->
       <section class="cs">
-        <h2><em>03</em>My Role</h2>
+        <h2><em>05</em>My Role</h2>
         <div class="sp-body">
           <ol class="sp-role">
             <li><b>기획</b><span>보기 · 고르기 · 쓰임 보기 3단 구성, 페이지별 콘텐츠</span></li>
@@ -141,9 +295,9 @@
         </div>
       </section>
 
-      <!-- ── 04 PROCESS ── -->
+      <!-- ── 05 PROCESS ── -->
       <section class="cs" id="process">
-        <h2><em>04</em>Process</h2>
+        <h2><em>06</em>Process</h2>
         <div class="sp-body">
           <p class="sp-big">자료를 모으고, 보여 주는 방식을 정하고, 움직임을 붙이기</p>
           <p>만든 것을 다음 단계로 넘기기 전에 확인한 내용을 각 단계 아래 ‘확인’에 적었습니다.</p>
@@ -152,46 +306,541 @@
             <li><svg class="sp3-ic" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="8" width="16" height="14"/><rect x="26" y="8" width="16" height="14"/><rect x="6" y="26" width="16" height="14"/><rect x="26" y="26" width="16" height="14"/></g></svg><span class="n">02</span><b>자료 모으기</b><p class="mk">벤자민무어 · 팬톤 · 셔윈 윌리엄스의 2024 트렌드 컬러, 브랜드 4곳의 이야기와 제품 사진, 잉크 영상</p><p class="ck">색 이름 · 코드 번호 · HEX를 원문과 하나씩 대조</p></li>
             <li><svg class="sp3-ic" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="8" width="38" height="30"/><circle cx="16" cy="18" r="3.5"/><path d="M5 33 L17 24 L25 30 L32 23 L43 32"/></g></svg><span class="n">03</span><b>디자인</b><p class="mk">원과 사각형을 겹친 로고, Pretendard · SBAggroB, 페이지마다 다른 첫 화면 영상</p><p class="ck">영상 위에서도 글자와 로고가 읽히는지</p></li>
             <li><svg class="sp3-ic" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="9" width="38" height="30"/><path d="M5 16 H43"/><path d="M16 24 l-4 4 l4 4 M32 24 l4 4 l-4 4 M26 22 l-4 12"/></g></svg><span class="n">04</span><b>퍼블리싱</b><p class="mk">HTML · CSS · jQuery로 4페이지, 페이지마다 JS 파일 하나씩</p><p class="ck">토글 · 복사 · 입력 · 드래그가 의도대로 되는지</p></li>
-            <li><svg class="sp3-ic" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 36 C16 36 18 12 30 12 H42"/><circle cx="42" cy="12" r="2.5"/><path d="M6 42 H42" stroke-dasharray="2 4"/></g></svg><span class="n">05</span><b>연출</b><p class="mk">섹션 단위 휠 이동, 글자 올라오기, 색 칩 순서대로 등장, TweenMax 전환</p><p class="ck">요소가 튀지 않고 이어서 나타나는지</p></li>
+            <li><svg class="sp3-ic" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 36 C16 36 18 12 30 12 H42"/><circle cx="42" cy="12" r="2.5"/><path d="M6 42 H42" stroke-dasharray="2 4"/></g></svg><span class="n">05</span><b>연출</b><p class="mk">섹션 단위 휠 이동, 글자 올라오기, 색 칩 순서대로 등장을 setTimeout · setInterval과 CSS transition 값으로 맞춤</p><p class="ck">요소가 튀지 않고 이어서 나타나는지</p></li>
           </ol>
-          <p class="sp-cap" style="margin-top: 16px">스크롤 연출은 처음에 위치 값을 직접 계산해서 움직였는데, 요소가 중간 없이 튀어나오는 문제가 계속 생겼습니다. 보정 코드만 늘어나서 이징과 시간 계산은 TweenMax에 맡기고, 연출 순서를 짜는 데 집중했습니다.</p>
+          <p class="sp-cap" style="margin-top: 16px">직접 짜지 않은 코드는 두 가지입니다. 첫 진입 잉크 전환은 Codyhouse 예제, TREND 페이지의 물방울 버튼은 CodePen 예제(TweenMax)를 가져와 색과 크기를 바꿔 썼고, 두 곳 모두 사이트 푸터에 출처를 적었습니다.</p>
         </div>
       </section>
-
-      <!-- ── 05 UPDATE ── -->
-      <section class="cs" id="refactor">
-        <h2><em>05</em>2026 Update</h2>
-        <div class="sp-body">
-          <p>2026.09에 다시 열어 보니 스크롤이 버벅이고 콘솔 오류가 남아 있었습니다. 디자인은 그대로 두고 코드만 손봤고, 진단과 수정은 Claude Code와 함께 하되 바꿀 범위와 통과 기준은 직접 정했습니다.</p>
-          <div class="ch-nums">
-            <div><b>74 → 15.5<small>MB</small></b><span>작업 폴더 용량</span></div>
-            <div><b>32.5 → 4.5<small>MB</small></b><span>첫 화면 영상</span></div>
-            <div><b>178 → 0</b><span>스크롤 후 남아 있던 타이머</span></div>
-            <div><b>12</b><span>원본에서 재현해 고친 버그</span></div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ── 06 REVIEW ── -->
-      <section class="cs">
-        <h2><em>06</em>Review</h2>
-        <div class="sp-body">
-          <dl>
-            <dt>배운 점</dt>
-            <dd>어디까지 직접 짜고 어디부터 라이브러리에 맡길지 정하는 것도 구현의 일부라는 걸, 스크롤 연출을 TweenMax로 바꾸면서 알았습니다.</dd>
-            <dt>콘텐츠</dt>
-            <dd>같은 ‘색’을 페이지마다 영상, 카드, 입력, 제품 사진으로 다르게 보여 주니 네 페이지가 서로 겹치지 않았습니다.</dd>
-            <dt>아쉬운 점</dt>
-            <dd>데스크톱 화면 기준으로만 만들어서 모바일 화면 대응이 없습니다.</dd>
-          </dl>
-        </div>
-      </section>
-
-      <nav class="p-nav" aria-label="다른 프로젝트"><a href="smilepizza.html"><small>PREV</small>SMILE PIZZA</a><a href="project.html?id=weatherup" style="text-align: right"><small>NEXT</small>WEATHERUP</a></nav>
     </main>
+
+    <!-- ═══════════ 경계: 2023 → 2026 ═══════════ -->
+    <section class="yr-gate" id="y2026" aria-label="2023년에서 2026년으로">
+      <div class="yr-in">
+        <p class="yr-num" aria-hidden="true"><span>2</span><span>0</span><span>2</span><span class="yr-roll"><i>3</i><i>4</i><i>5</i><i>6</i></span></p>
+        <p class="yr-txt">3년 뒤, 같은 코드를 다시 열었습니다</p>
+        <p class="yr-sub">2026.12 · MAINTENANCE</p>
+      </div>
+    </section>
+
+    <div class="y26">
+      <div class="wrap page sp">
+        <!-- ── 06 MAINTENANCE ── -->
+        <section class="cs">
+          <h2><em>07</em>Maintenance</h2>
+          <div class="sp-body">
+            <p class="sp-big">2026년의 내가 이 코드를 맡는다면</p>
+            <p>포트폴리오를 정리하면서 2023년에 만든 CHROMA 코드를 다시 열었습니다. 당시에도 발견했지만 원인을 찾지 못해 그대로 둔 버그가 있었는데, 지금 읽어 보니 원인이 바로 보였습니다. 이번에는 4개 페이지의 JS를 처음부터 끝까지 읽으면서, 3년 전 제 코드를 처음 보는 코드처럼 리뷰하고 고쳤습니다.</p>
+            <ol class="y-rules">
+              <li><b>화면은 그대로</b><span>FIX 01~07은 2023년 화면 배치와 연출 타이밍을 기준으로 고쳤습니다. 수정 전후 같은 시점의 화면을 나란히 놓고 비교했습니다. 구조를 바꾼 작업은 아래 CHROMA 2026에 따로 모았습니다.</span></li>
+              <li><b>같은 문법으로</b><span>2023년과 같은 jQuery로 고쳤습니다. 다음 사람이 읽을 때 문법이 섞이지 않게 하려는 것입니다.</span></li>
+              <li><b>재현하고, 다시 재기</b><span>고치기 전에 버그를 실제로 일으켜 숫자로 남기고, 고친 뒤 같은 방법으로 다시 쟀습니다.</span></li>
+            </ol>
+            <div class="y-nums">
+              <div><b>828 <i>→</i> 0</b><span>BRAND를 한 번 훑고 난 뒤에도 0.1초마다 계속 도는 setInterval</span></div>
+              <div><b>14,155 <i>→</i> 128</b><span>TREND를 한 번 훑는 동안 예약된 setTimeout</span></div>
+              <div><b>223 <i>→</i> 0</b><span>RECOMMEND를 한 번 훑는 동안 <code>colorP()</code> 호출에서 난 오류</span></div>
+              <div><b>4 <i>→</i> 1</b><span>페이지마다 복사돼 있던 메뉴 · 휠 이동 코드</span></div>
+            </div>
+            <p class="y-cap">측정: Chrome, 1920×1080, 로컬 파일. 페이지를 열고 6초 뒤 섹션 휠 이동으로 7칸 내렸다가 7칸 올라오는 동안 setTimeout · setInterval 호출 수와 페이지 오류(pageerror) 수를 셌습니다. 2026 값은 섹션 휠 이동을 유지한 FIX 작업본 기준입니다. <a href="https://github.com/GISANGYU/CHROMA2026/tree/main/docs/measure">측정 스크립트와 원본 기록</a></p>
+          </div>
+        </section>
+
+        <!-- FIX 01 -->
+        <section class="cs fx fx-main fx-v">
+        <div class="fx-side">
+          <h2><em>FIX 01</em>Selector</h2>
+          <figure class="fx-loop">
+            <div class="fa" data-fx01 data-mode="23" aria-label="2023 코드에서 연도 버튼을 누르면 팔레트 설명과 푸터 출처 목록이 같이 바뀌는 그림">
+              <div class="fa-code"><span class="fa-tag">2023</span><code class="fa-sel"></code></div>
+              <div class="fa-panes">
+                <div class="fa-pane fa-left">
+                  <p class="fa-lbl">#con1 · 연도별 팔레트</p>
+                  <div class="fa-years"><b class="on">2024</b><b>2023</b><b>2022</b><b>2021</b></div>
+                  <div class="fa-right"><span class="fa-cls">div.right</span><p class="fa-h">2024 COLOR TRENDS PALETTE</p><p class="fa-p">2024 COLOR TRENDS PALETTE 2024 COLOR TRENDS ...</p><div class="fa-sw"><i style="background:#d85f56"></i><i style="background:#e6bcac"></i><i style="background:#984f3c"></i><i style="background:#3c2c2c"></i></div></div>
+                </div>
+                <div class="fa-pane fa-foot">
+                  <p class="fa-lbl">#footer · 출처 16줄 중 8줄</p>
+                  <div class="fa-right fa-ul"><span class="fa-cls">ul.right</span><p class="fa-p">· <u>pantone.com</u></p><p class="fa-p">· <u>benjaminmoore.com</u></p><p class="fa-p">· <u>sherwin-williams.com</u></p><p class="fa-p">· <u>gucci.com</u></p><p class="fa-p">· <u>balenciaga.com</u></p><p class="fa-p">· <u>thombrowne.com</u></p><p class="fa-p">· <u>colorhunt.co</u></p><p class="fa-p">· <u>adobe color</u></p></div>
+                </div>
+                <svg class="fa-cur" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 2l15 11.5-6.6.9 3.9 7.6-2.9 1.5-3.9-7.7L3 20.5z" fill="#fff" stroke="#111" stroke-width="1.4" stroke-linejoin="round"/></svg>
+              </div>
+              <p class="fa-res">&nbsp;</p>
+            </div>
+            <figcaption>2023 코드에서 연도 버튼을 누르는 상황을 줄여 그린 예시입니다. 팔레트 설명(왼쪽)과 푸터 출처 목록(오른쪽)이 같은 class 이름 <code>right</code>를 써서, 버튼 하나에 양쪽이 같이 바뀝니다.</figcaption>
+          </figure>
+        </div>
+          <div class="sp-body">
+            <p class="fx-k">INDEX · 2023 COLOR TRENDS PALETTE</p>
+            <p class="sp-big">연도 버튼을 누르면 푸터가 바뀌던 문제</p>
+            <div class="fx-sym">
+              <p><b>증상</b>두 번째 섹션에서 연도 버튼을 누르면, 맨 아래 푸터의 출처 목록 16줄이 모두 “2023 COLOR TRENDS PALETTE …”로 바뀝니다. 출처 링크도 사라집니다.</p>
+              <p><b>2023년</b>당시에도 확인한 문제였습니다. 연도 버튼 코드는 팔레트 제목과 설명만 바꾼다고 생각했기 때문에 푸터가 바뀌는 원인을 찾지 못했고, 결국 고치지 못한 채 넘어갔습니다.</p>
+            </div>
+            <figure class="fx-shot">
+              <img src="assets/work/chroma/footer_2023.jpg" alt="2023년 원본: 연도 버튼을 누른 뒤 푸터 출처 목록이 전부 2023 COLOR TRENDS PALETTE 문구로 바뀐 화면" loading="lazy" />
+              <figcaption>2023 원본 · 2023 버튼을 누른 뒤의 푸터</figcaption>
+            </figure>
+<pre class="cd cd-l"><code><i>// 2023 · script.js</i>
+} else if (j == 1) {
+  $(".right h2").text("2023 COLOR TRENDS PALETTE");
+  $(".right p").text(
+    "2023 COLOR TRENDS PALETTE 2023 COLOR TRENDS PALETTE 2023 COLOR TRENDS PALETTE"
+  );
+}</code></pre>
+            <p><b>원인</b> <code>$(".right p")</code>는 문서 전체에서 class가 right인 요소 안의 p를 전부 찾습니다. 팔레트 설명이 들어 있는 <code>#con1 .right</code>만 있을 거라고 생각했는데, 푸터 출처 목록도 <code>&lt;ul class="right"&gt;</code>였습니다. 게다가 <code>.text()</code>는 요소 안을 글자 하나로 통째로 바꾸기 때문에, p 안에 있던 링크(a)와 점(span)까지 지워졌습니다. 당시에는 선택자가 문서 전체에서 몇 개를 잡는지 확인하지 않았습니다.</p>
+
+            <div class="sel-demo" data-sel-demo data-mode="all">
+              <div class="sel-bar">
+                <button type="button" class="on" data-sel="all"><code>$(".right p")</code></button>
+                <button type="button" data-sel="scoped"><code>$("#con1 .right &gt; p")</code></button>
+                <span class="sel-count"><b>17</b>개 선택됨</span>
+              </div>
+              <div class="sel-page" aria-hidden="true">
+                <div class="sp-sec sp-con1"><span class="sp-lbl">#con1</span><div class="sp-left"><i></i><i></i><i></i><i></i></div><div class="sp-right"><span class="sp-lbl">.right</span><em class="h">h2</em><em class="p hit-a hit-s">p</em><div class="sp-pal"></div></div></div>
+                <div class="sp-sec sp-mid"><span class="sp-lbl">#con2 · #con4</span></div>
+                <div class="sp-sec sp-foot"><span class="sp-lbl">#footer</span><div class="sp-logo"></div><div class="sp-right sp-ul"><span class="sp-lbl">ul.right</span>
+                  <div class="sp-col"><em class="p hit-a">p</em><em class="p hit-a">p</em><em class="p hit-a">p</em><em class="p hit-a">p</em><em class="p hit-a">p</em><em class="p hit-a">p</em><em class="p hit-a">p</em><em class="p hit-a">p</em></div>
+                  <div class="sp-col"><em class="p hit-a">p</em><em class="p hit-a">p</em><em class="p hit-a">p</em><em class="p hit-a">p</em></div>
+                  <div class="sp-col"><em class="p hit-a">p</em><em class="p hit-a">p</em><em class="p hit-a">p</em><em class="p hit-a">p</em></div>
+                </div></div>
+              </div>
+              <p class="sel-note">index.html을 줄인 그림입니다. 버튼을 눌러 두 선택자가 잡는 p를 비교해 보세요.</p>
+            </div>
+
+<pre class="cd cd-l cd-diff"><code><i>// 2026 · script.js</i>
+<span class="del">  $(".right h2").text("2023 COLOR TRENDS PALETTE");</span><span class="del">  $(".right p").text("2023 COLOR TRENDS PALETTE ...");</span><span class="add">  var YEARS = ["2024", "2023", "2022", "2021"];</span><span class="add">  var $paletteTitle = $("#con1 .right &gt; h2");</span><span class="add">  var $paletteDesc  = $("#con1 .right &gt; p");</span><span class="add">  ...</span><span class="add">  var label = YEARS[j] + " COLOR TRENDS PALETTE";</span><span class="add">  $paletteTitle.text(label);</span><span class="add">  $paletteDesc.text([label, label, label].join(" "));</span></code></pre>
+            <p><b>수정</b> 선택자를 <code>#con1</code> 안의 직계 자식으로 좁혔습니다. 연도마다 if 문으로 4번 반복하던 문구는 연도 배열 하나에서 만들도록 바꿔, 연도가 늘어도 배열에 한 줄만 추가하면 됩니다.</p>
+            <figure class="fx-shot">
+              <img src="assets/work/chroma/footer_2026.jpg" alt="2026년 수정본: 연도 버튼을 누른 뒤에도 푸터 출처 목록이 그대로인 화면" loading="lazy" />
+              <figcaption>2026 수정본 · 같은 조작 뒤의 푸터. 의도했던 출처 링크 16개가 그대로 남습니다</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <!-- FIX 02 -->
+        <section class="cs fx fx-v">
+          <div class="fx-side">
+            <h2><em>FIX 02</em>State</h2>
+            <figure class="fx-loop">
+              <video data-loop src="assets/work/chroma/fx02_loop.mp4" poster="assets/work/chroma/fx02_loop_poster.jpg" muted loop playsinline preload="none"></video>
+              <figcaption><b>2023 원본 녹화</b> · 위 화살표 → 팝업 버튼 → 위 화살표. 팝업은 열리지 않고, 마지막 화살표에서 방금 본 조합이 다시 나옵니다.</figcaption>
+            </figure>
+          </div>
+          <div class="sp-body">
+            <p class="fx-k">INDEX · COLOR RECOMMEND</p>
+            <p class="sp-big">변수 하나를 두 기능이 같이 쓰던 문제</p>
+            <p><b>증상</b> 추천 보드에서 위 화살표를 한 번 누른 다음 팝업 버튼을 누르면 팝업이 열리지 않습니다. 그 뒤 화살표를 다시 누르면 지금 보고 있는 조합이 한 번 더 나옵니다.</p>
+            <div class="cd-pair">
+<pre class="cd"><code><i>// 화살표: 보드 번호</i>
+let count = 0;
+$("#con2 .up").on("click", function () {
+  if (count == 0) { count++; ... }
+});
+
+<i>// 팝업 버튼: 열림 여부</i>
+$(".pop_btn").on("click", function () {
+  if (count == 0) {
+    $(".pop").addClass("on");
+    count++;
+  } else {
+    $(".pop").removeClass("on");
+    count = 0;
+  }
+});</code></pre>
+<pre class="cd cd-diff"><code><i>// 2026: 상태마다 변수 하나</i>
+<span class="add">var boardIndex = 0;   // 보드 번호 0~3</span><span class="add">var popOpen = false;  // 팝업 열림</span>
+<span class="add">function flipBoard(step, cls) {</span><span class="add">  boardIndex = (boardIndex + step + 4) % 4;</span><span class="add">  ...</span><span class="add">}</span>
+$(".pop_btn").on("click", function () {
+<span class="add">  popOpen = !popOpen;</span><span class="add">  $(".pop").toggleClass("on", popOpen);</span>});</code></pre>
+            </div>
+            <p><b>원인</b> 보드 번호를 세던 <code>count</code>를 팝업 버튼이 ‘열렸는지’ 표시로도 썼습니다. 화살표를 눌러 count가 1이 되면 팝업 버튼은 이미 열려 있다고 보고 닫는 쪽 코드를 실행하고, count를 0으로 되돌립니다. 보드는 1번 조합을 보여 주는데 번호는 0이 되니, 다음 화살표에서 1번 조합이 다시 나옵니다.</p>
+            <p><b>수정</b> 보드 번호와 팝업 상태를 다른 변수로 나눴습니다. 위 · 아래 화살표의 if 문 여덟 갈래도 나머지 연산 한 줄로 줄였고, 4개의 case 함수에 흩어져 있던 색과 이름은 배열 하나로 모았습니다.</p>
+            <aside class="talk">
+              <p class="talk-k">닌자코드?!</p>
+              <p>2023년 코드를 읽다 보면 <code>i</code>, <code>j</code>, <code>count</code>, <code>checkY</code>, <code>btn_circle1</code> 같은 이름이 계속 나옵니다. 그때는 저만 알아보면 된다고 생각하고 지었는데, 이렇게 이름만 봐서는 무슨 일을 하는지 알 수 없는 코드를 흔히 닌자 코드라고 하죠. 지금 보면서 저는 만들 때 기억이 있으니 읽히지만, 처음 보는 사람이 이 코드를 이해할 수 있을까 하는 생각이 들었습니다. 위의 <code>count</code> 버그는 변수 하나를 두 기능이 같이 쓴 게 원인인데, 이름이 ‘무엇을 세는지’ 말해 주지 않으니 그걸 알아차리기도 어려웠습니다. 그래서 2026 코드에서는 상태를 나누는 김에 이름만 봐도 역할이 보이게 바꿨습니다. 짧은 반복문의 <code>i</code>, <code>j</code>는 그대로 둬도 괜찮지만, 여러 함수가 같이 보는 상태값은 이름이 설명이 돼야 한다고 생각합니다.</p>
+              <table class="talk-tbl">
+                <thead><tr><th>2023</th><th>하던 일</th><th>2026</th></tr></thead>
+                <tbody>
+                  <tr><td><code>count</code></td><td>추천 보드 번호 + 팝업 열림 여부</td><td><code>boardIndex</code> · <code>popOpen</code></td></tr>
+                  <tr><td><code>checkY</code></td><td>브랜드 포스트 몇 번째 장인지</td><td><code>postIndex</code></td></tr>
+                  <tr><td><code>transYpx</code></td><td>포스트 한 장 이동 거리 650px</td><td><code>POST_STEP</code></td></tr>
+                  <tr><td><code>btn_circle1</code>~<code>4</code></td><td>ALL · 브랜드 3개 토글 상태</td><td><code>FILTERS[n].on</code></td></tr>
+                  <tr><td><code>con1up</code> ~ <code>con4up</code></td><td>섹션별 색 칩 올리기 (거의 같은 함수 4개)</td><td><code>showBrand(id)</code></td></tr>
+                  <tr><td><code>changeI</code></td><td>MORE 버튼 색 순서</td><td><code>moreColorIndex</code></td></tr>
+                </tbody>
+              </table>
+            </aside>
+          </div>
+        </section>
+
+        <!-- FIX 03 -->
+        <section class="cs fx fx-v">
+          <div class="fx-side">
+            <h2><em>FIX 03</em>Timer</h2>
+            <figure class="fx-loop">
+              <video data-loop src="assets/work/chroma/fx03_loop.mp4" poster="assets/work/chroma/fx03_loop_poster.jpg" muted loop playsinline preload="none"></video>
+              <figcaption><b>2023 원본 녹화</b> · BRAND를 섹션 단위로 내려갔다 올라오는 동안. 오른쪽 위 숫자는 setInterval · clearInterval 호출을 세는 코드를 페이지에 넣어 띄운 값입니다.</figcaption>
+            </figure>
+          </div>
+          <div class="sp-body">
+            <p class="fx-k">BRAND · TREND · RECOMMEND</p>
+            <p class="sp-big">스크롤할 때마다 쌓이던 타이머</p>
+            <p><b>증상</b> 페이지를 오래 보고 있을수록 스크롤이 무거워집니다. BRAND 페이지를 한 번 내려갔다 올라오면, 할 일이 끝난 setInterval 828개가 0.1초마다 계속 돕니다.</p>
+<pre class="cd cd-l"><code><i>// 2023 · brand.js</i>
+$(window).on("scroll", function () {
+  var scroll = $(this).scrollTop();
+  if (scroll &gt;= pos1 &amp;&amp; scroll &lt; pos2) {
+    let j = -1;
+    function con1up() {
+      if (j &lt; 100) {  <i>//무한으로 반복되는거 방지하는 조건문</i>
+        $("#con1  .colorbox").find("li").eq(j).css({ ... });
+        j++;
+      }
+    }
+    con1up();
+    setTimeout(function () {
+      conbox = setInterval(con1up, 100);
+    }, 500);
+  }
+  ...</code></pre>
+            <p><b>원인</b> scroll 이벤트는 스크롤하는 동안 1초에도 수십 번 들어옵니다. 그때마다 새 setInterval을 만들고 지우지 않았습니다. 2023년에도 무한 반복이 걱정돼서 <code>j &lt; 100</code> 조건을 넣었지만, 이 조건은 함수 안의 작업만 멈출 뿐 타이머 자체는 끄지 못합니다. 색 칩은 4개인데 100까지 세고, 그 뒤로도 빈 함수가 계속 불립니다.</p>
+            <p>TREND와 RECOMMEND는 같은 구조로 setTimeout을 쌓았습니다. TREND는 섹션에 닿아 있는 동안 스크롤 이벤트마다 카드 fadeIn 40건을 새로 예약해서 한 번 훑는 동안 14,155번이 예약됐고, RECOMMEND는 이 자리에서 만들지 않은 함수 <code>colorP()</code>를 불러 스크롤할 때마다 오류가 났습니다(223회).</p>
+<pre class="cd cd-l cd-diff"><code><i>// 2026 · common.js</i>
+<span class="add">function once(fn) {</span><span class="add">  var done = false;</span><span class="add">  return function () {</span><span class="add">    if (done) return;</span><span class="add">    done = true;</span><span class="add">    fn.apply(this, arguments);</span><span class="add">  };</span><span class="add">}</span>
+<i>// 2026 · brand.js: 섹션마다 한 번, 칩을 다 올리면 멈춤</i>
+<span class="add">var timer = setInterval(function () {</span><span class="add">  if (j &gt;= $chips.length) { clearInterval(timer); return; }</span><span class="add">  $chips.eq(j).css({ ... });</span><span class="add">  j++;</span><span class="add">}, 100);</span></code></pre>
+            <p><b>수정</b> 섹션 등장 연출을 <code>once()</code>로 감싸 처음 닿았을 때 한 번만 실행하고, setInterval은 마지막 요소를 처리한 뒤 <code>clearInterval</code>로 멈춥니다. RECOMMEND의 <code>colorP()</code> 호출은 삭제했습니다.</p>
+            <table class="y-tbl">
+              <thead><tr><th>한 번 훑는 동안</th><th>2023</th><th>2026</th></tr></thead>
+              <tbody>
+                <tr><td>BRAND · 계속 도는 setInterval</td><td>828</td><td>0</td></tr>
+                <tr><td>TREND · 예약된 setTimeout</td><td>14,155</td><td>128</td></tr>
+                <tr><td>RECOMMEND · 예약된 setTimeout</td><td>4,770</td><td>67</td></tr>
+                <tr><td>RECOMMEND · <code>colorP()</code> 오류</td><td>223</td><td>0</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- FIX 04 -->
+        <section class="cs fx fx-v">
+          <div class="fx-side">
+            <h2><em>FIX 04</em>Index</h2>
+            <figure class="fx-loop">
+              <video data-loop src="assets/work/chroma/fx04_loop.mp4" poster="assets/work/chroma/fx04_loop_poster.jpg" muted loop playsinline preload="none"></video>
+              <figcaption><b>2023 원본 녹화</b> · 왼쪽 위 목록은 글자 span에 스타일이 들어간 순서를 기록한 것입니다. 첫 호출이 빨간 점선의 빈 span을 집습니다.</figcaption>
+            </figure>
+          </div>
+          <div class="sp-body">
+            <p class="fx-k">4개 페이지 · 첫 화면 제목</p>
+            <p class="sp-big">제목 끝에 붙어 있던 빈 span</p>
+            <p>4개 페이지 첫 화면 제목은 모두 마지막에 빈 <code>&lt;span&gt;&lt;/span&gt;</code>이 하나씩 붙어 있습니다. 2023년 코드를 다시 읽고 나서야 이게 왜 있는지 알았습니다.</p>
+            <div class="cd-pair">
+<pre class="cd"><code><i>&lt;!-- index.html --&gt;</i>
+&lt;h2&gt;
+  &lt;span&gt;C&lt;/span&gt;
+  &lt;span&gt;H&lt;/span&gt;
+  ...
+  &lt;span&gt;A&lt;/span&gt;
+  <b class="mark">&lt;span&gt;&lt;/span&gt;</b>
+&lt;/h2&gt;</code></pre>
+<pre class="cd"><code><i>// script.js</i>
+let i = -1;
+function up() {
+  if (i &lt; 10) {
+    $(innerH2).find("span")<b class="mark">.eq(i)</b>.css({
+      transform: "translateY(0%)",
+      opacity: "100%",
+    });
+    i++;
+  }
+}</code></pre>
+            </div>
+            <p><b>원인</b> i가 -1에서 시작합니다. jQuery의 <code>.eq(-1)</code>은 오류가 아니라 ‘뒤에서 첫 번째’, 즉 마지막 span을 집습니다. 마지막 span이 글자였다면 A가 C보다 먼저 올라와 바로 눈에 띄었을 텐데, 끝에 빈 span이 붙어 있어서 첫 호출은 빈 칸을 올리고 화면에는 아무 일도 없는 것처럼 보였습니다. 결과적으로 빈 span 때문에 순서 버그가 화면에 드러나지 않았습니다.</p>
+            <p><b>수정</b> 글자 올리기를 공통 함수 하나로 만들고, 0번 글자부터 시작해 마지막 글자 다음에 interval을 멈춥니다. 빈 span 4개는 지웠습니다. 원본에서는 첫 호출이 빈 span에 쓰였으니, 첫 글자가 올라오는 시점은 그만큼 늦춰 2023년과 같게 맞췄습니다.</p>
+<pre class="cd cd-l cd-diff"><code><i>// 2026 · common.js</i>
+<span class="add">function revealLetters(selector, gap, transition) {</span><span class="add">  var $spans = $(selector).find("span");</span><span class="add">  var i = 0;</span><span class="add">  var timer = setInterval(function () {</span><span class="add">    if (i &gt;= $spans.length) { clearInterval(timer); return; }</span><span class="add">    $spans.eq(i).css({ transform: "translateY(0%)", transition: transition, opacity: "100%" });</span><span class="add">    i++;</span><span class="add">  }, gap);</span><span class="add">}</span></code></pre>
+          </div>
+        </section>
+
+        <!-- FIX 05 -->
+        <section class="cs fx fx-v">
+          <div class="fx-side">
+            <h2><em>FIX 05</em>Range</h2>
+            <figure class="fx-loop">
+              <video data-loop src="assets/work/chroma/fx05_loop.mp4" poster="assets/work/chroma/fx05_loop_poster.jpg" muted loop playsinline preload="none"></video>
+              <figcaption><b>2023 원본 녹화</b> · 빨간 테두리가 벤자민무어 12번째 카드입니다. 팬톤 토글을 끄면 이 카드도 같이 사라집니다.</figcaption>
+            </figure>
+          </div>
+          <div class="sp-body">
+            <p class="fx-k">TREND · 브랜드 필터</p>
+            <p class="sp-big">팬톤을 끄면 벤자민무어 카드도 하나 꺼지던 문제</p>
+            <p><b>증상</b> 팬톤 토글을 끄면 팬톤 카드 15장과 함께 벤자민무어 마지막 카드 1장이 같이 사라집니다. 셔윈 윌리엄스를 끄면 팬톤 마지막 카드 1장이 같이 사라집니다.</p>
+            <div class="rg-demo" data-range-demo>
+              <div class="rg-row" data-row="2023"><span class="rg-lbl">2023 · 카드 번호 범위</span><div class="rg-cells"></div></div>
+              <div class="rg-row" data-row="2026"><span class="rg-lbl">2026 · 카드의 브랜드 이름</span><div class="rg-cells"></div></div>
+              <ul class="rg-key"><li><i class="k-b"></i>벤자민무어 12장</li><li><i class="k-p"></i>팬톤 15장</li><li><i class="k-s"></i>셔윈 윌리엄스 9장</li><li><i class="k-off"></i>팬톤을 껐을 때 사라지는 카드</li><li><i class="k-x"></i>같이 사라지면 안 되는 카드</li></ul>
+            </div>
+<pre class="cd cd-l"><code><i>// 2023 · year.js</i>
+for (let i = 0;  i &lt; 12; i++) { ... }   <i>// 벤자민무어  0~11</i>
+for (let i = 11; i &lt; 27; i++) { ... }   <i>// 팬톤       11~26</i>
+for (let i = 26; i &lt; 36; i++) { ... }   <i>// 셔윈 윌리엄스 26~35</i></code></pre>
+            <p><b>원인</b> 카드를 순서 번호 범위로 끄고 켰는데, 두 번째와 세 번째 범위의 시작이 한 칸씩 앞으로 겹쳤습니다. 카드 순서가 바뀌거나 한 장만 추가돼도 범위를 전부 다시 세야 하는 구조이기도 했습니다.</p>
+            <p><b>수정</b> 번호 대신 카드에 이미 적혀 있는 브랜드 이름(h3)으로 카드를 고릅니다. 버튼 4개에 각각 있던 거의 같은 클릭 코드 4벌도 브랜드 목록 하나를 도는 코드로 합쳤습니다. 함께, 토글 원과 물방울 버튼 원이 같은 <code>.circle</code> 클래스를 쓰고 있어서 토글 코드가 물방울 원까지 잡던 것도 <code>.buttonC</code> 안으로 좁혔습니다.</p>
+          </div>
+        </section>
+
+        <!-- FIX 06 -->
+        <section class="cs fx fx-v">
+          <div class="fx-side">
+            <h2><em>FIX 06</em>Copy</h2>
+            <figure class="fx-loop">
+              <video data-loop src="assets/work/chroma/fx06_loop.mp4" poster="assets/work/chroma/fx06_loop_poster.jpg" muted loop playsinline preload="none"></video>
+              <figcaption><b>2023 원본 녹화</b> · 오른쪽 위 상자는 누른 견본의 색과 클립보드에 들어간 값을 나란히 띄운 것입니다. 1 · 2번은 다르고 5번은 같습니다.</figcaption>
+            </figure>
+          </div>
+          <div class="sp-body">
+            <p class="fx-k">TREND · 클릭 복사</p>
+            <p class="sp-big">보이는 색과 복사되는 색이 다르던 문제</p>
+            <p><b>증상</b> TREND 카드의 견본을 누르면 HEX가 복사되는데, 1~4번 카드는 화면에 보이는 견본과 다른 색이 복사됩니다.</p>
+            <div class="cp-map" aria-label="카드 1~6번의 견본색과 복사되는 값 비교">
+              <div class="cp-h"><span></span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span></div>
+              <div class="cp-r"><span class="cp-l">견본에 칠한 색<small>1~4: 코드에 직접 · 5~: colors[i - 4]</small></span>
+                <i style="--c:#d85f56">d85f56</i><i style="--c:#e6bcac">e6bcac</i><i style="--c:#984f3c">984f3c</i><i style="--c:#3c2c2c">3c2c2c</i><i style="--c:#bba04f">bba04f</i><i style="--c:#d7ced1">d7ced1</i></div>
+              <div class="cp-r"><span class="cp-l">복사한 값<small>allColors[index]</small></span>
+                <i style="--c:#f3958e" class="ng">f3958e</i><i style="--c:#ffebe4" class="ng">ffebe4</i><i style="--c:#ba7765" class="ng">ba7765</i><i style="--c:#7b6060" class="ng">7b6060</i><i style="--c:#bba04f">bba04f</i><i style="--c:#d7ced1">d7ced1</i></div>
+              <div class="cp-r cp-res"><span class="cp-l">결과</span><b class="x">다름</b><b class="x">다름</b><b class="x">다름</b><b class="x">다름</b><b>같음</b><b>같음</b></div>
+            </div>
+<pre class="cd cd-l"><code><i>// 2023 · year.js: 같은 색 데이터를 세 군데에서 관리</i>
+const allColors = ["#f3958e", "#ffebe4", "#ba7765", "#7b6060", "#bba04f", ...];  <i>// 36색, 복사용</i>
+const colors    = ["#bba04f", "#d7ced1", ...];                                <i>// 32색, 5번 카드부터 칠하기용</i>
+
+$(".white_con").eq(0).find(".color_box").css({ backgroundColor: "#d85f56" });  <i>// 1~4번은 직접</i>
+...
+for (let i = 4; i &lt;= 35; i++) {
+  $(".white_con").eq(i).find(".color_box").css({ backgroundColor: <b class="mark">colors[i - 4]</b> });
+}
+
+$(".white_con &gt; .color_box").on("click", function () {
+  var index = $(".color_box").index(this);
+  copyToClipboard(<b class="mark">allColors[index]</b>);
+});</code></pre>
+            <p><b>원인</b> 같은 색 데이터를 배열 하나로 관리하지 않고 세 군데로 나눠 두었습니다. 1~4번 견본은 코드에 색을 직접 적었고, 5번부터는 <code>colors</code> 배열에서 <code>i - 4</code>번째를, 복사는 또 다른 배열 <code>allColors</code>에서 <code>index</code>번째를 꺼냈습니다. 5번부터는 두 배열의 값이 우연히 맞았지만, 1~4번은 <code>allColors</code>에 견본색이 아니라 카드 바탕색이 들어 있어서 다른 값을 꺼내 왔습니다.</p>
+<pre class="cd cd-l cd-diff"><code><i>// 2026 · year.js: 견본색 배열 하나로 칠하기와 복사를 같이</i>
+<span class="add">var SWATCH = BASE.map(function (c, i) { return SWATCH_OVERRIDE[i] || c; });</span><span class="add"> </span><span class="add">$card.find(".color_box").css({ backgroundColor: SWATCH[i] });</span><span class="add">$card.children(".color_box").data("hex", SWATCH[i]);   // 칠한 값을 요소에 같이 저장</span><span class="add"> </span><span class="add">copyToClipboard($(this).data("hex"));                  // 복사는 저장한 값 그대로</span></code></pre>
+            <p><b>수정</b> 견본색을 <code>SWATCH</code> 배열 하나로 만들고, 칠할 때 그 값을 요소에 같이 저장해 복사할 때 그대로 꺼냅니다. 칠하는 값과 복사하는 값이 같은 곳에서 나오니 어긋날 수가 없습니다. 2025 트렌드 컬러 섹션은 “색상을 클릭해 색상코드를 복사하세요”라는 안내만 있고 클릭 코드가 없었는데, 같은 복사 함수를 연결했습니다.</p>
+          </div>
+        </section>
+
+        <!-- FIX 07 -->
+        <section class="cs fx">
+          <h2><em>FIX 07</em>Duplicate</h2>
+          <div class="sp-body">
+            <p class="fx-k">4개 페이지 공통</p>
+            <p class="sp-big">페이지마다 복사된 코드를 한 곳으로</p>
+            <p>전체 메뉴, 섹션 휠 이동, 헤더 색 바꾸기, 제목 글자 올리기는 4개 페이지 JS에 거의 같은 코드로 들어 있었습니다. 2023년에는 페이지를 하나 만들 때마다 앞 페이지 코드를 복사해 시작했기 때문입니다. 그래서 휠 이동을 고치려면 파일 4개를 똑같이 고쳐야 했습니다.</p>
+            <div class="dup">
+              <div class="dup-col">
+                <p class="dup-h">2023</p>
+                <ul>
+                  <li><b>script.js</b><span class="t-m">메뉴</span><span class="t-w">휠 이동</span><span class="t-h">헤더 색</span><span class="t-t">글자</span><span>페이지 기능</span></li>
+                  <li><b>year.js</b><span class="t-m">메뉴</span><span class="t-w">휠 이동</span><span class="t-h">헤더 색</span><span class="t-t">글자</span><span>페이지 기능</span></li>
+                  <li><b>recommend.js</b><span class="t-m">메뉴</span><span class="t-w">휠 이동</span><span class="t-h">헤더 색</span><span class="t-t">글자</span><span>페이지 기능</span></li>
+                  <li><b>brand.js</b><span class="t-m">메뉴</span><span class="t-w">휠 이동</span><span class="t-t">글자</span><span>페이지 기능</span></li>
+                </ul>
+              </div>
+              <div class="dup-col">
+                <p class="dup-h">2026</p>
+                <ul>
+                  <li class="dup-common"><b>common.js</b><span class="t-m">메뉴</span><span class="t-w">휠 이동</span><span class="t-h">헤더 색</span><span class="t-t">글자</span></li>
+                  <li><b>script.js</b><span>페이지 기능</span></li>
+                  <li><b>year.js</b><span>페이지 기능</span></li>
+                  <li><b>recommend.js</b><span>페이지 기능</span></li>
+                  <li><b>brand.js</b><span>페이지 기능</span></li>
+                </ul>
+              </div>
+            </div>
+            <p>공통 파일로 옮기면서 세 가지를 같이 고쳤습니다.</p>
+            <ul class="y-list">
+              <li><b>휠 이동</b><code>if ($(elmSelecter).next() != undefined)</code>는 항상 true입니다. jQuery는 찾은 요소가 없어도 빈 객체를 돌려주기 때문입니다. 그래서 마지막 섹션에서 휠을 내리면 <code>.offset()</code>이 undefined라 에러가 나는데, 바로 아래 try/catch가 에러를 잡아 버려 콘솔에도 남지 않았습니다. <code>.length</code>로 다음 섹션이 있는지 확인하도록 바꾸고, 전역 <code>window.event</code> 대신 핸들러로 넘어오는 이벤트 객체를 씁니다.</li>
+              <li><b>메뉴</b>전체 메뉴 문구 슬라이드가 메뉴를 닫아 둔 동안에도 3초마다 돌았습니다. 메뉴를 열 때 시작하고 닫을 때 멈춥니다.</li>
+              <li><b>헤더 색</b>스크롤 이벤트마다 헤더 요소 4종류의 색을 다시 칠했습니다. 지금 색을 기억해 두고 바뀔 때만 칠합니다.</li>
+            </ul>
+            <div class="y-next">
+              <p class="y-next-k">구조부터 다시 본다면</p>
+              <p><b>섹션 단위 휠 이동을 부드러운 스크롤로</b>2023년에는 휠 한 번에 한 화면씩 넘어가는 풀페이지 스크롤이 많이 쓰였고, CHROMA도 4개 페이지 전부 이 방식입니다. 다시 써 보니 문제가 보였습니다. 마우스 휠은 한 칸씩, 트랙패드는 작은 값이 연달아 들어와서 사용자마다 넘어가는 느낌이 다르고, 기본 스크롤을 막기 때문에 스크롤바와 키보드로는 이동이 안 되며 화면보다 긴 섹션은 끝까지 볼 수 없습니다. 위의 수정은 이 방식을 유지한 채 고친 것이고, 다시 만든다면 섹션 단위 이동을 빼고 사이트 전체를 부드러운 스크롤로 바꾸는 쪽을 택합니다. 이 구조 변경은 아래 CHROMA 2026에서 따로 진행했습니다.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 그 밖에 -->
+        <section class="cs fx">
+          <h2><em>ETC</em>Small Fixes</h2>
+          <div class="sp-body">
+            <table class="y-tbl y-etc">
+              <thead><tr><th>위치</th><th>2023</th><th>2026</th></tr></thead>
+              <tbody>
+                <tr><td>INDEX 브랜드 포스트</td><td>배경 클래스를 지우는 목록에 없는 이름 <code>background-change1</code>이 들어 있어, 첫 배경 클래스가 지워지지 않고 남음. CSS 순서 덕분에 화면은 맞게 보였음</td><td>실제 클래스 이름 배열 하나로 지우고 붙임</td></tr>
+                <tr><td>INDEX MORE 버튼</td><td>36색 배열인데 30에서 0으로 돌아가 31~35번 색이 나오지 않음</td><td>배열 길이로 순환</td></tr>
+                <tr><td>INDEX 첫 진입</td><td><code>overflowY: "none"</code>은 없는 값이라 무시되고 앞에서 넣은 hidden이 남음. 결과적으로 스크롤바 없이 휠 이동만 되는 상태였음</td><td>그 동작을 의도로 보고 hidden을 명시</td></tr>
+                <tr><td>INDEX</td><td>페이지에 없는 <code>#con3</code>의 드래그 · 블러 코드, 없는 <code>.rec0</code>~<code>.rec9</code>에 이벤트 10번 연결</td><td>삭제, 실제 있는 조합 4개에만 연결</td></tr>
+                <tr><td>TREND</td><td>물방울 버튼용 SVG 필터가 카드 36장마다 같은 <code>id="goo"</code>로 복사됨</td><td>문서 앞에 하나만 둠</td></tr>
+                <tr><td>RECOMMEND</td><td>jQuery는 CDN에서, 다른 페이지는 로컬 파일에서 불러옴. <code>$(document).ready</code> 안에 ready가 한 번 더 있음</td><td>로컬 파일로 통일, 중첩 제거</td></tr>
+                <tr><td>저장소</td><td>어디에서도 불러오지 않는 jQuery 2.1.4 · jQuery Easing 파일</td><td>삭제</td></tr>
+                <tr><td>공통</td><td>섹션 위치를 페이지를 열 때 한 번만 잼</td><td>이미지 로드 뒤와 창 크기가 바뀔 때 다시 잼</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- 확인 -->
+        <section class="cs fx">
+          <h2><em>CHECK</em>Verify</h2>
+          <div class="sp-body">
+            <p class="sp-big">화면은 그대로인지</p>
+            <p>4개 페이지를 섹션마다 같은 시점에서 수정 전후 22장을 픽셀 단위로 비교했습니다. 배경 영상과 3초마다 넘어가는 브랜드 포스트처럼 시간에 따라 바뀌는 부분을 빼면 차이가 없었습니다. 같은 버전끼리 비교해 봤을 때 생기는 차이(1% 미만)와 같은 수준입니다.</p>
+            <ul class="y-list">
+              <li><b>연도 탭</b>2023을 누른 뒤 푸터 링크 16개 유지</li>
+              <li><b>추천 보드</b>위 화살표 다음 팝업 버튼으로 팝업 열림</li>
+              <li><b>브랜드 필터</b>팬톤을 끄면 팬톤 15장만 사라짐</li>
+              <li><b>복사</b>1 · 2 · 5번 카드에서 견본과 같은 값 복사</li>
+              <li><b>전체 메뉴</b>4개 페이지 모두 열면 슬라이드 시작, 상자 확대 400%, 닫으면 타이머 0</li>
+            </ul>
+          </div>
+        </section>
+
+
+        <!-- ═══ CHROMA 2026 ═══ -->
+        <section class="cs fx fx-26" id="c2026">
+          <h2><em>2026</em>Build</h2>
+          <div class="sp-body">
+            <p class="fx-k">CHROMA 2026 · gisangyu.github.io/CHROMA2026</p>
+            <p class="sp-big">구조까지 바꾼 CHROMA 2026</p>
+            <p>FIX 01~07은 2023년 구조를 그대로 두고 고친 것입니다. 여기부터는 스크롤 방식, 모바일 화면, 첫 화면 로딩처럼 구조를 바꾼 내용이라 원본 저장소는 2023 버전으로 남겨 두고, 새 저장소 CHROMA2026에 따로 배포했습니다. PC 화면의 디자인과 로고 연출은 이어서 쓰고, 문법도 같은 jQuery입니다.</p>
+            <p class="p-links y-links"><a href="https://gisangyu.github.io/CHROMA2026/" target="_blank" rel="noopener">CHROMA 2026 열기 ↗</a><a href="https://github.com/GISANGYU/CHROMA2026" target="_blank" rel="noopener">GitHub ↗</a><a href="https://gisangyu.github.io/CHROMA/" target="_blank" rel="noopener">2023 원본 ↗</a></p>
+          </div>
+        </section>
+
+        <section class="cs fx">
+          <h2><em>NEW 01</em>Scroll</h2>
+          <div class="sp-body">
+            <p class="fx-k">4개 페이지 공통</p>
+            <p class="sp-big">섹션 단위 휠 이동을 부드러운 스크롤로</p>
+            <p>기본 스크롤을 다시 살리고, 움직임만 Lenis로 부드럽게 보간했습니다. 섹션 등장 연출은 페이지를 열 때 잰 위치값과 scroll 이벤트로 판단하던 것을 IntersectionObserver로 바꿔, 섹션이 화면에 들어오면 한 번 실행합니다. 헤더 글자색도 헤더 바로 아래에 어떤 섹션이 있는지 보고 바꿉니다.</p>
+<pre class="cd cd-l cd-diff"><code><i>// 2023: 휠을 막고 섹션 위치로 직접 이동, 연출은 위치값 비교</i>
+<span class="del">$(this).on("mousewheel DOMMouseScroll", function (e) { e.preventDefault(); ... });</span><span class="del">var pos2 = $("#con1").offset().top + baseLine;</span><span class="del">if (scroll &gt;= pos1 &amp;&amp; scroll &lt; pos2) { ... }</span><i>// 2026: 기본 스크롤 + 보간, 연출은 화면에 들어올 때</i>
+<span class="add">Chroma.initSmoothScroll();                 // Lenis, 메뉴가 열리면 멈춤</span><span class="add">Chroma.onEnter("#con1", showCards);       // IntersectionObserver, 한 번만</span><span class="add">Chroma.watchHeader({ "#visual": true, "#con1": false, ... });</span></code></pre>
+            <ul class="y-list">
+              <li><b>스크롤바 · 키보드</b>기본 스크롤을 막지 않으니 스크롤바를 끌거나 키보드로도 이동합니다.</li>
+              <li><b>화면보다 긴 섹션</b>RECOMMEND의 색상 사이트 소개처럼 한 화면을 넘는 섹션도 끝까지 내려 볼 수 있습니다.</li>
+              <li><b>위치값 다시 재기</b>창 크기가 바뀌거나 이미지가 늦게 들어와도 연출 시점이 어긋나지 않습니다. 위치값을 아예 쓰지 않기 때문입니다.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="cs fx">
+          <h2><em>NEW 02</em>Responsive</h2>
+          <div class="sp-body">
+            <p class="fx-k">css/responsive.css · css/mobile.css · 1600 · 1100 · 760px</p>
+            <p class="sp-big">모바일은 줄이지 않고 기능부터 다시 짜기</p>
+            <p>2023년 CHROMA는 1920×1080 한 화면을 기준으로 px 값을 맞춘 사이트입니다. 처음에는 원본 CSS 뒤에 반응형 파일 하나를 붙여 섹션을 세로로 쌓고, JS가 px로 움직이는 묶음은 <code>zoom</code>으로 통째로 줄였습니다. 태블릿까지는 이걸로 충분했는데, 모바일에서는 PC 구조를 그대로 줄인 화면이 됐습니다. 토글 4개를 지키느라 카드 비율이 깨지고, 헤더에는 링크 3개가 작게 붙어 있고, 쓰지 않는 복사 기능과 사진 연출까지 그대로 내려왔습니다.</p>
+            <p>그래서 760px 이하는 <code>css/mobile.css</code>로 따로 짰습니다. 기준은 “휴대폰에서 이 페이지로 뭘 하려고 들어왔나”입니다. PC 화면은 바꾸지 않았습니다.</p>
+            <figure class="fx-shot"><img src="assets/work/chroma/resp_mobile_ba.jpg" alt="390px 폭에서 이전 반응형과 다시 짠 모바일을 비교한 화면. TREND는 큰 제목과 토글 4개가 한 화면을 차지하던 것이 필터 탭과 2열 카드로 바뀌었고, 헤더는 링크 3개 대신 햄버거 버튼과 페이지 목록 메뉴로 바뀌었다" loading="lazy" /><figcaption>390px · 왼쪽 두 칸은 TREND, 오른쪽 두 칸은 헤더와 메뉴</figcaption></figure>
+            <ul class="y-list">
+              <li><b>헤더</b>로고와 햄버거 버튼만 둡니다. 페이지 이동은 메뉴를 열면 나오는 목록에서 하고, 지금 있는 페이지는 색으로 표시합니다. PC 메뉴의 사진 칸과 흐르는 문구는 모바일에서 뺐습니다.</li>
+              <li><b>비주얼은 INDEX만</b>첫인상을 맡는 INDEX는 영상과 로고 연출을 남기고, TREND · RECOMMEND · BRAND는 영상 · 사진 · 장식 연출을 모두 빼고 색 정보만 남겼습니다.</li>
+              <li><b>TREND</b>왼쪽에 세로로 서 있던 브랜드 토글은 카드 목록 위에 붙어 따라오는 필터 탭이 됐습니다. 카드는 2열로 놓고, 손가락으로는 복사를 거의 쓰지 않아서 복사 대신 HEX를 카드에 바로 적었습니다.</li>
+              <li><b>RECOMMEND</b>색 조합 만들기는 미리보기 → 무드 버튼 → 입력 3칸 → 확인 순서로 세웠습니다. 입력칸과 버튼은 48px 높이로 키웠습니다. 다시 써 보다가 예시 버튼이 넣는 값에 #이 빠져 있어서 CHECK를 누르면 색이 안 바뀌는 버그도 찾아 고쳤습니다.</li>
+              <li><b>BRAND</b>사진 콜라주를 빼고 브랜드 소개와 색 칩만 남겼고, 칩마다 HEX를 적었습니다.</li>
+              <li><b>INDEX</b>연도 팔레트는 탭을 누르면 그 해 15색만 5열로 보여 주고, 추천 보드는 3색을 띠로 쌓고 이전 · 다음 버튼을 아래에 뒀습니다. 작은 포스트 묶음은 빼고 배경이 바뀌는 연출만 남겼습니다.</li>
+            </ul>
+            <div class="phones p3">
+              <figure><video data-loop src="assets/work/chroma/mobile_trend.mp4" poster="assets/work/chroma/mobile_trend_poster.jpg" muted loop playsinline preload="none"></video><figcaption>TREND · 필터 탭</figcaption></figure>
+              <figure><video data-loop src="assets/work/chroma/mobile_recommend.mp4" poster="assets/work/chroma/mobile_recommend_poster.jpg" muted loop playsinline preload="none"></video><figcaption>RECOMMEND · 조합 만들기</figcaption></figure>
+              <figure><video data-loop src="assets/work/chroma/mobile_menu.mp4" poster="assets/work/chroma/mobile_menu_poster.jpg" muted loop playsinline preload="none"></video><figcaption>BRAND · 메뉴</figcaption></figure>
+              <figure><video data-loop src="assets/work/chroma/mobile_index.mp4" poster="assets/work/chroma/mobile_index_poster.jpg" muted loop playsinline preload="none"></video><figcaption>INDEX</figcaption></figure>
+              <p class="phones-cap">CHROMA 2026을 390px 폭에서 직접 눌러 본 녹화입니다. 회색 원이 손가락 위치입니다.</p>
+            </div>
+            <p class="sp-big" style="margin-top:36px">웹 표준과 PC → 모바일 전환</p>
+            <ul class="y-list">
+              <li><b>버튼은 button으로</b>햄버거와 닫기는 <code>div</code>였는데 <code>&lt;button&gt;</code>으로 바꾸고, 열림 상태를 <code>aria-expanded</code>로 알립니다. 메뉴가 닫혀 있는 동안은 <code>inert</code>로 막아서 탭 키가 보이지 않는 메뉴 안으로 들어가지 않고, Esc로 닫으면 포커스가 햄버거 버튼으로 돌아옵니다.</li>
+              <li><b>토글은 스위치로</b>브랜드 토글은 작은 동그라미만 눌렸는데, 버튼 전체를 누를 수 있게 하고 <code>role="switch"</code> · <code>aria-checked</code>를 붙였습니다. 키보드 Enter · Space로도 켜고 끕니다.</li>
+              <li><b>입력칸</b>안내 문구가 <code>value</code>로 들어가 있어서 지우고 써야 했던 것을 <code>placeholder</code>로 바꾸고, 칸마다 <code>aria-label</code>을 달았습니다. 문서 언어도 <code>lang="en"</code>에서 <code>ko</code>로 고쳤습니다.</li>
+              <li><b>창을 줄일 때</b>PC에서 창 폭을 줄여 모바일 폭으로 넘어오면, 확대해 둔 메뉴 상자와 사진 슬라이드 타이머처럼 PC에서만 쓰는 상태를 정리합니다. 켜 둔 브랜드 필터와 고른 연도는 그대로 이어집니다. 모바일 판정은 CSS와 JS가 같은 <code>matchMedia("(max-width: 760px)")</code>를 씁니다.</li>
+              <li><b>터치 영역</b>탭 · 버튼 · 입력칸은 44px 이상, 본문 글자는 13px 이상으로 맞췄습니다.</li>
+              <li><b>태블릿 · 노트북</b>761~1100px은 처음 방식(세로로 쌓고 <code>zoom</code>)을 그대로 쓰고, 1101~1600px은 첫 화면 제목만 화면 폭 비율로 줄입니다.</li>
+            </ul>
+<pre class="cd cd-l"><code><i>/* css/mobile.css · TREND 필터 탭이 카드 목록 내내 붙어 있도록 */</i>
+@media (max-width: 760px) {
+  body[data-page="trend"] #con1 .left { display: contents; }   <i>/* 부모를 풀어야 sticky가 #con1 끝까지 간다 */</i>
+  body[data-page="trend"] #con1 .button_wrap { position: sticky; top: var(--m-head); overflow-x: auto; }
+  body[data-page="trend"] #con1 .scroll_box ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+<i>// js/year.js · 모바일에서는 복사하지 않는다(HEX가 카드에 적혀 있다)</i>
+$(".white_con &gt; .color_box").on("click", function () {
+  if (Chroma.isMobile()) return;
+  ...
+});</code></pre>
+            <ul class="y-list">
+              <li><b>선택자 우선순위</b>원본 CSS가 <code>#con1 .right</code>처럼 id로 걸려 있어서 반응형 규칙이 자꾸 밀렸습니다. 페이지마다 <code>body[data-page]</code>를 붙여 우선순위를 확보했습니다. 그러다 BRAND에서는 <code>#wrap .inner</code> 규칙이 같은 <code>#wrap</code> 안의 푸터까지 잡아서, FIX 01과 같은 종류의 실수를 한 번 더 하고 <code>#wrap &gt; div.move &gt; .inner</code>로 좁혀 고쳤습니다.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="cs fx">
+          <h2><em>NEW 03</em>Loading</h2>
+          <div class="sp-body">
+            <p class="fx-k">INDEX · 첫 화면 영상</p>
+            <p class="sp-big">첫 화면 영상이 한참 동안 뜨지 않던 문제</p>
+            <p><b>증상</b> INDEX에 처음 들어가면 배경 영상 자리가 한동안 비어 있고, 회선이 느릴수록 영상 없이 보라색 배경만 보이는 시간이 길어집니다.</p>
+            <p><b>원인</b> 첫 화면 영상이 33.3MB였고, 재생에 필요한 정보(moov)가 파일 맨 끝에 붙어 있었습니다. 브라우저가 이 정보를 뒤에서 따로 받아 오기는 했지만(10Mbps에서 HTML 해석 뒤 5.6초), 영상 자체가 무거워 재생을 시작할 만큼 받는 데 훨씬 오래 걸렸습니다. 첫 화면에서는 잉크 전환 스프라이트(6.9MB)와 아이콘 폰트 전체(4.0MB)도 같이 받고 있었습니다.</p>
+            <table class="y-tbl">
+              <thead><tr><th>대상</th><th>2023</th><th>2026</th></tr></thead>
+              <tbody>
+                <tr><td>첫 화면 영상 · 1280×720 24fps 그대로</td><td>33.3MB · moov 끝</td><td>6.6MB · moov 앞</td></tr>
+                <tr><td>BRAND 영상 · 1280×720 그대로</td><td>6.9MB</td><td>1.2MB</td></tr>
+                <tr><td>잉크 전환 스프라이트 · 16000×360 그대로</td><td>6.9MB PNG</td><td>0.6MB WebP</td></tr>
+                <tr><td>아이콘 폰트</td><td>전체 4.0MB</td><td>쓰는 아이콘 2개만</td></tr>
+                <tr><td>본문 폰트 Pretendard</td><td>1.13MB woff</td><td>0.77MB woff2</td></tr>
+                <tr><td>INDEX 첫 방문 전송량 · 1440×900</td><td>55.0MB</td><td>8.4MB</td></tr>
+              </tbody>
+            </table>
+            <p><b>수정</b> 영상은 해상도와 프레임은 그대로 두고 H.264 High 프로파일로 다시 인코딩했습니다. 원본과의 화질 유사도(SSIM)는 0.986으로, 눈으로는 차이를 찾기 어렵습니다. 재생 정보는 파일 앞으로 옮기고(faststart) 쓰지 않는 무음 오디오 트랙은 뺐습니다. 잉크 스프라이트도 같은 크기의 WebP로 바꿨는데 투명도는 원본과 똑같고, 알파를 곱한 픽셀 기준 PSNR은 41.4dB입니다. 영상 자리에는 첫 프레임 포스터를 먼저 보여 주고, 화면 밖 섹션은 <code>content-visibility</code>로 가까워질 때 그려서 사진도 그때 받게 했습니다.</p>
+            <figure class="fx-shot fx-video"><video src="assets/work/chroma/load_compare.mp4" poster="assets/work/chroma/load_compare_poster.jpg" muted loop playsinline autoplay preload="none"></video><figcaption>같은 조건(4Mbps로 제한한 로컬 서버, 캐시 없음)에서 첫 화면을 연 녹화. 위 2023, 아래 2026</figcaption></figure>
+            <table class="y-tbl">
+              <thead><tr><th>첫 화면 영상이 재생되기까지 · HTML 해석 이후</th><th>2023</th><th>2026</th></tr></thead>
+              <tbody>
+                <tr><td>10Mbps</td><td>23.9초</td><td>0.7초</td></tr>
+                <tr><td>4Mbps</td><td>70.3초</td><td>4.6초</td></tr>
+              </tbody>
+            </table>
+            <p class="y-cap">측정: Chrome 네트워크 제한, 캐시 끔, 배포 주소(gisangyu.github.io)에서 HTML 해석이 끝난 때부터 영상의 playing 이벤트까지, 버전 · 속도마다 1회. 전송량은 배포 주소에서 networkidle 뒤 3초까지 받은 응답 크기 합계입니다. 위 녹화는 4Mbps로 제한한 로컬 서버라 표와 조건이 다릅니다. <a href="https://github.com/GISANGYU/CHROMA2026/tree/main/docs/measure">측정 스크립트와 원본 기록</a></p>
+          </div>
+        </section>
+
+        <!-- REVIEW -->
+        <section class="cs">
+          <h2><em>08</em>Review</h2>
+          <div class="sp-body">
+            <dl class="y-dl">
+              <dt>2023년의 나</dt>
+              <dd>연출은 값을 하나씩 맞춰 가며 만들었습니다. 카드가 50ms 간격으로 나타나는 시점, 연도 탭이 54px씩 올라가는 거리, 팔레트가 1020px씩 넘어가는 폭을 화면을 보면서 정했고, 이 부분은 지금 봐도 의도한 대로 움직입니다. 반면 화면에 보이지 않는 동작은 확인하지 않았습니다. 선택자가 문서 전체에서 몇 개를 잡는지, scroll 이벤트 안에서 만든 타이머가 언제 정리되는지, 변수 하나를 몇 군데서 쓰는지를 보지 않았고, 이게 FIX 01~03의 원인이 됐습니다.</dd>
+              <dt>2026년의 나</dt>
+              <dd>이번에는 버그를 먼저 재현하고, <code>setTimeout</code> · <code>setInterval</code>을 감싸 호출 수를 세는 측정 코드로 수정 전후를 같은 조작에서 비교했습니다. 3년 전에 못 찾은 푸터 버그도 <code>$(".right p")</code>가 문서 전체에서 17개를 잡는다는 걸 확인하자 바로 풀렸습니다. 고치는 범위도 둘로 나눴습니다. 2023년 화면을 그대로 둔 채 버그만 고치는 단계(FIX 01~07)와 스크롤 · 모바일 · 로딩처럼 구조를 바꾸는 단계(CHROMA 2026)를 저장소부터 분리해, 어떤 변경이 무엇 때문인지 섞이지 않게 했습니다.</dd>
+              <dt>아쉬운 점</dt>
+              <dd>761~1100px 태블릿 구간은 아직 CSS <code>zoom</code>에 기대고 있습니다. 연도 팔레트(1020px)와 브랜드 포스트(650px)는 JS가 고정 px 값만큼 <code>translate</code>로 옮기기 때문에, 배치만 바꾸면 이동 거리가 어긋납니다. 그래서 묶음 전체를 <code>zoom</code>으로 줄였고, 그만큼 안의 글자도 같이 작아집니다. 다음에 손본다면 이동 거리를 고정값 대신 요소 너비(<code>offsetWidth</code>)에서 계산하거나 % 단위로 옮기도록 바꿔, 태블릿도 모바일처럼 따로 배치하겠습니다.</dd>
+            </dl>
+          </div>
+        </section>
+
+        <nav class="p-nav" aria-label="다른 프로젝트"><a href="smilepizza.html"><small>PREV</small>SMILE PIZZA</a><a href="project.html?id=weatherup" style="text-align: right"><small>NEXT</small>WEATHERUP</a></nav>
+      </div>
+    </div>
 
     <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
     <script src="assets/js/data.js?v=1202d"></script>
     <script src="assets/js/main.js?v=1202c"></script>
+    <script src="assets/js/chroma.js?v=1209d"></script>
   </body>
 </html>
