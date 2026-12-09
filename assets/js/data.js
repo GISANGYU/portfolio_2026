@@ -308,6 +308,7 @@ window.PROJECTS = [
   },
   {
     id: "limen-site",
+    hide: true, // 12.09 전체 목록에서 제외
     kv: "assets/kv/limen-site.jpg",
     title: "LIMEN SITE",
     titleKo: "SNOOZE 전시 웹사이트",
@@ -363,21 +364,20 @@ window.PROJECTS = [
   },
   {
     id: "filtered",
-    page: "filtered.html",
     kv: "assets/kv/filtered.jpg",
     title: "FILTERED",
-    titleKo: "허위조작정보 리듬 편집실",
-    cat: "game",
-    period: "2026.04 – 09",
+    titleKo: "기자 시점으로 따라가는 인터랙티브 스토리 웹",
+    cat: "web",
+    period: "2026.04",
     team: "1인",
-    role: "기획 · SVG 그래픽 · 사운드 합성 · 구현",
-    stack: ["JavaScript", "Web Audio", "SVG"],
-    tags: ["GAME", "RHYTHM", "JAVASCRIPT"],
-    summary: "가짜뉴스를 만드는 쪽에 서 보는 웹게임. 기자 시뮬레이션에서 리듬 미니게임 8종까지 구조를 일곱 번 바꾼 기록",
+    role: "기획 · SVG 그래픽 · 구현",
+    stack: ["JavaScript", "SVG", "HTML · CSS"],
+    tags: ["JAVASCRIPT", "SVG", "STORY"],
+    summary: "기자의 책상에서 정보 카드를 검토하고 기사를 쓰는 웹 시뮬레이션. 어떤 사건을 다루고 무엇을 쓰는지에 따라 재력 · 양심 · 신뢰도가 바뀜",
     url: PG + "Filtered/",
     repo: GH + "Filtered",
-    status: "웹 플레이",
-    ai: "Claude Code로 버전별 프로토타입 구현. 주제 · 관점 · 버전 폐기 판단 · 스테이지 설계는 직접",
+    status: "배포",
+    ai: "Claude Code로 구현. 주제 · 관점 · 화면 흐름은 직접",
     thumb: "assets/thumbs/filtered.jpg",
   },
   {
@@ -396,6 +396,7 @@ window.PROJECTS = [
   },
   {
     id: "wake",
+    hide: true, // 12.09 전체 목록에서 제외
     title: "WAKE",
     titleKo: "Build-Up : Quest & Resume",
     cat: "web",
@@ -410,6 +411,7 @@ window.PROJECTS = [
   },
   {
     id: "light-of-memory",
+    hide: true, // 12.09 전체 목록에서 제외
     title: "LIGHT OF MEMORY",
     titleKo: "1학년 1학기 기말 프로젝트",
     cat: "game",
@@ -474,6 +476,7 @@ window.PROJECTS = [
   },
   {
     id: "webpub-midterm",
+    hide: true, // 12.09 전체 목록에서 제외
     title: "WEB PUBLISHING",
     titleKo: "웹퍼블리싱 중간평가",
     cat: "web",
@@ -502,6 +505,7 @@ window.PROJECTS = [
   },
   {
     id: "gisang-stream",
+    hide: true, // 12.09 전체 목록에서 제외
     title: "GISANG STREAM",
     titleKo: "부트캠프 총괄 프로젝트",
     cat: "web",
@@ -516,6 +520,7 @@ window.PROJECTS = [
   },
   {
     id: "portfolio-2023",
+    hide: true, // 12.09 전체 목록에서 제외
     title: "PORTFOLIO 2023",
     titleKo: "2023 포트폴리오",
     cat: "web",
@@ -546,6 +551,7 @@ window.PROJECTS = [
   },
   {
     id: "chroma-prism",
+    hide: true, // 12.09 전체 목록에서 제외
     title: "CHROMA PRISM",
     titleKo: "CHROMA 이름 뜻 실험",
     cat: "lab",
@@ -615,9 +621,9 @@ window.CORE = ["snooze-limen", "smilepizza", "chroma", "weatherup"]; // 매체�
 window.CAPS = [
   { id: "installation", ko: "인터랙티브 전시", en: "INSTALLATION", desc: "관객의 손짓에 공간 전체가 반응하는 전시를 만듭니다.", tools: ["Unreal Engine", "Unity", "Kinect v2", "MadMapper", "C++", "C#"], projects: ["snooze-limen"],
     points: ["키넥트 두 대 입력부터 Unreal 장면, MadMapper 4면 출력까지 직접 연결", "사용자 테스트로 관객이 알아채는 반응 위치를 찾아 정면 벽의 몸 모양 반응으로 설계"] },
-  { id: "game", ko: "게임", en: "GAME", desc: "기획부터 그래픽, 빌드까지 게임을 직접 만듭니다.", tools: ["Unity", "C#", "p5.js", "Photoshop"], projects: ["smilepizza", "windup-town", "filtered", "light-of-memory"],
+  { id: "game", ko: "게임", en: "GAME", desc: "기획부터 그래픽, 빌드까지 게임을 직접 만듭니다.", tools: ["Unity", "C#", "p5.js", "Photoshop"], projects: ["smilepizza", "windup-town"],
     points: ["기획 · 그래픽 소스 · 씬 구성 · 빌드까지 1인 제작", "같은 게임을 p5.js와 순수 JavaScript로 각각 구현해 비교"] },
-  { id: "web", ko: "인터랙티브 웹", en: "INTERACTIVE WEB", desc: "스크롤 · 드래그 · 물리 반응으로 웹을 연출합니다.", tools: ["JavaScript", "GSAP", "Matter.js", "HTML · CSS"], projects: ["chroma", "inside-gisang", "limen-site", "filtered"],
+  { id: "web", ko: "인터랙티브 웹", en: "INTERACTIVE WEB", desc: "스크롤 · 드래그 · 물리 반응으로 웹을 연출합니다.", tools: ["JavaScript", "GSAP", "Matter.js", "HTML · CSS"], projects: ["chroma", "inside-gisang", "filtered", "limen-web"],
     points: ["페이지별 스크롤 전환과 드래그 탐색 연출", "Matter.js 물리 구슬, 기록 데이터를 달력으로 렌더링"] },
   { id: "service", ko: "웹 서비스 · 데이터", en: "SERVICE · DATA", desc: "상태와 데이터가 있는 웹앱을 만들고 배포합니다.", tools: ["React", "Context API", "Supabase", "Vercel"], projects: ["weatherup", "snooze-archive"],
     points: ["Context API로 테마 · 추천 데이터 상태 관리, 외부 API 연동", "Supabase 권한 · 실시간 구독으로 팀 작업 공간 구축"] },
