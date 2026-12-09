@@ -326,6 +326,7 @@ window.PROJECTS = [
   },
   {
     id: "limen-web",
+    kv: "assets/kv/limen-web.jpg",
     page: "limen-web.html",
     title: "snooze.design",
     titleKo: "LIMEN 전시 웹 3종 · 사전 웹 · AWAKE · 방명록",
@@ -344,6 +345,7 @@ window.PROJECTS = [
   },
   {
     id: "snooze-archive",
+    kv: "assets/kv/snooze-archive.jpg",
     page: "snooze.html",
     title: "SNOOZE ARCHIVE",
     titleKo: "LIMEN 팀이 전시 준비 기간에 쓴 작업 공간",
@@ -382,6 +384,7 @@ window.PROJECTS = [
   },
   {
     id: "rise",
+    kv: "assets/kv/rise.jpg",
     title: "RISE",
     titleKo: "자립의 여정",
     cat: "web",
@@ -426,6 +429,7 @@ window.PROJECTS = [
   },
   {
     id: "windup-town",
+    kv: "assets/kv/windup-town.jpg",
     page: "windup.html",
     title: "WINDUP TOWN",
     titleKo: "태엽 마을 · AI 세 창 분업 2D RPG",
@@ -444,6 +448,7 @@ window.PROJECTS = [
   },
   {
     id: "my-depth",
+    kv: "assets/kv/my-depth.jpg",
     page: "my-depth/",
     title: "MY DEPTH",
     titleKo: "나의 깊이 · 스크롤로 잠수하는 3D 자기소개 웹",
@@ -462,6 +467,7 @@ window.PROJECTS = [
   },
   {
     id: "gishlean",
+    kv: "assets/kv/gishlean.jpg",
     title: "GISHLEAN GUIDE",
     titleKo: "기슐랭 가이드",
     cat: "web",
@@ -491,6 +497,7 @@ window.PROJECTS = [
   },
   {
     id: "winter-class",
+    kv: "assets/kv/winter-class.jpg",
     title: "WINTER CLASS",
     titleKo: "프로그래밍 윈터클래스 교안",
     cat: "web",
