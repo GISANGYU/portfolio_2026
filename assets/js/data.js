@@ -238,7 +238,7 @@ window.PROJECTS = [
     repo: GH + "inside_gisang",
     video: "",
     status: "배포",
-    thumb: "assets/thumbs/inside-gisang.jpg",
+    thumb: "assets/thumbs/inside-gisang-1210.jpg",
     ai: "",
     case: {
       flow: "",
@@ -342,7 +342,7 @@ window.PROJECTS = [
     url: "https://snooze.design/limen/",
     repo: GH + "LIMEN_WEB",
     status: "배포",
-    thumb: "assets/thumbs/limen-web.jpg",
+    thumb: "assets/thumbs/limen-web-1210.jpg",
   },
   {
     id: "snooze-archive",
@@ -361,7 +361,7 @@ window.PROJECTS = [
     url: "https://gisangyu.github.io/SNOOZE_ARCHIVE/",
     repo: "",
     status: "배포",
-    thumb: "assets/thumbs/snooze-archive.jpg",
+    thumb: "assets/thumbs/snooze-archive-1210.jpg",
     ai: "AI 코딩 도구와 함께 작성",
     case: { data: "Supabase DB · Storage · Realtime 구독, 역할별 권한(admin / member / viewer)" },
   },
@@ -396,7 +396,7 @@ window.PROJECTS = [
     url: PG + "RISE/",
     repo: GH + "RISE",
     status: "배포",
-    thumb: "assets/thumbs/rise.jpg",
+    thumb: "assets/thumbs/rise-1210.jpg",
   },
   {
     id: "wake",
@@ -463,7 +463,7 @@ window.PROJECTS = [
     url: PG + "my-depth/prototype/",
     repo: GH + "my-depth",
     status: "웹 체험",
-    thumb: "assets/thumbs/my-depth.jpg",
+    thumb: "assets/thumbs/my-depth-1210.jpg",
     ai: "웹 구현 · 최적화 · 통합은 Claude Code, 3D 컨셉 · 리깅은 Codex, 모델 생성은 Tripo. 세계관 · 스타일 · 모델 채택 · 승인과 검수는 직접",
   },
   {
@@ -479,7 +479,7 @@ window.PROJECTS = [
     url: PG,
     repo: GH + "gisangyu.github.io",
     status: "배포",
-    thumb: "assets/thumbs/gishlean.jpg",
+    thumb: "assets/thumbs/gishlean-1210.jpg",
   },
   {
     id: "webpub-midterm",
