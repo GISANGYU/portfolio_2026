@@ -8,7 +8,7 @@
     <meta name="theme-color" content="#060607" />
     <meta property="og:type" content="article" />
     <meta property="og:title" content="MY DEPTH | 유기상 포트폴리오" />
-    <meta property="og:description" content="스크롤로 잠수하는 3D 자기소개 웹 · 제작 과정과 AI 분업 기록" />
+    <meta property="og:description" content="스크롤로 잠수하며 작업과 감정을 하나씩 찾아보는 3D 자기소개 웹." />
     <meta property="og:url" content="https://gisangyu.github.io/portfolio_2026/my-depth/" />
     <meta property="og:site_name" content="유기상 포트폴리오" />
     <meta property="og:locale" content="ko_KR" />
@@ -19,14 +19,14 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;500;600;700&family=Poppins:wght@600&display=swap" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-    <link rel="stylesheet" href="../assets/css/style.css?v=1209" />
+    <link rel="stylesheet" href="../assets/css/style.css?v=1215f" />
     <link rel="stylesheet" href="../assets/css/smilepizza.css?v=1209" />
     <link rel="stylesheet" href="assets/md.css?v=1209" />
   </head>
   <body class="page-work">
     <a class="skip" href="#main">본문으로 건너뛰기</a>
     <header class="hd">
-      <h1 class="hd-h1"><a class="hd-logo" href="../" aria-label="유기상 포트폴리오 홈"><span class="mark" aria-hidden="true"><i></i></span>유기상 <small>YU GISANG</small></a></h1>
+      <div class="hd-h1"><a class="hd-logo" href="../" aria-label="유기상 포트폴리오 홈"><span class="mark" aria-hidden="true"><i></i></span>유기상 <small>YU GISANG</small></a></div>
       <nav class="hd-nav" aria-label="주요 메뉴"><a href="../about.html">소개</a><a href="../skills.html">역량</a><a href="../projects.html" aria-current="page">프로젝트</a><a href="../resume.html">이력</a></nav>
       <a class="hd-cta" href="mailto:yu2647@gmail.com">연락하기 →</a>
     </header>
@@ -35,9 +35,9 @@
       <!-- ── 상단 ── -->
       <div class="p-top sp-top">
         <p class="eyebrow red"><span class="dot"></span>INTERACTIVE WEB · 3D · AI WORKFLOW</p>
-        <h2>MY DEPTH</h2>
+        <h1 class="p-title">MY DEPTH</h1>
         <p class="ko">나의 깊이 · 스크롤로 잠수하는 3D 자기소개 웹</p>
-        <p class="sp-lead">처음 만난 사람에게는 이름부터 말하고, 가까워질수록 하는 일과 고민을 이야기하게 됩니다. 그 순서를 바다의 수심으로 옮겼습니다. 스크롤하면 잠수부가 내려가며 제가 쓰는 도구, 해 온 작업, 평소 잘 꺼내지 않는 감정을 차례로 보여 주고, 4,000m 해저의 병 속 편지를 읽은 뒤 다시 수면으로 올라옵니다.</p>
+        <p class="sp-lead">스크롤하면 잠수부가 바다로 들어갑니다. 수면 가까이에서는 제가 사용하는 도구를 볼 수 있고, 더 내려가면 가라앉은 상자와 오락기를 눌러 프로젝트를 열어 볼 수 있습니다. 처음 만난 사람에게 이름부터 말하고 조금씩 개인적인 얘기를 꺼내듯, 심해에는 감정과 4,000m 해저의 편지를 두었습니다.</p>
         <p class="p-links"><a href="https://gisangyu.github.io/my-depth/prototype/" target="_blank" rel="noopener">웹 체험하기 ↗</a><a href="#film">제작 과정 영상 ↓</a><a href="#team">AI 분업 구조 ↓</a><a href="#tripo">Tripo 모델 생성 ↓</a><a href="#compare">전후 비교 ↓</a></p>
       </div>
 
@@ -53,17 +53,17 @@
       <dl class="p-meta">
         <div><dt>Type</dt><dd>인터랙티브 웹 · 3D</dd></div>
         <div><dt>Year</dt><dd>2026.10~12</dd></div>
-        <div><dt>Team</dt><dd>1인 + AI 2팀</dd></div>
+        <div><dt>Team</dt><dd>개인 제작 · AI로 웹 구현과 3D 제작 보조</dd></div>
         <div><dt>Role</dt><dd>기획 · 디렉팅 · 디자인 결정 · 검수</dd></div>
         <div><dt>Tools</dt><dd>Three.js · SVG · JavaScript · Blender · Tripo · Claude Code · Codex</dd></div>
       </dl>
 
       <!-- ── 01 OVERVIEW ── -->
       <section class="cs">
-        <h2><em>01</em>Overview</h2>
+        <h2><em>01</em>수심별 이야기</h2>
         <div class="sp-body">
-          <p class="sp-big">소개할 순서를 수심으로 만들기</p>
-          <p>수면 가까이에서는 이름과 도구를 바로 볼 수 있습니다. 깊이 들어갈수록 보는 사람이 직접 눌러 열고, 램프를 비춰 찾아야 이야기가 나옵니다. 가까워지는 속도를 스크롤로, 꺼내기 어려운 정도를 빛의 양으로 정했습니다.</p>
+          <p class="sp-big">수심에 따라 달라지는 자기소개</p>
+          <p>도구와 작업은 가까이 가거나 눌러서 볼 수 있습니다. 감정이 나오는 1,000m 아래부터는 화면이 어두워지고, 램프로 비춘 곳에서만 생물이 나타납니다. 각 생물에 붙인 이름은 평소 꺼내기 어려운 감정에서 가져왔습니다.</p>
           <ol class="md-zones">
             <li style="--z: #3a93bd"><b>0m</b><span>섬</span><small>해 질 녘 부두에서 잠수부가 손을 흔들고, 스크롤하면 뛰어듭니다.</small></li>
             <li style="--z: #1a6292"><b>0~200m</b><span>도구</span><small>주황 물고기에 마우스를 올리면 제가 쓰는 도구와 쓴 곳이 나옵니다.</small></li>
@@ -80,7 +80,7 @@
 
       <!-- ── 02 INTERACTION ── -->
       <section class="cs">
-        <h2><em>02</em>Interaction</h2>
+        <h2><em>02</em>스크롤과 클릭으로 보는 장면</h2>
         <div class="sp-body">
           <p>스크롤 값 하나를 수심(m)으로 바꾸고, 그 값으로 잠수부 위치, 카메라, 물 색, SVG 깊이 미터를 함께 움직입니다. 깊을수록 m를 압축해서 구간마다 스크롤 길이가 비슷하게 느껴지게 했습니다.</p>
           <div class="md-clips">
@@ -97,7 +97,7 @@
 
       <!-- ── 03 MY ROLE ── -->
       <section class="cs">
-        <h2><em>03</em>My Role</h2>
+        <h2><em>03</em>담당 작업</h2>
         <div class="sp-body">
           <ol class="sp-role">
             <li><b>기획</b><span>“처음 보는 사람에게 나를 소개하는 순서”를 수심으로 옮기는 세계관과 구간별 내용(도구 · 작업 · 감정 · 편지)을 정함</span></li>
@@ -150,8 +150,8 @@
 
         <!-- B-01 조직도 -->
         <div class="sp-block" id="team">
-          <div class="sp-bt"><span>B-01</span><h4>AI 두 팀을 운영한 구조</h4></div>
-          <p class="sp-bd">개발과 3D 제작을 서로 다른 AI에 맡기고, 두 팀이 만나는 곳을 <b>납품 규격</b> 하나로 정했습니다. 파일 이름, 오브젝트 이름, 액션 이름, 좌표가 규격과 같으면 개발팀은 Blender 파일을 열지 않고도 모델을 웹에 넣을 수 있습니다.</p>
+          <div class="sp-bt"><span>B-01</span><h4>웹 구현과 3D 제작을 연결한 방법</h4></div>
+          <p class="sp-bd">Claude Code는 웹 구현과 통합에, Codex와 Tripo는 3D 제작에 사용했습니다. 모델을 웹에서 바로 불러올 수 있게 파일과 애니메이션 이름, 오브젝트 위치를 문서로 정했습니다. 저는 시안을 선택하고 각 모델이 웹에서 움직이는 모습을 확인했습니다.</p>
           <div class="md-org" role="img" aria-label="조직도: 디렉터 아래 운영팀(Claude Code)과 3D 제작팀(Codex, Tripo, Blender). 두 팀은 납품 규격 contract.json에서 만나 웹에 반영된다.">
             <div class="md-ceo">
               <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.6" /><path d="M4.5 20c.8-4 3.8-6 7.5-6s6.7 2 7.5 6" /></svg>
@@ -223,7 +223,7 @@
         <!-- B-03 잠수부 디자인 -->
         <div class="sp-block">
           <div class="sp-bt"><span>B-03</span><h4>잠수부를 처음부터 다시 디자인</h4></div>
-          <p class="sp-bd">첫 3D 잠수부는 규격 검사를 모두 통과했지만 캐릭터가 예쁘지 않아 반려했습니다. 원인은 지시서가 중간 프로토타입의 어색한 비율을 치수로 고정한 데 있었습니다. 치수를 풀고 2D 비율 시트부터 다시 잡았습니다.</p>
+          <p class="sp-bd">첫 3D 잠수부는 파일 규격에 맞았지만, 임시 캐릭터의 비율까지 따라가 몸과 헬멧의 실루엣이 어색했습니다. 치수를 바로 고치는 대신 2D 시안 세 가지를 나란히 보고, 정면과 옆모습이 자연스럽게 이어지는 B안을 골랐습니다.</p>
           <ol class="md-evo">
             <li><figure><img src="assets/img/ba_300_old.webp" alt="중간 프로토타입: 코드로 만든 기본 도형 잠수부" loading="lazy" /><figcaption><em>10.21</em>코드로 만든 기본 도형</figcaption></figure></li>
             <li class="no"><figure><img src="assets/img/t1_rejected.webp" alt="첫 3D 잠수부: 길쭉한 비율" loading="lazy" /><figcaption><em>12.08 반려</em>기존 비율을 따른 첫 3D</figcaption></figure></li>
@@ -338,7 +338,7 @@
         <!-- B-08 최적화 -->
         <div class="sp-block">
           <div class="sp-bt"><span>B-08</span><h4>버퍼링 줄이기</h4></div>
-          <p class="sp-bd">모델을 바꾸기 전에 깊이별로 한 프레임의 WebGL draw call을 세었습니다. 같은 장면, 같은 방법으로 전후를 비교했습니다.</p>
+          <p class="sp-bd">모델을 바꾸기 전에 수심마다 한 프레임을 그리는 데 들어가는 WebGL 그리기 요청(draw call)을 셌습니다. 바꾼 뒤에도 같은 위치와 카메라로 비교했습니다.</p>
           <div class="md-perf">
             <div class="md-bars" role="img" aria-label="draw call 전후: 섬 1,406에서 682, 120m 453에서 147, 600m 425에서 128, 4,000m 616에서 130">
               <div><span>섬 0m</span><i style="--a: 1406; --b: 682"></i><b>1,406 → 682</b></div>
@@ -384,7 +384,7 @@
 
       <!-- ── 05 RESULT ── -->
       <section class="cs">
-        <h2><em>05</em>Result</h2>
+        <h2><em>05</em>완성 화면</h2>
         <div class="sp-body">
           <figure class="md-wide"><img src="assets/img/env_overview.webp" alt="섬과 바다 단면을 한 번에 보여 주는 Cycles 렌더" loading="lazy" /><figcaption>웹에 들어간 모델을 Blender에서 한 장면으로 모아 Cycles로 렌더했습니다. 낮게 깔린 해가 섬 그림자를 수면 위로 길게 늘입니다.</figcaption></figure>
           <div class="md-two">
@@ -405,7 +405,7 @@
 
       <!-- ── 06 REVIEW ── -->
       <section class="cs">
-        <h2><em>06</em>Review</h2>
+        <h2><em>06</em>회고</h2>
         <div class="sp-body">
           <dl>
             <dt>배운 점</dt>
@@ -418,12 +418,12 @@
         </div>
       </section>
 
-      <nav class="p-nav" aria-label="다른 프로젝트"><a href="../windup.html"><small>PREV</small>WINDUP TOWN</a><a href="../project.html?id=filtered" style="text-align: right"><small>NEXT</small>FILTERED</a></nav>
+      <nav class="p-nav" aria-label="다른 프로젝트"><a href="../windup.html"><small>이전 프로젝트</small>WINDUP TOWN</a><a href="../filtered.html" style="text-align: right"><small>다음 프로젝트</small>FILTERED</a></nav>
     </main>
 
     <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
-    <script src="../assets/js/data.js?v=1214a"></script>
-    <script src="../assets/js/main.js?v=1215p"></script>
+    <script src="../assets/js/data.js?v=1215f"></script>
+    <script src="../assets/js/main.js?v=1215f"></script>
     <script src="assets/md.js?v=1209"></script>
   </body>
 </html>

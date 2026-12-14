@@ -331,7 +331,7 @@
   }
 
   /* ═══════════ PROJECT (STANDARD §5) ═══════════ */
-  function projectHTML(p) { // 상세 페이지 · 모달 공용
+  function projectHTML(p, standalone) { // 상세 페이지 · 모달 공용
     var i = P.indexOf(p);
     var c = p.case || {}, o = c.outcome || {};
     function has(v) { return Array.isArray(v) ? v.filter(Boolean).length : !!v; }
@@ -350,7 +350,7 @@
     var caps = (window.CAPS || []).filter(function (k) { return k.projects.indexOf(p.id) > -1; });
     var links = [p.url && '<a href="' + esc(p.url) + '" target="_blank" rel="noopener">사이트 열기 ↗</a>', p.repo && '<a href="' + esc(p.repo) + '" target="_blank" rel="noopener">GitHub ↗</a>',
       p.video && '<a href="' + esc(p.video) + '" target="_blank" rel="noopener">영상 ↗</a>'].filter(Boolean);
-    var meta = [["Type", CATS[p.cat]], ["Year", p.period], ["Team", p.team], ["Role", p.role]].filter(function (m) { return m[1]; });
+    var meta = [["유형", CATS[p.cat]], ["제작 기간", p.period], ["인원", p.team], ["담당", p.role]].filter(function (m) { return m[1]; });
     var prev = P[(i - 1 + P.length) % P.length], next = P[(i + 1) % P.length];
     var img = p.loop ? '<div class="p-img"><video src="' + esc(p.loop) + '" poster="' + esc(p.loop.replace(/\.mp4$/, ".jpg")) + '" autoplay muted loop playsinline aria-label="' + esc(p.title) + ' 메인 영상"></video></div>'
       : p.thumb ? '<div class="p-img"><img src="' + esc(p.thumb) + '" alt="' + esc(p.title) + ' 대표 화면"></div>'
@@ -358,29 +358,41 @@
     var n = 0;
     function no() { n++; return pad(n); }
     var secs = [
-      ["Overview", [["한 줄 설명", p.summary], ["목표", p.problem], ["핵심 인터랙션", p.interaction]]],
-      ["My Role", [["팀 구성", p.team], ["담당", p.role], ["직접 구현", c.built], ["AI 도구 활용", p.ai], ["직접 작성", p.nonAi]]],
-      ["Stack", [["사용 기술", p.stack], ["제작 방식", c.why]]],
-      ["Interaction", [["사용자 흐름", c.flow], ["입력 → 반응", c.io], ["구조", c.structure], ["데이터 · 출력", c.data]]],
-      ["Process", chRows],
-      ["Outcome", [["결과", o.result], ["배운 점", o.learned]]]
+      ["프로젝트 소개", [["만든 이유", p.problem], ["화면에서 할 수 있는 일", p.interaction]]],
+      ["제작 범위", [["직접 구현", c.built], ["AI 활용", p.ai], ["직접 작성", p.nonAi]]],
+      ["사용 기술", [["도구", p.stack], ["제작 방식", c.why]]],
+      ["화면과 동작", [["둘러보는 순서", c.flow], ["조작과 반응", c.io], ["화면 구성", c.structure], ["데이터 처리", c.data]]],
+      ["제작 중에 해결한 문제", chRows],
+      ["결과", [["완성한 것", o.result], ["배운 점", o.learned]]]
     ].map(function (x) {
       var rows = x[1].filter(function (r) { return r.ch || has(r[1]); });
       return rows.length ? sec(no(), x[0], rows) : "";
     }).join("");
-    return '<div class="p-top"><p class="eyebrow red"><span class="dot"></span>' + pad(i + 1) + " · " + esc(CATS[p.cat] || "") + "</p><h2>" + esc(p.title) + '</h2><p class="ko">' + esc(p.titleKo || "") + "</p>" + (aiChip(p) ? '<p class="p-ai">' + aiChip(p) + "</p>" : "") +
+    var titleTag = standalone ? "h1" : "h2";
+    return '<div class="p-top"><p class="eyebrow red"><span class="dot"></span>' + esc(CATS[p.cat] || "") + "</p><" + titleTag + ' class="p-title">' + esc(p.title) + "</" + titleTag + '><p class="ko">' + esc(p.titleKo || "") + "</p>" +
+      (p.summary ? '<p class="p-intro">' + esc(p.summary) + "</p>" : "") +
       (links.length ? '<p class="p-links">' + links.join("") + "</p>" : "") + img + "</div>" +
       '<dl class="p-meta">' + meta.map(function (m) { return "<div><dt>" + m[0] + "</dt><dd>" + esc(m[1]) + "</dd></div>"; }).join("") + "</dl>" + secs +
-      (caps.length ? '<section class="cs"><h2><em>' + no() + "</em>Capabilities</h2><div class=\"p-caps\">" + caps.map(function (k) {
+      (caps.length ? '<section class="cs"><h2><em>' + no() + "</em>관련 작업 역량</h2><div class=\"p-caps\">" + caps.map(function (k) {
         return '<a href="skills.html#' + esc(k.id) + '">' + esc(k.ko) + "<small>" + esc(k.en) + "</small></a>";
       }).join("") + "</div></section>" : "") +
-      '<nav class="p-nav" aria-label="다른 프로젝트"><a href="' + href(prev) + '"><small>PREV</small>' + esc(prev.title) + '</a><a href="' + href(next) + '" style="text-align:right"><small>NEXT</small>' + esc(next.title) + "</a></nav>";
+      '<nav class="p-nav" aria-label="다른 프로젝트"><a href="' + href(prev) + '"><small>이전 프로젝트</small>' + esc(prev.title) + '</a><a href="' + href(next) + '" style="text-align:right"><small>다음 프로젝트</small>' + esc(next.title) + "</a></nav>";
   }
   function project() {
-    var p = byId(new URLSearchParams(location.search).get("id")) || P[0];
+    var id = new URLSearchParams(location.search).get("id");
+    var p = id ? byId(id) : P[0];
+    if (!p) {
+      document.title = "프로젝트를 찾을 수 없음 | 유기상 포트폴리오";
+      document.querySelector("[data-project]").innerHTML = '<h1>프로젝트를 찾을 수 없습니다</h1><p class="p-links"><a href="projects.html">전체 프로젝트 보기 →</a></p>';
+      return;
+    }
     if (p.page) { location.replace(p.page); return; } // 전용 상세 페이지로 이동
     document.title = p.title + " | 유기상 포트폴리오";
-    document.querySelector("[data-project]").innerHTML = projectHTML(p);
+    if (p.summary) {
+      document.querySelector('meta[name="description"]').content = p.summary;
+      document.querySelector('meta[property="og:description"]').content = p.summary;
+    }
+    document.querySelector("[data-project]").innerHTML = projectHTML(p, true);
   }
 
   /* ═══════════ CAPABILITIES ═══════════ */

@@ -18,7 +18,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;500;600;700&family=Poppins:wght@600&display=swap" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-    <link rel="stylesheet" href="assets/css/style.css?v=1202c" />
+    <link rel="stylesheet" href="assets/css/style.css?v=1215f" />
     <link rel="stylesheet" href="assets/css/smilepizza.css?v=1202f" />
     <link rel="stylesheet" href="assets/css/chroma.css?v=1209c" />
     <link rel="stylesheet" href="assets/css/weatherup.css?v=1209a" />
@@ -70,7 +70,7 @@
         <p class="eyebrow red"><span class="dot"></span>04 · WEB SERVICE</p>
         <h1>WEATHERUP</h1>
         <p class="ko">오늘 뭐 입을지 알려 주는 날씨 앱</p>
-        <p class="sp-lead">WeatherUp은 선택한 지역의 예보를 바탕으로 오늘 입을 옷과 챙길 물건을 보여 주는 웹앱입니다. 쉽게 확인할 수 있도록 비 소식과 옷차림을 첫 화면에 배치하고, 추천 탭에는 날씨에 맞는 음식·활동·음악을 모았습니다. React로 날씨 앱을 만들면서 화면 상태를 관리하고, 추천이나 사용자 응답처럼 서버에서 처리할 기능을 직접 연결해 보고자 했습니다.</p>
+        <p class="sp-lead">외출 전에 “겉옷이 필요할까?”, “우산을 챙겨야 할까?”를 바로 확인할 수 있는 날씨 앱입니다. 현재 위치를 쓰거나 도시를 검색하면 그 지역의 비 소식과 옷차림을 첫 화면에서 볼 수 있습니다. 추천한 옷차림이 춥거나 더웠다고 남기면 다음 추천에도 반영됩니다. 화면 설계부터 React 구현, 추천과 응답을 처리하는 서버 기능까지 맡았습니다.</p>
         <nav class="p-links" aria-label="WeatherUp 링크와 목차">
           <a href="https://gisangyu.github.io/weatherUp/" target="_blank" rel="noopener">사이트 열기 ↗</a>
           <a href="https://github.com/GISANGYU/weatherUp/tree/v2" target="_blank" rel="noopener">GitHub ↗</a>
@@ -91,16 +91,16 @@
       </dl>
 
       <section class="cs" id="plan">
-        <h2><em>01</em>Concept</h2>
+        <h2><em>01</em>기획</h2>
         <div class="sp-body">
           <h3 class="sp-big">외출 준비에 필요한 정보를 먼저</h3>
-          <p>날씨를 확인하는 상황을 외출 직전으로 잡았습니다. 이때는 습도나 자외선 수치를 한 번에 보는 것보다, 지금 입을 옷과 우산 여부를 빨리 알 수 있는 쪽이 중요하다고 판단했습니다. 체감온도와 강수 예보를 옷차림과 준비물로 풀어 첫 화면에 배치하고, 자세한 예보는 아래에서 이어서 볼 수 있게 구성하였습니다.</p>
+          <p>외출 직전에는 체감온도와 강수 예보를 보고 옷과 준비물을 정하게 됩니다. 그 판단을 돕기 위해 첫 화면에는 비가 올 시간과 추천 옷차림을 두고, 더 알아보고 싶은 사람은 아래로 내려 시간별·주간 예보를 보게 했습니다.</p>
           <p>현재 위치를 허용해야만 사용할 수 있으면 첫 화면부터 막힐 수 있어 도시 검색도 함께 제공했습니다. 위치를 사용하면 좌표와 지역명을 브라우저의 장소 목록에 저장합니다.</p>
         </div>
       </section>
 
       <section class="cs" id="try">
-        <h2><em>02</em>Screens</h2>
+        <h2><em>02</em>주요 화면</h2>
         <div class="sp-body" id="screens">
           <article class="wu-feat">
             <figure><video data-loop src="assets/work/weatherup/today.mp4" poster="assets/work/weatherup/today_poster.jpg" muted loop playsinline preload="none" aria-label="오늘 날씨와 옷차림 화면"></video></figure>
@@ -108,7 +108,7 @@
           </article>
           <article class="wu-feat">
             <figure><video data-loop src="assets/work/weatherup/week.mp4" poster="assets/work/weatherup/week_poster.jpg" muted loop playsinline preload="none" aria-label="주간 예보와 날짜 상세 화면"></video></figure>
-            <div><h3>주간 예보와 날짜별 상세</h3><p>한 주의 최고·최저기온은 막대로 비교하고, 날짜를 누르면 그날의 시간별 예보와 옷차림을 바로 확인할 수 있게 하였습니다.</p></div>
+            <div><h3>주간 예보와 날짜별 상세 예보</h3><p>한 주의 최고·최저기온은 막대로 비교하고, 날짜를 누르면 그날의 시간별 예보와 옷차림을 바로 확인할 수 있습니다.</p></div>
           </article>
           <article class="wu-feat">
             <figure><video data-loop src="assets/work/weatherup/picks.mp4" poster="assets/work/weatherup/picks_poster.jpg" muted loop playsinline preload="none" aria-label="날짜별 추천과 상세 화면"></video></figure>
@@ -134,10 +134,10 @@
       </section>
 
       <section class="cs" id="data">
-        <h2><em>03</em>Architecture</h2>
+        <h2><em>03</em>화면과 서버의 구조</h2>
         <div class="sp-body">
-          <h3 class="sp-big">날씨 화면, 추천 데이터, 사용자 응답</h3>
-          <p>어떤 결과가 화면에서 바로 필요한지, 어떤 정보가 DB에 남아야 하는지 먼저 나눴습니다. 예보가 들어오면 오늘의 옷차림을 계산해 바로 표시하도록 React에서 구현했습니다. 콘텐츠 조회와 사용자 응답 저장·집계는 Supabase의 Postgres 함수로 구성하였습니다. 근처 장소처럼 같은 조건의 요청이 반복되는 외부 API 호출에는 Edge Function을 작성했습니다.</p>
+          <h3 class="sp-big">예보를 가져와 추천을 보여 주기까지</h3>
+          <p>어떤 결과가 화면에서 바로 필요한지, 어떤 정보가 DB에 남아야 하는지 먼저 나눴습니다. 예보가 들어오면 오늘의 옷차림을 계산해 바로 표시하도록 React에서 구현했습니다. 콘텐츠를 불러오고 사용자 응답을 저장·집계하는 기능은 Supabase의 Postgres 함수에서 처리합니다. 근처 장소처럼 같은 조건의 요청이 반복되는 외부 API 호출에는 Edge Function을 작성했습니다.</p>
           <table class="wu-tbl">
             <thead><tr><th scope="col">실행 위치</th><th scope="col">구현한 기능</th></tr></thead>
             <tbody>
@@ -147,20 +147,20 @@
             </tbody>
           </table>
           <details class="wu-detail" id="recommend">
-            <summary>추천 조건은 어떻게 전달했나요?</summary>
+            <summary>예보로 음식과 활동을 추천하는 기준</summary>
             <p>React에서 선택한 날짜의 예보를 평균 체감온도, 비·눈 여부, 바람으로 정리해 추천 함수에 전달했습니다. SQL에서 체감온도와 비 대응 여부로 코디를, 메뉴의 따뜻함과 날씨 조건으로 음식을, 실내외 조건으로 활동을 정렬했습니다. DB 응답을 받을 수 없을 때는 앱에 포함된 목록에서 추천을 골라 보여 주고, 결과가 어디에서 왔는지 화면에 표시했습니다.</p>
           </details>
         </div>
       </section>
 
       <section class="cs" id="react">
-        <h2><em>04</em>Frontend</h2>
+        <h2><em>04</em>예보 화면 구현</h2>
         <div class="sp-body">
           <h3 class="sp-big">날짜를 바꿔도 예보 탐색이 이어지도록</h3>
           <p>처음에는 날짜 상세를 React 상태로만 열었습니다. 그 상태에서 휴대폰 뒤로 가기를 누르면 상세가 닫히는 대신 앱을 벗어났습니다. 상세를 연 동작도 브라우저 기록에 남길 수 있도록 React Router에서 날짜마다 주소를 만들었습니다.</p>
           <pre class="cd cd-l"><code><i>// App.jsx · 현재 화면 위에 날짜 상세 열기</i>
 navigate(path, { state: { bg: bg || location } });</code></pre>
-          <p>앱 안에서 이 주소를 열 때는 이전 화면을 함께 전달해 그 위에 상세를 표시합니다. 뒤로 가면 이전 화면이 다시 보입니다. 상세 링크로 바로 들어왔을 때는 주간 예보가 상세 뒤에 오도록 구성하였습니다.</p>
+          <p>앱 안에서 이 주소를 열 때는 이전 화면을 함께 전달해 그 위에 상세를 표시합니다. 뒤로 가면 이전 화면이 다시 보입니다. 상세 링크로 바로 들어왔을 때는 주간 예보를 배경에 두고 그 위에 상세 내용을 표시합니다.</p>
           <div class="wu-case">
             <h4>장소를 바꿀 때 예보를 다시 받는 기준</h4>
             <p>저장한 장소를 오갈 때 매번 예보를 불러오면 기다리는 시간이 생깁니다. 예보 훅에서 장소별로 마지막 응답을 먼저 표시하고, 진행 중인 같은 요청은 재사용했습니다. 일반 조회는 10분 안의 예보를 다시 쓰고, 사용자가 당겨서 새로고침하면 바로 새 요청을 보냅니다.</p>
@@ -169,7 +169,7 @@ navigate(path, { state: { bg: bg || location } });</code></pre>
       </section>
 
       <section class="cs" id="feedback">
-        <h2><em>05</em>Backend</h2>
+        <h2><em>05</em>옷차림 응답 처리</h2>
         <div class="sp-body">
           <h3 class="sp-big">사용자 반응을 반영하는 옷차림 추천</h3>
           <p>같은 기온이라도 사람마다 추위를 다르게 느낍니다. 그래서 오늘 옷차림이 추웠는지, 적당했는지, 더웠는지 응답할 수 있게 했습니다. 그 응답을 다음 추천 기준에 반영하려면 화면에서 선택한 값이 DB까지 전달되고, 계산 결과가 다시 앱으로 돌아와야 했습니다.</p>
@@ -178,7 +178,7 @@ navigate(path, { state: { bg: bg || location } });</code></pre>
             <div>
               <ul class="wu-list">
                 <li><b>응답 저장</b>브라우저 ID와 날짜를 기준으로 하루에 한 건만 저장하도록 테이블에 제약을 두었습니다. 응답을 다시 선택하면 기존 행을 갱신합니다.</li>
-                <li><b>옷차림 기준 보정</b>최근 최대 20개 응답으로 체감온도 보정값을 계산하고, 지역별 집계와 함께 반환하도록 SQL 함수를 구성하였습니다. 추웠다는 응답은 기준 체감온도를 낮춰 더 따뜻한 옷을 고르는 데 반영합니다.</li>
+                <li><b>옷차림 기준 보정</b>최근 최대 20개 응답으로 체감온도 보정값을 계산하고, 지역별 집계와 함께 반환하는 SQL 함수를 만들었습니다. 추웠다는 응답은 기준 체감온도를 낮춰 더 따뜻한 옷을 고르는 데 반영합니다.</li>
                 <li><b>화면 반영</b>React에서는 선택을 바로 표시합니다. 서버 저장이 성공하면 반환된 집계와 보정값을 반영하고, 실패하면 선택을 이전 상태로 되돌립니다.</li>
               </ul>
             </div>
@@ -191,10 +191,10 @@ navigate(path, { state: { bg: bg || location } });</code></pre>
       </section>
 
       <section class="cs" id="server">
-        <h2><em>06</em>Server Functions</h2>
+        <h2><em>06</em>외부 API 연동</h2>
         <div class="sp-body">
           <h3 class="sp-big">근처 장소 검색과 외부 API 캐시</h3>
-          <p>음식이나 활동을 추천한 뒤 바로 갈 곳도 찾아볼 수 있게 하고 싶었습니다. 카페를 추천받은 경우에는 상세 화면에서 해당 지역의 카페를 볼 수 있습니다. 같은 곳을 여러 사람이 조회할 때마다 외부 서버에 요청하지 않도록 서버 함수에 검색과 캐시를 구성하였습니다.</p>
+          <p>음식이나 활동을 추천한 뒤 바로 갈 곳도 찾아볼 수 있게 하고 싶었습니다. 카페를 추천받은 경우에는 상세 화면에서 해당 지역의 카페를 볼 수 있습니다. 같은 곳을 여러 사람이 조회할 때마다 외부 서버에 요청하지 않도록 서버 함수에서 검색하고, 앞서 받은 결과는 일정 기간 보관했습니다.</p>
           <div class="wu-side">
             <figure class="fx-shot"><img src="assets/work/weatherup/m_food_nearby.jpg" loading="lazy" alt="라떼 추천 상세에서 표시하는 근처 카페 목록"></figure>
             <div>
@@ -206,21 +206,21 @@ navigate(path, { state: { bg: bg || location } });</code></pre>
       </section>
 
       <section class="cs" id="process">
-        <h2><em>07</em>Reflection</h2>
+        <h2><em>07</em>회고</h2>
         <div class="sp-body">
-          <h3 class="sp-big">화면에서 보인 문제를 요청과 응답까지 따라가기</h3>
-          <p>React에서 먼저 표시할 상태와 서버 응답을 기다려야 하는 상태를 구분하는 연습이 됐습니다. 예보의 경우 이전에 받은 값을 먼저 보여 줘도 되지만, 피드백은 서버 저장이 끝났는지에 따라 화면에 남길 값이 다릅니다. 두 기능을 다르게 구현하면서 읽기와 저장의 실패를 각각 어떻게 다룰지 익혔습니다.</p>
+          <h3 class="sp-big">예보를 읽을 때와 응답을 저장할 때</h3>
+          <p>예보는 마지막에 받은 값을 먼저 보여 주면 새 응답을 기다리는 동안에도 읽을 수 있었습니다. 반대로 옷차림 응답은 저장에 실패했을 때 이전 선택을 복구해야 했습니다. 화면에서 같은 ‘로딩’처럼 보여도, 읽기와 저장에 필요한 동작이 다르다는 걸 구현하면서 확인했습니다.</p>
           <p>정보 배치, 추천 조건, 피드백 범위는 제가 정했습니다. 코드 작성에는 AI 도구를 함께 사용했고 커밋에 공동 작성 표기를 남겼습니다. 날짜 상세의 뒤로 가기, 첫 피드백 전 보정값, 외부 API가 실패했을 때 표시되는 화면을 기준으로 결과를 확인했습니다.</p>
         </div>
       </section>
 
       <nav class="p-nav" aria-label="다른 프로젝트">
-        <a href="chroma.html"><small>PREV</small>CHROMA</a>
-        <a href="limen.html"><small>NEXT</small>LIMEN</a>
+        <a href="chroma.html"><small>이전 프로젝트</small>CHROMA</a>
+        <a href="limen.html"><small>다음 프로젝트</small>LIMEN</a>
       </nav>
     </main>
-    <script src="assets/js/data.js?v=1214a"></script>
-    <script src="assets/js/main.js?v=1215p"></script>
+    <script src="assets/js/data.js?v=1215f"></script>
+    <script src="assets/js/main.js?v=1215f"></script>
     <script src="assets/js/weatherup.js?v=1209a"></script>
   </body>
 </html>

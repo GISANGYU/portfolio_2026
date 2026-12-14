@@ -4,11 +4,11 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>SMILE PIZZA | 유기상 포트폴리오</title>
-    <meta name="description" content="SMILE PIZZA(웃음꽃 피자). 혼자 만든 Unity 미니게임 2종을 웹에서 바로 해 볼 수 있습니다." />
+    <meta name="description" content="Unity 미니게임 「피자 만들기」와 「피자 배달」 개인 제작기. 피자 만들기 웹 버전과 피자 배달 플레이 영상을 볼 수 있습니다." />
     <meta name="theme-color" content="#060607" />
     <meta property="og:type" content="article" />
     <meta property="og:title" content="SMILE PIZZA | 유기상 포트폴리오" />
-    <meta property="og:description" content="Unity 미니게임 2종 · 웹에서 바로 플레이" />
+    <meta property="og:description" content="피자 만들기 웹 플레이와 3D 피자 배달 영상" />
     <meta property="og:url" content="https://gisangyu.com/smilepizza.html" />
     <meta property="og:site_name" content="유기상 포트폴리오" />
     <meta property="og:locale" content="ko_KR" />
@@ -19,13 +19,13 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;500;600;700&family=Poppins:wght@600&display=swap" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-    <link rel="stylesheet" href="assets/css/style.css?v=1202c" />
+    <link rel="stylesheet" href="assets/css/style.css?v=1215f" />
     <link rel="stylesheet" href="assets/css/smilepizza.css?v=1202e" />
   </head>
   <body class="page-work">
     <a class="skip" href="#main">본문으로 건너뛰기</a>
     <header class="hd">
-      <h1 class="hd-h1"><a class="hd-logo" href="./" aria-label="유기상 포트폴리오 홈"><span class="mark" aria-hidden="true"><i></i></span>유기상 <small>YU GISANG</small></a></h1>
+      <div class="hd-h1"><a class="hd-logo" href="./" aria-label="유기상 포트폴리오 홈"><span class="mark" aria-hidden="true"><i></i></span>유기상 <small>YU GISANG</small></a></div>
       <nav class="hd-nav" aria-label="주요 메뉴"><a href="about.html">소개</a><a href="skills.html">역량</a><a href="projects.html" aria-current="page">프로젝트</a><a href="resume.html">이력</a></nav>
       <a class="hd-cta" href="mailto:yu2647@gmail.com">연락하기 →</a>
     </header>
@@ -34,17 +34,17 @@
       <!-- ── 상단 ── -->
       <div class="p-top sp-top">
         <p class="eyebrow red"><span class="dot"></span>02 · GAME</p>
-        <h2>SMILE PIZZA</h2>
+        <h1 class="p-title">SMILE PIZZA</h1>
         <p class="ko">웃음꽃 피자 · Unity 미니게임 2종</p>
-        <p class="sp-lead">셰프가 되어 떨어지는 재료를 고르는 2D 게임과, 피자 트럭으로 손님이 원하는 피자를 던지는 3D 게임입니다. 기획, 그래픽 소스, 씬 구성, C# 로직, 빌드까지 혼자 만들었습니다.</p>
-        <p class="p-links"><a href="#play">바로 플레이 ↓</a><a href="#process">제작 프로세스 ↓</a><a href="#behind">비하인드 · 로직 ↓</a><a href="#delivery">배달 게임 영상 ↓</a></p>
+        <p class="sp-lead">피자를 주제로 Unity 미니게임 두 편을 만들었습니다. 2D 「피자 만들기」에서는 좋은 토핑을 받고 나쁜 재료를 막습니다. 3D 「피자 배달」에서는 트럭을 몰며 손님이 주문한 피자를 던집니다. 게임 규칙과 C# 코드는 직접 만들었고, 캐릭터·엔딩 시안과 음악에는 생성형 AI를 활용했습니다. 아래에서 「피자 만들기」 웹 버전을 플레이할 수 있습니다.</p>
+        <p class="p-links"><a href="#play">바로 플레이 ↓</a><a href="#process">제작 과정 ↓</a><a href="#behind">점수·충돌 구현 ↓</a><a href="#delivery">배달 게임 영상 ↓</a></p>
       </div>
 
       <!-- ── 플레이 ── -->
       <section class="sp-playwrap" id="play" aria-labelledby="play-h">
         <div class="sp-head">
           <h3 id="play-h"><em>PLAY</em>피자 만들기</h3>
-          <p>Unity로 만든 원본의 규칙과 수치를 그대로 옮긴 웹 버전입니다. 플레이하는 동안 오른쪽 패널에 점수가 어느 스크립트에서 처리되는지 같이 뜹니다.</p>
+          <p>Unity로 만든 Unity 원본의 규칙을 JavaScript로 옮겼습니다. 점수가 바뀌면 옆 패널에 그 판정을 담당한 원본 스크립트 이름이 표시됩니다.</p>
         </div>
         <div class="sp-play" data-pizza>
           <div class="sp-cab">
@@ -119,7 +119,7 @@
 
       <!-- ── 01 OVERVIEW ── -->
       <section class="cs">
-        <h2><em>01</em>Overview</h2>
+        <h2><em>01</em>두 가지 게임</h2>
         <div class="sp-body">
           <div class="sp-two">
             <article class="sp-game">
@@ -140,7 +140,7 @@
 
       <!-- ── 02 PROBLEM ── -->
       <section class="cs">
-        <h2><em>02</em>Problem</h2>
+        <h2><em>02</em>피자 만들기의 점수 규칙</h2>
         <div class="sp-body">
           <p class="sp-big">“다 쏘면 이기는 게임”이 되지 않게 하기</p>
           <p>갤러그 같은 세로 슈팅은 보이는 대로 쏘는 쪽이 유리합니다. 피자 만들기에서는 매 순간 <b>쏠지 말지</b>를 판단하게 만들고 싶었습니다. 그래서 점수는 하나로 두고, 행동마다 더하고 빼는 값을 다르게 붙였습니다.</p>
@@ -153,13 +153,13 @@
               <tr><td>좋은 재료를 쏨</td><td>재료 낭비</td><td class="down">−10</td><td><code>Bullet.cs</code></td></tr>
             </tbody>
           </table>
-          <p class="sp-cap">좋은 재료를 잘못 쏘면 10점이 깎이게 해서, 보이는 대로 다 쏘면 오히려 손해가 나게 했습니다. 재료는 색(밝음/탁함)과 모양(둥긂/각짐)이 같이 달라서 색만 보고 고르지 않아도 됩니다.</p>
+          <p class="sp-cap">좋은 재료를 쏘면 10점이 깎입니다. 떨어지는 순간에 받을지 쏠지 판단해야 해서, 재료는 색뿐 아니라 둥글거나 각진 모양으로도 구별할 수 있게 했습니다.</p>
         </div>
       </section>
 
       <!-- ── 03 MY ROLE ── -->
       <section class="cs">
-        <h2><em>03</em>My Role</h2>
+        <h2><em>03</em>담당 작업</h2>
         <div class="sp-body">
           <ol class="sp-role">
             <li><b>기획</b><span>규칙 · 점수 구조 · 난이도 곡선 · 화면 4종을 기획서로 정리</span></li>
@@ -173,10 +173,10 @@
 
       <!-- ── 04 PROCESS ── -->
       <section class="cs" id="process">
-        <h2><em>04</em>Process</h2>
+        <h2><em>04</em>제작 과정</h2>
         <div class="sp-body">
-          <p class="sp-big">만들고 나서 바로 확인하기</p>
-          <p>만든 것을 다음 단계로 넘기기 전에 하나씩 확인했고, 그때 확인한 내용을 각 단계 아래 ‘확인’에 적었습니다.</p>
+          <p class="sp-big">규칙을 정하고, 직접 플레이하며 조정하기</p>
+          <p>점수표로 규칙을 먼저 확인하고, 플레이하면서 등급 기준과 발사 간격을 조정했습니다. 웹 버전은 Unity 원본 영상과 나란히 보며 위치와 크기를 맞췄습니다.</p>
           <ol class="sp3-flow">
             <li><svg class="sp3-ic" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5 H30 L37 12 V43 H12 Z M30 5 V12 H37"/><path d="M17 20 H31 M17 26 H31 M17 32 H25"/></g></svg><span class="n">01 · 06.04</span><b>기획</b><p class="mk">규칙 · 점수 · 난이도 · 화면 4종을 기획서로 정리</p><p class="ck">다 쏘면 이기는 구조가 아닌지 점수표로 계산</p></li>
             <li><svg class="sp3-ic" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="18" y="4" width="12" height="9"/><rect x="4" y="34" width="12" height="9"/><rect x="18" y="34" width="12" height="9"/><rect x="32" y="34" width="12" height="9"/><path d="M24 13 V24 M10 34 V24 H38 V34 M24 24 V34"/></g></svg><span class="n">02 · 06</span><b>설계</b><p class="mk">스크립트를 역할별로 7개로 나눔</p><p class="ck">점수를 더하는 곳이 한 군데뿐인지 확인, 6개로 줄임</p></li>
@@ -184,7 +184,7 @@
             <li><svg class="sp3-ic" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="8" width="38" height="30"/><circle cx="16" cy="18" r="3.5"/><path d="M5 33 L17 24 L25 30 L32 23 L43 32"/></g></svg><span class="n">04 · 06</span><b>그래픽</b><p class="mk">이미지 생성으로 시안 → Photoshop 정리</p><p class="ck">재료가 색 · 실루엣 두 가지로 구분되는지 확인</p></li>
             <li><svg class="sp3-ic" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="8" width="38" height="32"/><path d="M5 15 H43"/><circle cx="9.5" cy="11.5" r="1"/><circle cx="13.5" cy="11.5" r="1"/><path d="M20 24 L30 29 L20 34 Z"/></g></svg><span class="n">05 · 11</span><b>웹 이식</b><p class="mk">같은 규칙을 JavaScript로 옮김</p><p class="ck">원본 플레이 영상과 위치 · 크기를 하나씩 비교</p></li>
           </ol>
-          <h4 class="sp-sub" style="margin-top: 40px">AI를 쓴 곳과 안 쓴 곳</h4>
+          <h4 class="sp-sub" style="margin-top: 40px">직접 작성한 코드와 AI를 활용한 그래픽·음악</h4>
           <div class="sp3-ai">
             <article class="own"><svg class="sp3-ic" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 26 V12 a2.5 2.5 0 0 1 5 0 V24 M20 22 V9 a2.5 2.5 0 0 1 5 0 V23 M25 22 V11 a2.5 2.5 0 0 1 5 0 V24 M30 23 V15 a2.5 2.5 0 0 1 5 0 V30 q0 13 -11 13 q-7 0 -11 -7 L9 28 a2.5 2.5 0 0 1 4 -3 L15 27"/></g></svg><span class="chip nonai">NON-AI</span><h5>직접 만든 것</h5>
               <p>게임 규칙, 점수 구조, 난이도 수치, C# 스크립트 6개는 AI 코드 도구 없이 직접 설계하고 작성했습니다. 처음부터 손으로 짜 본 경험이 있어서, 지금은 AI가 만든 코드도 직접 읽고 고칩니다.</p></article>
@@ -270,7 +270,7 @@ Destroy(gameObject);</code></pre>
         <!-- 기획 vs 구현 -->
         <div class="sp-block">
           <div class="sp-bt"><span>B-03</span><h4>기획서와 달라진 숫자</h4></div>
-          <p class="sp-bd">기획서에 적은 값은 초안이었고, 직접 플레이하면서 고쳤습니다.</p>
+          <p class="sp-bd">처음 정한 수치를 적용한 뒤 직접 플레이해 등급 기준과 발사 속도를 조정했습니다.</p>
           <table class="sp-diff">
             <thead><tr><th>항목</th><th>기획서</th><th>구현</th><th>메모</th></tr></thead>
             <tbody>
@@ -319,7 +319,7 @@ Destroy(gameObject);</code></pre>
 
       <!-- ── 06 RESULT ── -->
       <section class="cs">
-        <h2><em>06</em>Result</h2>
+        <h2><em>06</em>완성 화면</h2>
         <div class="sp-body">
           <h4 class="sp-sub">엔딩 6종</h4>
           <p>60초가 끝나면 점수에 맞는 피자 이미지가 엔딩 패널에 들어가고, 빈칸에 점수 · 토핑 성공 · 막은 재료 수가 채워집니다.</p>
@@ -338,11 +338,11 @@ Destroy(gameObject);</code></pre>
 
       <!-- ── 07 REVIEW ── -->
       <section class="cs">
-        <h2><em>07</em>Review</h2>
+        <h2><em>07</em>회고</h2>
         <div class="sp-body">
           <dl>
             <dt>배운 점</dt>
-            <dd>충돌 한 번에 스크립트 두 개가 같이 반응한다는 걸 직접 겪고 나서, 결과를 어느 쪽이 처리할지부터 정하고 스크립트를 나누게 됐습니다.</dd>
+            <dd>재료와 총알의 충돌을 양쪽 스크립트가 처리하면 같은 점수가 두 번 들어갔습니다. 쏴서 맞힌 점수는 총알 쪽, 도마에 떨어진 점수는 재료 쪽에서 맡도록 나눴습니다.</dd>
             <dt>아쉬운 점</dt>
             <dd>기획서에 있던 일시정지(P · Esc)는 넣지 못했고, 받은 재료가 도마 위 피자에 실제로 쌓이는 연출도 빠졌습니다. 다음에는 점수 숫자 대신 완성된 피자 모양으로 결과가 보이게 만들어 보고 싶습니다.</dd>
             <dt>웹으로 옮기며</dt>
@@ -351,12 +351,12 @@ Destroy(gameObject);</code></pre>
         </div>
       </section>
 
-      <nav class="p-nav" aria-label="다른 프로젝트"><a href="limen.html"><small>PREV</small>LIMEN</a><a href="chroma.html" style="text-align: right"><small>NEXT</small>CHROMA</a></nav>
+      <nav class="p-nav" aria-label="다른 프로젝트"><a href="limen.html"><small>이전 프로젝트</small>LIMEN</a><a href="chroma.html" style="text-align: right"><small>다음 프로젝트</small>CHROMA</a></nav>
     </main>
 
     <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
-    <script src="assets/js/data.js?v=1214a"></script>
-    <script src="assets/js/main.js?v=1215p"></script>
+    <script src="assets/js/data.js?v=1215f"></script>
+    <script src="assets/js/main.js?v=1215f"></script>
     <script src="assets/work/smilepizza/game.js"></script>
     <script>
       /* 과정 영상: 화면에 들어오면 재생 */

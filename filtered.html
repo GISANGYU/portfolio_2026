@@ -8,7 +8,7 @@
     <meta name="theme-color" content="#060607" />
     <meta property="og:type" content="article" />
     <meta property="og:title" content="FILTERED | 유기상 포트폴리오" />
-    <meta property="og:description" content="허위조작정보 리듬 편집실 · 일곱 번 다시 만든 게임" />
+    <meta property="og:description" content="가짜뉴스가 만들어지는 과정을 체험하는 리듬 게임" />
     <meta property="og:url" content="https://gisangyu.github.io/portfolio_2026/filtered.html" />
     <meta property="og:site_name" content="유기상 포트폴리오" />
     <meta property="og:locale" content="ko_KR" />
@@ -19,7 +19,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;500;600;700&family=Poppins:wght@600&family=Black+Han+Sans&display=swap" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-    <link rel="stylesheet" href="assets/css/style.css?v=1202c" />
+    <link rel="stylesheet" href="assets/css/style.css?v=1215f" />
     <link rel="stylesheet" href="assets/css/smilepizza.css?v=1202c" />
     <link rel="stylesheet" href="assets/css/windup.css?v=1202c" />
     <link rel="stylesheet" href="assets/css/filtered.css?v=1202c" />
@@ -27,7 +27,7 @@
   <body class="page-work">
     <a class="skip" href="#main">본문으로 건너뛰기</a>
     <header class="hd">
-      <h1 class="hd-h1"><a class="hd-logo" href="./" aria-label="유기상 포트폴리오 홈"><span class="mark" aria-hidden="true"><i></i></span>유기상 <small>YU GISANG</small></a></h1>
+      <div class="hd-h1"><a class="hd-logo" href="./" aria-label="유기상 포트폴리오 홈"><span class="mark" aria-hidden="true"><i></i></span>유기상 <small>YU GISANG</small></a></div>
       <nav class="hd-nav" aria-label="주요 메뉴"><a href="about.html">소개</a><a href="skills.html">역량</a><a href="projects.html" aria-current="page">프로젝트</a><a href="resume.html">이력</a></nav>
       <a class="hd-cta" href="mailto:yu2647@gmail.com">연락하기 →</a>
     </header>
@@ -36,9 +36,9 @@
       <!-- ── 상단 ── -->
       <div class="p-top sp-top">
         <p class="eyebrow red"><span class="dot"></span>GAME · JAVASCRIPT · 7 VERSIONS</p>
-        <h2>FILTERED</h2>
-        <p class="ko">허위조작정보 리듬 편집실 · 일곱 번 다시 만든 게임</p>
-        <p class="sp-lead">가짜뉴스가 어떻게 만들어지는지 플레이어가 직접 만들어 보는 웹게임입니다. 1학기 자바스크립트 중간과제로 시작해 기자 시뮬레이션, 퍼즐, 추리물을 거쳐 팩트체킹 공모전을 목표로 한 리듬 게임까지 구조를 일곱 번 바꿨습니다. 주제는 그대로 두고, 플레이어가 손으로 하는 일이 재밌어질 때까지 다시 만든 기록입니다.</p>
+        <h1 class="p-title">FILTERED</h1>
+        <p class="ko">가짜뉴스가 만들어지는 과정을 체험하는 리듬 게임</p>
+        <p class="sp-lead">플레이어는 편집실의 신입이 되어 박자에 맞춰 사진의 일부를 자르거나 자막을 바꿉니다. 한 판이 끝나면 조작하기 전의 원본이 재생되고, 무엇을 확인하면 속임수를 알아챌 수 있는지 나옵니다.</p>
         <p class="p-links"><a href="#play">바로 플레이 ↓</a><a href="#versions">일곱 번의 버전 ↓</a><a href="#engine">박자 판정 로직 ↓</a></p>
       </div>
 
@@ -46,7 +46,7 @@
       <section class="sp-playwrap" id="play" aria-labelledby="play-h">
         <div class="sp-head">
           <h3 id="play-h"><em>PLAY</em>조작 편집실</h3>
-          <p>휴대폰 세로 화면용으로 만든 마지막 버전입니다. 탭과 드래그만 씁니다. 소리를 켜고 박자에 맞춰 조작하세요. 오른쪽에서 게임과 같은 판정 규칙을 직접 시험해 볼 수 있습니다.</p>
+          <p>휴대폰 세로 화면용으로 만든 마지막 버전입니다. 소리를 켜고 박자에 맞춰 누르거나 끌어 보세요. 스테이지마다 조작이 달라집니다. 오른쪽에서 게임과 같은 판정 규칙을 직접 시험해 볼 수 있습니다.</p>
         </div>
         <div class="fl-play">
           <div class="fl-phonewrap">
@@ -92,14 +92,14 @@
 
       <!-- ── 01 OVERVIEW ── -->
       <section class="cs">
-        <h2><em>01</em>Overview</h2>
+        <h2><em>01</em>플레이 방식</h2>
         <div class="sp-body">
           <div class="sp-two">
             <article class="sp-game">
               <p class="sp-tag">마지막 버전 · 2026.09</p>
               <h4>조작 편집실</h4>
               <p>조회수 채널의 신입 편집자가 되어 허위조작정보 기법을 하나씩 해 보는 리듬 게임입니다. 스테이지 하나가 기법 하나이고, 1분 안에 끝납니다. 끝날 때마다 조작 전 원본이 되감기로 나오고 알아채는 법을 한 줄로 보여 줍니다.</p>
-              <ul><li>연습 → 실전 → 원본 되감기 → 3단계 평가</li><li>탭 · 드래그만</li><li>음악 · 효과음 코드 합성</li></ul>
+              <ul><li>연습 → 실전 → 원본 되감기 → 3단계 평가</li><li>누르기·끌기 등 터치 조작</li><li>음악 · 효과음 코드 합성</li></ul>
             </article>
             <article class="sp-game">
               <p class="sp-tag">출발점 · 2026.04 중간과제</p>
@@ -126,7 +126,7 @@
 
       <!-- ── 02 PROBLEM ── -->
       <section class="cs">
-        <h2><em>02</em>Problem</h2>
+        <h2><em>02</em>다시 만든 이유</h2>
         <div class="sp-body">
           <p class="sp-big">“하려는 말은 알겠는데, 거기까지 가는 게 루즈하고 재미없다”</p>
           <p>중간과제 버전을 해 본 사람들의 평가였습니다. 메시지는 전달됐지만, 그 메시지에 닿기까지 읽어야 할 글과 신경 써야 할 시스템이 너무 많았습니다. 그래서 버전을 바꿀 때마다 기준을 “첫 화면에서 읽을 것을 줄이고 손으로 할 것을 늘린다”로 잡았습니다. 아래는 버전별 첫 플레이 화면의 글자 수입니다.</p>
@@ -144,7 +144,7 @@
 
       <!-- ── 03 MY ROLE ── -->
       <section class="cs">
-        <h2><em>03</em>My Role</h2>
+        <h2><em>03</em>담당 작업</h2>
         <div class="sp-body">
           <ol class="sp-role">
             <li><b>주제 · 관점</b><span>가짜뉴스를 알아채는 쪽이 아니라 만드는 쪽에 서게 하는 관점을 정하고 모든 버전에 유지</span></li>
@@ -365,8 +365,8 @@ if (best &amp;&amp; bd &lt;= 0.15)
 
         <!-- B-06 검증 -->
         <div class="sp-block">
-          <div class="sp-bt"><span>B-06</span><h4>빠르게 버리기 위한 장치</h4></div>
-          <p class="sp-bd">일곱 번을 다시 만들 수 있었던 건 버전 하나를 하루 안에 플레이 가능한 상태로 만들고 바로 판단했기 때문입니다.</p>
+          <div class="sp-bt"><span>B-06</span><h4>이전 버전을 남기고 새 조작을 시험한 방법</h4></div>
+          <p class="sp-bd">새 버전은 하루 안에 직접 플레이해 볼 수 있는 크기로 만들었습니다. 이전 버전도 남겨 두어 조작과 진행 속도를 비교할 수 있었습니다.</p>
           <div class="sp-notes wt-notes3">
             <article><h5>버전마다 새 폴더</h5><p>앞 버전을 고치지 않고 <code>v3/</code> <code>v4/</code> <code>v5/</code>처럼 새 폴더에서 시작하고, 앞 버전은 백업으로 그대로 남겼습니다. 덕분에 지금도 모든 버전을 실행해 비교할 수 있습니다.</p></article>
             <article><h5>자동 플레이</h5><p>주소에 <code>?s=3</code>을 붙이면 3번 스테이지부터, <code>?auto=1</code>이면 탭 판정을 자동으로 칩니다. 8개 스테이지 완주와 콘솔 에러 0을 이렇게 확인했고, 드래그 스테이지는 포인터 이벤트를 넣어 확인했습니다.</p></article>
@@ -377,7 +377,7 @@ if (best &amp;&amp; bd &lt;= 0.15)
 
       <!-- ── 05 RESULT ── -->
       <section class="cs">
-        <h2><em>05</em>Result</h2>
+        <h2><em>05</em>두 버전 비교</h2>
         <div class="sp-body">
           <h4 class="sp-sub">중간과제 제출본 · 기자 시점</h4>
           <p>1인칭 책상 위 컴퓨터 · 전화기 · 가족사진 · 다이어리를 눌러 하루를 보내는 구조입니다. 게이지는 숫자 대신 가족사진이 책에 가려지는 식으로만 드러납니다. GitHub Pages에서 지금도 플레이할 수 있습니다.</p>
@@ -396,7 +396,7 @@ if (best &amp;&amp; bd &lt;= 0.15)
 
       <!-- ── 06 REVIEW ── -->
       <section class="cs">
-        <h2><em>06</em>Review</h2>
+        <h2><em>06</em>회고</h2>
         <div class="sp-body">
           <dl>
             <dt>배운 점</dt>
@@ -404,17 +404,17 @@ if (best &amp;&amp; bd &lt;= 0.15)
             <dt>버리는 기준</dt>
             <dd>직접 해 봤을 때 읽는 시간이 손 쓰는 시간보다 길면 멈췄습니다. 그 대신 버전마다 “남길 것” 하나는 꼭 골라 다음 버전으로 넘겼습니다.</dd>
             <dt>다시 만든다면</dt>
-            <dd>스테이지 1~8에서 만든 조작물이 마지막에 내 피드로 돌아와, 이번에는 박자에 맞춰 가려내는 되감기 스테이지를 붙이고 싶습니다. 만드는 쪽에서 알아채는 쪽으로 입장이 뒤집히는 순간까지 가야 기획이 완성됩니다.</dd>
+            <dd>스테이지 1~8에서 만든 조작물이 마지막에 내 피드로 돌아와, 이번에는 박자에 맞춰 가려내는 되감기 스테이지를 붙이고 싶습니다. 편집할 때 썼던 조작을 나중에 자기 피드에서 만났을 때 알아챌 수 있는지까지 시험해 보고 싶습니다.</dd>
           </dl>
         </div>
       </section>
 
-      <nav class="p-nav" aria-label="다른 프로젝트"><a href="windup.html"><small>PREV</small>WINDUP TOWN</a><a href="project.html?id=light-of-memory" style="text-align: right"><small>NEXT</small>LIGHT OF MEMORY</a></nav>
+      <nav class="p-nav" aria-label="다른 프로젝트"><a href="windup.html"><small>이전 프로젝트</small>WINDUP TOWN</a><a href="project.html?id=rise" style="text-align: right"><small>다음 프로젝트</small>RISE</a></nav>
     </main>
 
     <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
-    <script src="assets/js/data.js?v=1214a"></script>
-    <script src="assets/js/main.js?v=1215p"></script>
+    <script src="assets/js/data.js?v=1215f"></script>
+    <script src="assets/js/main.js?v=1215f"></script>
     <script src="assets/work/filtered/filtered.js"></script>
   </body>
 </html>
