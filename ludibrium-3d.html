@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>루디브리엄 3D 공간 제작 | 유기상 포트폴리오</title>
+    <meta name="description" content="메이플스토리의 장난감 도시 루디브리엄을 Blender로 만든 3D 공간 프로젝트. 성 광장에서 시계탑 최하층까지 이어지는 경로를 편집 영상과 360도 영상으로 볼 수 있습니다." />
+    <meta name="theme-color" content="#060607" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="루디브리엄 3D 공간 제작 | 유기상 포트폴리오" />
+    <meta property="og:description" content="메이플스토리의 장난감 도시를 Blender로 만들었습니다. 성 광장에서 시계탑 아래층까지 내려가는 길을 영상으로 둘러보세요." />
+    <meta property="og:site_name" content="유기상 포트폴리오" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta property="og:image" content="https://gisangyu.com/assets/work/ludibrium-3d/hero.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpolygon points='16,2 29,9 29,23 16,30 3,23 3,9' fill='%23e5232b'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;500;600;700&family=Poppins:wght@600&display=swap" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+    <link rel="stylesheet" href="assets/css/style.css?v=1202c" />
+    <link rel="stylesheet" href="assets/css/smilepizza.css?v=1202f" />
+    <link rel="stylesheet" href="assets/css/weatherup.css?v=1209a" />
+    <style>
+      html { scroll-padding-top: 108px; }
+      .lb .p-top h1 { margin-top: 16px; font: 600 clamp(44px, 7vw, 112px)/1.04 var(--pj); letter-spacing: -.02em; }
+      .lb .sp-body { line-height: 1.75; }
+      .lb .sp-body h4 { margin: 34px 0 8px; font-size: 19px; color: #fff; }
+      .lb .sp-body h4:first-child { margin-top: 0; }
+      .lb figure { margin: 0; }
+      .lb figcaption { margin-top: 8px; font-size: 13px; line-height: 1.55; color: var(--mut); }
+      .lb video, .lb img { display: block; width: 100%; height: auto; background: #0d0d10; }
+      .lb-film { margin-top: 36px; border: 1px solid var(--line); }
+      .lb-film video { aspect-ratio: 16 / 9; }
+      .lb-film figcaption { padding: 0 2px 2px; }
+      .lb-two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 20px; }
+      .lb-three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; margin-top: 24px; background: var(--line); border: 1px solid var(--line); }
+      .lb-three div { background: var(--bg); padding: 18px 18px 20px; }
+      .lb-three b { display: block; font-size: 15px; margin-bottom: 6px; }
+      .lb-three p { font-size: 14px; color: #c9c9ce; line-height: 1.65; }
+      .lb-three svg { width: 26px; height: 26px; margin-bottom: 12px; stroke: #d6d6da; fill: none; stroke-width: 1.4; }
+      .lb-map { margin-top: 22px; border: 1px solid var(--line); padding: 18px 14px 8px; }
+      .lb-map svg { display: block; width: 100%; height: auto; }
+      .lb-scene { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: 28px; align-items: start; padding: 30px 0; border-bottom: 1px solid var(--line); }
+      .lb-scene:first-of-type { padding-top: 8px; }
+      .lb-scene:last-child { border-bottom: 0; }
+      .lb-scene .no { font-family: var(--ui); font-size: 11px; letter-spacing: .16em; color: var(--red2); }
+      .lb-scene h4 { margin: 6px 0 8px !important; }
+      .lb-scene p { font-size: 15px; color: #cfd0d6; }
+      .lb-assy { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-top: 14px; }
+      .lb-gate { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 18px; }
+      .lb-gate b { display: block; color: #fff; font-size: 13.5px; }
+      .lb-feat { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: 28px; align-items: start; margin-top: 14px; }
+      .lb-feat p { font-size: 15px; color: #cfd0d6; }
+      .lb-360 { position: relative; aspect-ratio: 16 / 9; margin-top: 22px; background: #000; overflow: hidden; border: 1px solid var(--line); }
+      .lb-360 > img, .lb-360 canvas { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+      .lb-360 canvas { cursor: grab; touch-action: none; }
+      .lb-360 canvas:active { cursor: grabbing; }
+      .lb-360 canvas:focus-visible { outline: 2px solid var(--red); outline-offset: -2px; }
+      .lb-360 video { display: none; }
+      .lb-360 .hint { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); padding: 13px 24px; border: 1px solid rgba(255,255,255,.45); background: rgba(0,0,0,.6); color: #fff; font: 600 15px/1 var(--ui); cursor: pointer; }
+      .lb-360 .hint[hidden] { display: none; }
+      .lb-idle { position: absolute; inset: 0; display: flex; align-items: center; justify-content: space-between; padding: 0 4%; pointer-events: none; opacity: 0; transition: opacity .6s; }
+      .lb-idle.on { opacity: 1; }
+      .lb-idle svg { width: 46px; height: 46px; fill: none; stroke: #fff; stroke-width: 2; filter: drop-shadow(0 1px 4px rgba(0,0,0,.6)); }
+      .lb-idle.on .l { animation: lbL 1.6s ease-in-out infinite; }
+      .lb-idle.on .r { animation: lbR 1.6s ease-in-out infinite; }
+      .lb-idle span { position: absolute; left: 50%; bottom: 9%; transform: translateX(-50%); padding: 8px 14px; background: rgba(0,0,0,.55); color: #fff; font: 500 13px/1 var(--ui); white-space: nowrap; }
+      @keyframes lbL { 0%, 100% { opacity: .15; transform: translateX(8px); } 50% { opacity: 1; transform: translateX(-6px); } }
+      @keyframes lbR { 0%, 100% { opacity: .15; transform: translateX(-8px); } 50% { opacity: 1; transform: translateX(6px); } }
+      .lb-skip { position: absolute; top: 50%; transform: translateY(-50%); padding: 10px 16px; background: rgba(0,0,0,.6); color: #fff; font: 600 14px/1 var(--ui); opacity: 0; transition: opacity .35s; pointer-events: none; }
+      .lb-skip.l { left: 6%; } .lb-skip.r { right: 6%; }
+      .lb-skip.on { opacity: 1; transition: none; }
+      @media (prefers-reduced-motion: reduce) { .lb-idle.on .l, .lb-idle.on .r { animation: none; opacity: 1; } }
+      .lb-ctrl { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin-top: 10px; }
+      .lb-ctrl[hidden] { display: none; }
+      .lb-ctrl button { border: 1px solid #34353b; background: none; color: var(--fg); padding: 7px 14px; font: 600 13px/1 var(--ui); cursor: pointer; }
+      .lb-ctrl button:hover { border-color: var(--red); }
+      .lb-ctrl input { flex: 1; min-width: 120px; accent-color: var(--red); }
+      .lb-ctrl .t { font: 12px var(--ui); color: var(--mut); font-variant-numeric: tabular-nums; }
+      .lb-ch { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+      .lb-ch button { border: 1px solid var(--line); background: none; color: var(--mut); padding: 7px 12px; font: 500 13px/1 var(--ui); cursor: pointer; }
+      .lb-ch button:hover { color: #fff; border-color: #55565d; }
+      .lb-ch button b { color: #fff; font-weight: 600; margin-right: 6px; font-variant-numeric: tabular-nums; }
+      @media (max-width: 760px) {
+        html { scroll-padding-top: 126px; }
+        .lb-two, .lb-scene, .lb-feat { grid-template-columns: 1fr; gap: 14px; }
+        .lb-three { grid-template-columns: 1fr; }
+        .lb-gate { grid-template-columns: 1fr 1fr; }
+        .lb .wu-tbl td, .lb .wu-tbl th { padding: 10px 8px; }
+      }
+    </style>
+  </head>
+  <body class="page-work">
+    <a class="skip" href="#main">본문으로 건너뛰기</a>
+    <header class="hd">
+      <div class="hd-h1"><a class="hd-logo" href="./" aria-label="유기상 포트폴리오 홈"><span class="mark" aria-hidden="true"><i></i></span>유기상 <small>YU GISANG</small></a></div>
+      <nav class="hd-nav" aria-label="주요 메뉴"><a href="about.html">소개</a><a href="skills.html">역량</a><a href="projects.html" aria-current="page">프로젝트</a><a href="resume.html">이력</a></nav>
+      <a class="hd-cta" href="mailto:yu2647@gmail.com">연락하기 →</a>
+    </header>
+
+    <main id="main" class="wrap page sp lb">
+      <header class="p-top sp-top">
+        <p class="eyebrow red"><span class="dot"></span>3D 공간 제작 · 360도 영상</p>
+        <h1>LUDIBRIUM</h1>
+        <p class="ko">메이플스토리의 장난감 도시를 3D로 만들었습니다</p>
+        <p class="sp-lead">2D 게임에서 옆으로 보던 루디브리엄을 사람 눈높이에서는 어떻게 보게 될지 궁금했습니다. Blender로 성 광장에서 장난감 공장을 거쳐 시계탑 아래층까지 내려가는 길을 만들었습니다. 아래 탐험 영상에서 주요 장면을 보고, 360도 영상에서는 카메라가 이동하는 동안 원하는 방향을 둘러볼 수 있습니다.</p>
+        <nav class="p-links" aria-label="LUDIBRIUM 목차">
+          <a href="#route">VR 동선 설계 ↓</a>
+          <a href="#scenes">다섯 장면 ↓</a>
+          <a href="#vr">360도 영상 ↓</a>
+        </nav>
+      </header>
+
+      <figure class="lb-film">
+        <video controls playsinline preload="metadata" poster="assets/work/ludibrium-3d/hero.jpg" src="assets/work/ludibrium-3d/explore.mp4" data-vol aria-label="루디브리엄 탐험 영상"></video>
+        <figcaption>1분 44초 탐험 영상 · 성 광장에서 시계탑 아래층 입구까지</figcaption>
+      </figure>
+      <dl class="p-meta">
+        <div><dt>결과물</dt><dd>3D 공간 · 탐험 영상 · 360도 영상</dd></div>
+        <div><dt>제작 기간</dt><dd>2026년 9~12월</dd></div>
+        <div><dt>작업 형태</dt><dd>개인 프로젝트</dd></div>
+        <div><dt>담당 작업</dt><dd>공간 기획, 동선 설계, 3D 모델링, 애니메이션 및 영상 제작</dd></div>
+        <div><dt>제작 도구</dt><dd>Blender(Cycles·EEVEE), Codex, FFmpeg</dd></div>
+      </dl>
+
+      <section class="cs" id="concept">
+        <h2><em>01</em>Concept</h2>
+        <div class="sp-body">
+          <h3 class="sp-big">장난감 마을에서 기계실로 이어지는 길</h3>
+          <p>게임 속 루디브리엄은 위쪽의 밝은 장난감 마을과 아래쪽의 어두운 시계탑 내부가 한 지역에 있습니다. 이 두 장소를 한 번에 걸어서 지나간다면, 마을에서 기계실로 들어왔다는 걸 무엇으로 느낄 수 있을지 생각했습니다.</p>
+          <p>장난감 공장과 시계탑이 하나의 시설로 이어진다고 설정했습니다. 광장에서는 노란 블록을, 공장에서는 움직이는 조립 장치를, 아래층에서는 큰 톱니와 시계추를 먼저 보게 했습니다. 길을 따라 내려가는 동안 바닥과 벽의 재료, 조명, 배경음도 함께 바뀝니다.</p>
+          <div class="lb-two">
+            <figure><img src="assets/work/ludibrium-3d/s_castle.jpg" width="1600" height="900" loading="lazy" alt="노란 블록 광장 너머로 시계탑과 양쪽 탑이 있는 루디브리엄 성"><figcaption>출발 지점 · 루디브리엄 성 광장</figcaption></figure>
+            <figure><img src="assets/work/ludibrium-3d/s_lower-floor.jpg" width="1200" height="675" loading="lazy" alt="성운이 펼쳐진 어두운 우주 위로 전등 길과 거대한 시계 입구가 있는 시계탑 최하층"><figcaption>도착 지점 · 시계탑 아래층 입구</figcaption></figure>
+          </div>
+          <div class="lb-three">
+            <div>
+              <svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="5"/><path d="M13 2v4M13 20v4M2 13h4M20 13h4M5.2 5.2l2.8 2.8M18 18l2.8 2.8M5.2 20.8L8 18M18 8l2.8-2.8"/></svg>
+              <b>조명</b><p>광장은 노란빛으로 밝히고, 아래층은 푸른빛과 보랏빛을 써서 시계탑 안으로 들어온 느낌을 냈습니다.</p>
+            </div>
+            <div>
+              <svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="4"/><path d="M13 3.5v3M13 19.5v3M3.5 13h3M19.5 13h3M6.3 6.3l2.1 2.1M17.6 17.6l2.1 2.1M6.3 19.7l2.1-2.1M17.6 8.4l2.1-2.1"/><circle cx="13" cy="13" r="8"/></svg>
+              <b>기계의 움직임</b><p>공장에서는 컨베이어를 따라 장난감이 조립되고, 아래층에서는 톱니와 시계추가 계속 움직입니다.</p>
+            </div>
+            <div>
+              <svg viewBox="0 0 26 26" aria-hidden="true"><path d="M4 10h4l6-5v16l-6-5H4z"/><path d="M18 9.5a5 5 0 0 1 0 7M20.5 7a8.5 8.5 0 0 1 0 12"/></svg>
+              <b>배경음악</b><p>360도 영상은 마을과 공장에서 「루디브리엄」을, 하강 통로부터 「시간의 통로」를 사용했습니다.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cs" id="route">
+        <h2><em>02</em>Route</h2>
+        <div class="sp-body">
+          <h3 class="sp-big">모델링 전에 정한 길의 폭과 높이</h3>
+          <p>처음에는 Meta Quest를 쓰고 직접 이동하는 VR 체험을 구상했습니다. 모델링에 들어가기 전에 마을 입구, 공장, 하강 통로, 동력실로 이어지는 네 구역을 그렸습니다. 눈높이는 1.65m로 잡아 통로와 문의 크기를 정했고, 전체를 둘러보는 데 4~6분을 예상했습니다.</p>
+          <figure class="lb-map">
+            <svg viewBox="0 0 800 420" role="img" aria-labelledby="mapT">
+              <title id="mapT">초기 VR 동선 구상. 마을 입구(12×10m), 장난감 공장(22×16m), 하강 통로(18×8m), 최하층 동력실(22×18m) 순으로 이어집니다.</title>
+              <g fill="none" stroke="#8e8f95" stroke-width="1.2">
+                <rect x="10" y="20" width="96" height="80"/>
+                <rect x="160" y="80" width="176" height="128"/>
+                <rect x="390" y="196" width="144" height="64"/>
+                <rect x="590" y="236" width="176" height="144"/>
+              </g>
+              <g fill="none" stroke="#d6d6da" stroke-width="1.4">
+                <path d="M106 60H133V144H160"/>
+                <path d="M336 144H363V228H390"/>
+                <path d="M534 228H562V308H590"/>
+              </g>
+              <g fill="#d6d6da">
+                <circle cx="106" cy="60" r="3"/><circle cx="336" cy="144" r="3"/><circle cx="534" cy="228" r="3"/>
+              </g>
+              <g font-family="Pretendard Variable, sans-serif" fill="#f2f2f4" font-size="14" font-weight="600">
+                <text x="20" y="44">A 마을 입구</text>
+                <text x="172" y="104">B 장난감 공장</text>
+                <text x="402" y="220">C 하강 통로</text>
+                <text x="602" y="260">D 최하층 동력실</text>
+              </g>
+              <g font-family="Inter, sans-serif" fill="#9a9ba3" font-size="12">
+                <text x="20" y="64">12 × 10m</text><text x="20" y="82">30~45초</text>
+                <text x="172" y="124">22 × 16m</text><text x="172" y="142">90~120초</text>
+                <text x="402" y="240">18 × 8m · 60~90초</text>
+                <text x="602" y="280">22 × 18m</text><text x="602" y="298">90~120초</text>
+              </g>
+              <g font-family="Pretendard Variable, sans-serif" fill="#9a9ba3" font-size="12">
+                <text x="140" y="40">태엽으로 성문 열기</text>
+                <text x="370" y="128">공장 뒤편 정비 통로로</text>
+                <text x="568" y="212">승강기로 내려가기</text>
+              </g>
+              <g font-family="Inter, sans-serif" fill="#5d5e66" font-size="11">
+                <path d="M10 404H98" stroke="#5d5e66"/><path d="M10 399v10M98 399v10" stroke="#5d5e66"/>
+                <text x="104" y="408">10m</text>
+              </g>
+            </svg>
+            <figcaption>초기 VR 설계도 · 구역 크기와 예상 체류 시간</figcaption>
+          </figure>
+          <table class="wu-tbl">
+            <thead><tr><th scope="col">항목</th><th scope="col">초기 설계 기준</th></tr></thead>
+            <tbody>
+              <tr><td>눈높이</td><td>1.65m</td></tr>
+              <tr><td>주 통로 폭</td><td>폭 2.4~3m, 소품은 통로 가장자리에서 0.4m 이상 떨어뜨려 배치</td></tr>
+              <tr><td>문 크기</td><td>폭 1.8~2.2m, 높이 2.8~3.2m</td></tr>
+              <tr><td>경사와 난간</td><td>경사 5° 이하, 아래가 내려다보이는 곳에는 높이 1.1m 난간</td></tr>
+              <tr><td>예상 체험</td><td>이동 거리 65~80m, 소요 시간 4~6분</td></tr>
+            </tbody>
+          </table>
+          <p>최하층까지의 높이 차는 12m로 잡았습니다. VR에서 경사로를 오래 내려가는 부담을 줄이려고, 2m는 걸어서 내려가고 나머지는 정비용 승강기에서 화면이 어두워졌다가 아래층으로 이어지도록 구상했습니다.</p>
+          <div class="lb-two">
+            <figure><img src="assets/work/ludibrium-3d/p2_layout.jpg" width="1200" height="900" loading="lazy" alt="네 구역을 단순한 입체 형태로 배치한 장면을 위에서 본 모습"><figcaption>공간 크기를 확인하기 위해 단순한 형태로 만든 초기 배치</figcaption></figure>
+            <figure><img src="assets/work/ludibrium-3d/p4_clay.jpg" width="1600" height="1515" loading="lazy" alt="눈높이에서 바라본 각 공간의 흰색 렌더 24컷"><figcaption>눈높이에서 본 24컷으로 통로와 건물의 크기 확인</figcaption></figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="cs" id="scenes">
+        <h2><em>03</em>Scenes</h2>
+        <div class="sp-body">
+          <h3 class="sp-big">광장부터 최하층 입구까지, 다섯 장면</h3>
+          <p>초기 도면에서 동력실로 표시한 마지막 구역은 영상에서 두 장면으로 나뉩니다. 실내 기계실의 문을 지나 바깥으로 나오면 여정의 끝인 시계탑 아래층 입구가 보입니다.</p>
+
+          <article class="lb-scene">
+            <figure><img src="assets/work/ludibrium-3d/hero.jpg" width="1920" height="1080" loading="lazy" alt="블록 바닥 위 시계탑과 양쪽 탑, 정자가 있는 루디브리엄 성 광장"></figure>
+            <div><span class="no">01</span><h4>루디브리엄 성</h4><p>첫 장면은 노란 블록을 깐 성 광장입니다. 바닥에도 조립 블록처럼 둥근 돌기를 넣었습니다. 광장 가운데 시계탑을 지나 성문 안으로 들어가면 공장으로 이어집니다.</p></div>
+          </article>
+
+          <article class="lb-scene">
+            <div>
+              <figure><img src="assets/work/ludibrium-3d/s_factory.jpg" width="1200" height="675" loading="lazy" alt="퍼즐 벽 앞에 조립 장치가 층층이 놓인 로보토이 공장"></figure>
+              <div class="lb-assy">
+                <img src="assets/work/ludibrium-3d/s_assembly-1.jpg" width="640" height="640" loading="lazy" alt="로보토이 조립 1단계. 장치 안에 놓인 하체">
+                <img src="assets/work/ludibrium-3d/s_assembly-2.jpg" width="640" height="640" loading="lazy" alt="로보토이 조립 2단계. 하체에 몸통을 붙인 모습">
+                <img src="assets/work/ludibrium-3d/s_assembly-3.jpg" width="640" height="640" loading="lazy" alt="로보토이 조립 3단계. 몸통에 팔을 붙인 모습">
+                <img src="assets/work/ludibrium-3d/s_assembly-4.jpg" width="640" height="640" loading="lazy" alt="로보토이 조립 4단계. 머리까지 붙인 완성 모습">
+              </div>
+            </div>
+            <div><span class="no">02</span><h4>로보토이 공장</h4><p>로보토이는 이 공장에서 만드는 장난감 로봇입니다. 컨베이어 위를 지나면서 하체에 몸통, 팔, 머리가 차례로 붙습니다. 조립 장치와 컨베이어는 이 과정을 20초마다 반복합니다.</p></div>
+          </article>
+
+          <article class="lb-scene">
+            <figure><img src="assets/work/ludibrium-3d/s_passage.jpg" width="1200" height="675" loading="lazy" alt="한쪽 벽에 큰 톱니가 겹쳐 있고 끝에 승강기 문이 있는 하강 통로"></figure>
+            <div><span class="no">03</span><h4>시간의 길</h4><p>공장 뒤편에서 아래층으로 내려가는 정비 통로입니다. 블록 벽 사이로 톱니와 태엽을 앞뒤로 겹쳐 배치했습니다. 경사를 내려가며 금속 장치가 점점 가까이 보이고, 통로 끝에서 승강기에 도착합니다.</p></div>
+          </article>
+
+          <article class="lb-scene">
+            <figure><img src="assets/work/ludibrium-3d/s_machine-room.jpg" width="1200" height="675" loading="lazy" alt="양쪽 철골 안에 기어와 시계추가 있고 가운데 문이 있는 어두운 기계실"></figure>
+            <div><span class="no">04</span><h4>심층 기계실</h4><p>시계탑 아래에서 시계를 움직이는 장치들이 모인 방입니다. 시선을 위로 들면 철골 사이에 시계추가 보이고, 맞물린 톱니는 크기에 따라 다른 속도로 서로 반대 방향으로 돕니다. 방 가운데의 문은 바깥으로 이어집니다.</p></div>
+          </article>
+
+          <article class="lb-scene">
+            <figure><img src="assets/work/ludibrium-3d/s_clock-gate.jpg" width="1200" height="675" loading="lazy" alt="3층 기단과 계단 위에 거대한 시계가 달린 최하층 입구"></figure>
+            <div><span class="no">05</span><h4>시계탑 최하층</h4><p>기계실을 나오면 성운을 배경으로 전등이 늘어선 길이 보입니다. 길 끝의 계단 위에 큰 시계를 두고, 시계 바로 아래에 통과할 수 있는 문을 만들었습니다. 영상은 이 입구에 도착하며 끝납니다.</p></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="cs" id="process">
+        <h2><em>04</em>Process</h2>
+        <div class="sp-body">
+          <h3 class="sp-big">모델을 만들고, 눈높이에서 다시 확인했습니다</h3>
+
+          <h4>시계탑과 로보토이 모델링</h4>
+          <div class="lb-feat">
+            <figure><video data-loop src="assets/work/ludibrium-3d/turntable.mp4" poster="assets/work/ludibrium-3d/turntable_poster.jpg" muted loop playsinline preload="none" aria-label="시계탑 모델이 회전하며 와이어프레임, 흰색 클레이, 컬러 렌더로 바뀌는 영상"></video></figure>
+            <p>시계탑의 아치형 문과 태엽 손잡이, 로보토이의 각 부품을 Blender에서 만들었습니다. 함께 실은 영상에서 시계탑이 회전하며 모델의 표면을 선으로 보여주는 와이어프레임, 재질을 입히기 전의 흰색 모델, 완성된 컬러 렌더가 차례로 보입니다.</p>
+          </div>
+          <div class="lb-feat">
+            <figure><video data-loop src="assets/work/ludibrium-3d/motion.mp4" poster="assets/work/ludibrium-3d/motion_poster.jpg" muted loop playsinline preload="none" aria-label="시계탑 전경에서 시계 안쪽, 로보토이 조립 장치로 이어지는 약 30초 분량의 모션그래픽 영상"></video></figure>
+            <p>시계탑과 로보토이로 만든 약 30초 분량의 모션그래픽입니다. 카메라가 시계판 안으로 들어가면 장난감 로봇을 만드는 조립 장치가 나옵니다. 이 영상에서 만든 장치를 여러 대 배치해 공장 장면으로 이어갔습니다.</p>
+          </div>
+
+          <h4>색을 입히기 전에 형태 확인</h4>
+          <div class="lb-feat">
+            <figure><video data-loop src="assets/work/ludibrium-3d/sweep.mp4" poster="assets/work/ludibrium-3d/sweep_poster.jpg" muted loop playsinline preload="none" aria-label="구역별 흰색 클레이 렌더가 같은 카메라의 컬러 렌더로 바뀌는 영상"></video></figure>
+            <p>먼저 색과 재질을 빼고 흰색으로 렌더했습니다. 눈높이에서 봤을 때 소품이 겹쳐 보이거나 그림자에 가려 형태가 잘 안 보이는 곳의 간격과 벽 두께를 손봤습니다. 함께 실은 영상에서는 같은 시점의 흰색 렌더와 재질을 입힌 결과를 차례로 볼 수 있습니다.</p>
+          </div>
+
+          <h4>시계탑 아래층 입구 수정</h4>
+          <p>정면에서 보던 시계탑 입구를 3D로 만들고 옆에서 보니 벽이 얇아 보였습니다. 기단과 계단의 비율부터 손본 뒤, 시계판 아래의 문을 벽과 연결했습니다. 마지막으로 뒤쪽에 배관과 크랭크를 넣어 옆과 뒤에서도 구조가 이어지게 했습니다.</p>
+          <div class="lb-gate">
+            <figure><img src="assets/work/ludibrium-3d/g1_v5.jpg" width="960" height="720" loading="lazy" alt="첫 번째 입구 모델. 좁은 문과 긴 계단"><figcaption><b>1차</b>좁은 문과 긴 계단</figcaption></figure>
+            <figure><img src="assets/work/ludibrium-3d/g2_v6.jpg" width="960" height="720" loading="lazy" alt="두 번째 입구 모델. 시계 아래 파란 판과 3층 기단"><figcaption><b>2차</b>벽 폭과 기단의 비율 조정</figcaption></figure>
+            <figure><img src="assets/work/ludibrium-3d/g3_v8.jpg" width="960" height="720" loading="lazy" alt="세 번째 입구 모델. 둥근 시계판 아래 사각형 문이 벽으로 이어지는 입구"><figcaption><b>3차</b>시계판 아래 문과 곡면 벽 연결</figcaption></figure>
+            <figure><img src="assets/work/ludibrium-3d/g4_v9.jpg" width="960" height="720" loading="lazy" alt="네 번째 입구 모델. 시계 중심 고정부와 뒤쪽 배관"><figcaption><b>4차</b>시계판 고정부와 뒤쪽 기계 장치 추가</figcaption></figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="cs" id="vr">
+        <h2><em>05</em>360° VIDEO</h2>
+        <div class="sp-body">
+          <h3 class="sp-big">360도로 둘러보는 루디브리엄 · 3분 48초</h3>
+          <p>카메라는 사람 눈높이인 1.65m에서 성 광장부터 시계탑 아래층 입구까지 정해진 길을 따라갑니다. 재생을 누른 뒤 화면을 마우스나 손가락으로 끌면 원하는 방향을 볼 수 있습니다. 좌우 방향키나 화면 아래 버튼으로 재생 위치를 5초씩 옮길 수 있습니다.</p>
+          <div class="lb-360" data-walkthrough>
+            <img src="assets/work/ludibrium-3d/hero.jpg" width="1920" height="1080" alt="360도 영상의 출발 지점인 루디브리엄 성 광장">
+            <canvas tabindex="0" aria-label="360도 영상. 화면을 끌어서 시점을 바꾸고 좌우 방향키로 재생 위치를 5초씩 이동합니다." hidden></canvas>
+            <video preload="none" playsinline src="assets/work/ludibrium-3d/walk360.mp4" aria-hidden="true"></video>
+            <div class="lb-idle" aria-hidden="true">
+              <svg class="l" viewBox="0 0 46 46"><path d="M28 10L15 23l13 13"/></svg>
+              <svg class="r" viewBox="0 0 46 46"><path d="M18 10l13 13-13 13"/></svg>
+              <span>화면을 끌어서 둘러보세요</span>
+            </div>
+            <span class="lb-skip l" aria-hidden="true">− 5초</span>
+            <span class="lb-skip r" aria-hidden="true">+ 5초</span>
+            <button type="button" class="hint" data-start>360도 영상 재생</button>
+          </div>
+          <div class="lb-ctrl" hidden>
+            <button type="button" data-skip="-5" aria-label="재생 위치 5초 뒤로">← 5초</button>
+            <button type="button" data-play>재생</button>
+            <button type="button" data-skip="5" aria-label="재생 위치 5초 앞으로">5초 →</button>
+            <input type="range" min="0" max="228.1" step="0.1" value="0" aria-label="영상 재생 위치">
+            <span class="t" aria-hidden="true">0:00 / 3:48</span>
+            <button type="button" data-center>정면 보기</button>
+          </div>
+          <div class="lb-ch" role="group" aria-label="영상 재생 구간">
+            <button type="button" data-seek="0"><b>0:00</b>루디브리엄 성</button>
+            <button type="button" data-seek="38.8"><b>0:39</b>로보토이 공장</button>
+            <button type="button" data-seek="65.4"><b>1:05</b>시간의 길</button>
+            <button type="button" data-seek="83"><b>1:23</b>기계실·아래층 입구</button>
+          </div>
+          <p class="lb-status" role="status" hidden></p>
+          <table class="wu-tbl">
+            <tbody>
+              <tr><th scope="row">영상 사양</th><td>Blender Cycles 360도 카메라, 3840 × 1920, 24fps</td></tr>
+              <tr><th scope="row">카메라 이동 거리</th><td>3D 공간 기준 약 340m</td></tr>
+              <tr><th scope="row">배경음악</th><td>성·공장 「루디브리엄」 / 하강 통로부터 「시간의 통로」</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="cs" id="role">
+        <h2><em>06</em>Role · AI</h2>
+        <div class="sp-body">
+          <h3 class="sp-big">직접 만든 부분과 Codex를 쓴 부분</h3>
+          <div class="lb-three">
+            <div>
+              <svg viewBox="0 0 26 26" aria-hidden="true"><path d="M13 3l9 5v10l-9 5-9-5V8z"/><path d="M4 8l9 5 9-5M13 13v10"/></svg>
+              <b>직접 제작과 설계</b><p>공간의 설정과 이동 순서를 정했습니다. 시계탑, 로보토이, 조립 장치를 모델링하고 약 30초 분량의 모션그래픽을 제작했습니다. 결과물을 볼 때마다 어떤 부분을 고칠지 결정했습니다.</p>
+            </div>
+            <div>
+              <svg viewBox="0 0 26 26" aria-hidden="true"><path d="M9 7l-6 6 6 6M17 7l6 6-6 6M15 4l-4 18"/></svg>
+              <b>Codex를 활용한 작업</b><p>시계탑 주변에 공간을 넓히고 오브젝트를 배치할 때 Codex로 Blender Python 스크립트를 작성했습니다. 재질과 조명, 기계 움직임, 카메라 경로도 스크립트로 수정했습니다.</p>
+            </div>
+            <div>
+              <svg viewBox="0 0 26 26" aria-hidden="true"><rect x="3" y="5" width="20" height="16"/><path d="M3 17l6-5 5 4 3-2 6 5"/><circle cx="17" cy="10" r="1.8"/></svg>
+              <b>사용한 외부 자료</b><p>하늘 HDRI는 Poly Haven(CC0), 성운 배경은 Space Spheremaps 자료를 사용했습니다. 음악과 게임 화면은 넥슨의 메이플스토리에서 가져왔습니다.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cs" id="review">
+        <h2><em>07</em>Review</h2>
+        <div class="sp-body">
+          <h3 class="sp-big">눈높이와 360도 시점에서 발견한 문제</h3>
+          <p>눈높이에서 광장을 보니 소품을 추가해도 공간이 넓어 보이지 않았습니다. 그래서 통로 폭과 주변 건물의 비율을 함께 조정했습니다. 시계탑 입구는 옆에서 봤을 때도 벽의 두께가 읽히도록 곡면과 뒤쪽 배관을 더했습니다.</p>
+          <p>360도 영상에서는 화면을 돌리면 카메라 뒤와 위도 보입니다. 앞쪽 장면만 담는 편집 영상에서는 비워 두었던 뒤쪽과 천장까지 모델링했습니다.</p>
+        </div>
+      </section>
+
+      <nav class="p-nav" aria-label="다른 프로젝트">
+        <a href="my-depth/"><small>이전 프로젝트</small>MY DEPTH</a>
+        <a href="project.html?id=ludibrium"><small>다음 프로젝트</small>LUDIBRIUM WEB</a>
+      </nav>
+    </main>
+    <script src="assets/js/data.js?v=1214a"></script>
+    <script src="assets/js/main.js?v=1210b"></script>
+    <script src="assets/js/weatherup.js?v=1209a"></script>
+    <script src="assets/js/ludibrium-360.js?v=1214c"></script>
+  </body>
+</html>
