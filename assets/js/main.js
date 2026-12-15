@@ -228,6 +228,10 @@
 
   /* ═══════════ FOOTER: 파티클 호버 배경 ═══════════ */
   function footer() {
+    // 전화번호 칸은 푸터 캔버스와 상관없이 채운다 (푸터 삭제 뒤 비어 보이던 문제)
+    document.querySelectorAll("[data-phone]").forEach(function (ph) {
+      ph.innerHTML = PF.phone ? '<a href="tel:' + esc(PF.phone) + '">' + esc(PF.phone) + "</a>" : val("");
+    });
     var cv = document.querySelector(".ft canvas");
     if (!cv) return;
     var ctx = cv.getContext("2d"), dpr = Math.min(window.devicePixelRatio || 1, 2), W, H, pts = [], rot = 0, visible = false, mx = -9999, my = -9999;
@@ -277,9 +281,6 @@
     build(); draw();
     var rt; window.addEventListener("resize", function () { clearTimeout(rt); rt = setTimeout(build, 200); });
 
-    document.querySelectorAll("[data-phone]").forEach(function (ph) {
-      ph.innerHTML = PF.phone ? '<a href="tel:' + esc(PF.phone) + '">' + esc(PF.phone) + "</a>" : val("");
-    });
   }
 
   /* ═══════════ PROJECTS: 코어 / 전체 ═══════════ */
