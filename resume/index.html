@@ -20,6 +20,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;500;600;700&family=Poppins:wght@600&display=swap" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" />
+    <link rel="stylesheet" href="../assets/css/doc-v3.css?v=1215" />
     <link rel="stylesheet" href="../assets/css/style.css?v=1202c" />
   </head>
   <body class="page-doc">
@@ -33,79 +35,87 @@
       <div class="doc-bar wrap">
         <div><p class="eyebrow red"><span class="dot"></span>RESUME</p><h2>이력서</h2></div>
         <div class="doc-btns">
-          <a class="btn-red" href="../assets/docs/YU_GISANG_resume.pdf" download>PDF 다운로드 ↓</a>
+          <a class="btn-red" href="../assets/docs/YU_GISANG_resume.pdf?v=1215" download>PDF 다운로드 ↓</a>
           <a class="btn-line" href="../letter/">자기소개서 →</a>
           <a class="btn-line" href="../resume.html#download">← 이력 페이지</a>
         </div>
       </div>
 
-      <article class="paper rs" aria-label="이력서">
-        <header class="rs-top">
-          <img class="rs-ph" src="../assets/img/profile.jpg" alt="유기상 증명사진" />
-          <div class="rs-id">
-            <p class="rs-en">YU GISANG · INTERACTIVE CONTENT DEVELOPER</p>
-            <h1>아이디어를 반응하는 콘텐츠로<br />만드는 <b>유기상</b>입니다</h1>
-            <dl class="rs-ct">
-              <dt>e-mail</dt><dd><a href="mailto:yu2647@gmail.com">yu2647@gmail.com</a></dd>
-              <dt>phone</dt><dd>010-7355-2647</dd>
-              <dt>github</dt><dd><a href="https://github.com/GISANGYU">github.com/GISANGYU</a></dd>
-              <dt>portfolio</dt><dd><a href="https://gisangyu.github.io/portfolio_2026/">gisangyu.github.io/portfolio_2026</a></dd>
-            </dl>
-          </div>
-        </header>
+      <article class="paper v3" aria-label="이력서">
+  <aside class="rail">
+    <img src="../assets/img/profile.jpg" alt="유기상 증명사진" />
+    <div class="who">
+      <strong>유기상</strong>
+      <span class="en">YU GISANG</span>
+      <span class="role">Interactive Content Developer</span>
+    </div>
 
-        <section class="rs-sec">
-          <h2>학력 · 교육</h2>
-          <ul>
-            <li><span>계원예술대학교 디지털미디어디자인과</span><time>2025.03~2027.02</time></li>
-            <li><span>모바일 UI/UX &amp; Java 기반 웹 프레임워크 개발 과정 수료</span><time>2023.06~2024.02</time></li>
-            <li><span>육군 만기전역</span><time>2020.07~2022.01</time></li>
-            <li><span>인천디자인고등학교 시각디자인과</span><time>2016.03~2019.02 졸업</time></li>
-          </ul>
-        </section>
+    <section class="contact">
+      <h2>Contact</h2>
+      <p>yu2647@gmail.com<br />010. 7355. 2647<br />
+        <a href="https://gisangyu.com/">gisangyu.com</a><br />
+        <a href="https://github.com/GISANGYU">github.com/GISANGYU</a></p>
+    </section>
 
-        <section class="rs-sec">
-          <h2>활동</h2>
-          <ul>
-            <li><span>디지털미디어디자인과 학회장 · 졸업준비위원회 총괄</span><time>2026</time></li>
-            <li><span>졸업작품 팀 SNOOZE 개발 총괄 · 〈LIMEN〉 프로젝션 맵핑 인터랙션 전시</span><time>2026</time></li>
-            <li><span>PRISM 2026 실감미디어 융합창업팀 · 프론트엔드 개발 (COSS 창업 트랙)</span><time>2026.09~</time></li>
-            <li><span>프로그래밍 윈터클래스 교안 제작 · 학과 후배 웹 멘토링</span><time>2025.12~2026</time></li>
-          </ul>
-        </section>
+    <section>
+      <h2>Tools &amp; Skills</h2>
+      <div class="sk"><span class="k">Frontend</span><b>HTML/CSS, JavaScript, jQuery, React, Three.js</b><p>반응형 웹 퍼블리싱<br />컴포넌트 단위 UI 개발<br />3D 웹 인터랙션</p></div>
+      <div class="sk"><span class="k">Backend &amp; Deploy</span><b>Supabase, Vercel, GitHub Pages</b><p>DB 연동 · 로그인 기능 구현<br />웹 서비스 배포 · 운영</p></div>
+      <div class="sk"><span class="k">Interactive</span><b>Unity, Unreal Engine, Kinect v2</b><p>게임 로직 구현<br />센서 기반 관객 추적 · 4면 프로젝션 출력</p></div>
+      <div class="sk"><span class="k">Design</span><b>Figma, Photoshop, Illustrator, Blender</b><p>UI 디자인 · 그래픽 리소스 제작<br />3D 모델링</p></div>
+    </section>
 
-        <section class="rs-sec">
-          <h2>주요 프로젝트</h2>
-          <ul class="rs-pj">
-            <li><b>LIMEN</b><span>4면 프로젝션 맵핑 인터랙션 전시</span><em>Unreal · Unity · Kinect v2 · MadMapper</em><time>2026</time></li>
-            <li><b>SMILE PIZZA</b><span>Unity 2D · 3D 미니게임 2종 (1인)</span><em>Unity · C# · Photoshop</em><time>2026</time></li>
-            <li><b>LUDIBRIUM</b><span>3D 인터랙티브 웹</span><em>Three.js · Blender</em><time>2026</time></li>
-            <li><b>CHROMA</b><span>컬러 트렌드 브랜드 웹 (1인)</span><em>jQuery · TweenMax</em><time>2023</time></li>
-            <li><b>WEATHERUP</b><span>날씨 기반 추천 웹 서비스 (1인)</span><em>React · Supabase · PWA</em><time>2026</time></li>
-            <li><b>INSIDE GISANG</b><span>감정 캐릭터 자기소개 웹 (1인)</span><em>JavaScript · Matter.js</em><time>2025</time></li>
-          </ul>
-        </section>
+    <section class="bottom lic">
+      <h2>License</h2>
+      <b>웹디자인기능사</b><b>전자출판기능사</b><b>컴퓨터그래픽스운용기능사</b><p>국가기술자격 · 한국산업인력공단</p>
+      <b>GTQ 그래픽기술자격 1급</b><b>GTQi 그래픽기술자격 일러스트 1급</b><p>한국생산성본부</p>
+    </section>
+  </aside>
 
-        <section class="rs-sec rs-sk">
-          <h2>기술 <small>주요</small></h2>
-          <ul>
-            <li><span class="pills"><i>Unity</i><i>C#</i></span><span>센서 입력을 받는 인터랙션과 2D 게임을 제작할 수 있습니다.</span></li>
-            <li><span class="pills"><i>Kinect v2</i><i>MadMapper</i><i>Spout</i></span><span>바디 트래킹 입력과 프로젝션 맵핑 출력을 연결할 수 있습니다.</span></li>
-            <li><span class="pills"><i>HTML</i><i>CSS</i><i>JavaScript</i></span><span>스크롤 · 드래그 · 물리 반응 인터랙션 웹을 구현할 수 있습니다.</span></li>
-            <li><span class="pills"><i>React</i><i>Supabase</i></span><span>상태 관리와 데이터베이스가 있는 웹앱을 만들고 배포할 수 있습니다.</span></li>
-          </ul>
-          <h2>기술 <small>보조</small></h2>
-          <ul>
-            <li><span class="pills"><i>TouchDesigner</i><i>Three.js</i><i>Blender</i></span><span>실시간 비주얼과 3D 장면을 구성할 수 있습니다.</span></li>
-            <li><span class="pills"><i>Photoshop</i><i>Illustrator</i><i>Figma</i><i>After Effects</i></span><span>UI · 게임 그래픽 · 모션그래픽을 직접 만들 수 있습니다.</span></li>
-          </ul>
-        </section>
+  <div class="body">
+    <p class="doc">RESUME</p>
+    <div class="intro">
+      <p class="lead">아이디어를 사람의 행동에 반응하는<br />콘텐츠로 만드는 인터랙티브 개발자</p>
+      <p class="t">시각디자인에서 출발해 영상, 3D, 웹을 거쳐 개발에 자리 잡았습니다. 웹, 게임, 전시 공간처럼 매체가 달라도 사용자의 움직임에 화면이 반응하는 순간을 만드는 데 집중합니다. 작업 전에 생길 수 있는 변수를 먼저 정리하고, 실제 기기와 사용자 앞에서 확인한 뒤 완성합니다.</p>
+    </div>
 
-        <section class="rs-sec">
-          <h2>자격</h2>
-          <p class="rs-lc">웹디자인기능사 · 전자출판기능사 · 컴퓨터그래픽스운용기능사 · GTQ · GTQ-i</p>
-        </section>
-      </article>
+    <div class="sec">
+      <h2>Education</h2>
+      <div>
+        <div class="it"><div class="top"><b>계원예술대학교</b><time>2025. 03 – 2027. 02</time></div><p>디지털미디어디자인과 · 프로그래밍 세부전공<br />학점 평균 4.38 / 4.50</p></div>
+        <div class="it"><div class="top"><b>모바일 UI/UX &amp; Java 기반 웹 프레임워크 개발 과정 수료</b><time>2023. 06 – 2024. 02</time></div><p>HTML/CSS 퍼블리싱 · JavaScript/jQuery · 반응형 모바일 UI · React 컴포넌트 개발</p></div>
+        <div class="it"><div class="top"><b>인천디자인고등학교 졸업</b><time>2019. 02</time></div><p>시각디자인과</p></div>
+      </div>
+    </div>
+
+    <div class="sec">
+      <h2>Experience</h2>
+      <div>
+        <div class="it"><div class="top"><b>졸업작품 학과 우수상</b><time>2026. 11</time></div><p>팀 프로젝트 〈LIMEN〉 개발<br />4면 프로젝션 맵핑 인터랙션 전시</p></div>
+        <div class="it"><div class="top"><b>학과 우수작 연합 PT 10회 선정</b><time>2025 – 2026</time></div><p>2026-2 포트폴리오제작<br />2026-1 디지털콘텐츠제작 · 유니티프로그래밍 · 프론트엔드개발<br />2025-2 콘텐츠기획 · 3D모션그래픽스 · 웹퍼블리싱<br />2025-1 기획기초 · 실감미디어기초 · 영상기초</p></div>
+        <div class="it"><div class="top"><b>PRISM 2026 실감미디어 융합창업팀</b><time>2026. 09 –</time></div><p>프론트엔드 개발 · COSS 창업 트랙</p></div>
+        <div class="it"><div class="top"><b>프로그래밍 윈터클래스</b><time>2025. 12 – 2026</time></div><p>교안 제작, 학과 후배 웹 멘토링</p></div>
+      </div>
+    </div>
+
+    <div class="sec">
+      <h2>Campus<br />Activities</h2>
+      <div>
+        <div class="it"><div class="top"><b>졸업준비위원장</b><time>2026. 07 – 12</time></div><p>2026 디지털미디어디자인과 졸업전시 총괄<br />위원회 예산 관리 웹 제작</p></div>
+        <div class="it"><div class="top"><b>디지털미디어디자인과 학회장</b><time>2026. 01 – 12</time></div><p>1년간 학회 운영 총괄<br />신입생 OT · 학과생활 · 툴 멘토링 운영</p></div>
+        <div class="it"><div class="top"><b>1학년 반대표</b><time>2025. 09 – 12</time></div><p>학과 행사 진행, 동기 대상 툴 멘토링</p></div>
+      </div>
+    </div>
+
+    <div class="sec">
+      <h2>Career</h2>
+      <div>
+        <div class="it"><div class="top"><b>이랜드월드 MIXXO</b><time>2022. 01 – 2023. 06</time></div><p>매장 근무, 고객 응대와 시즌 디스플레이</p></div>
+        <div class="it"><div class="top"><b>육군 병장 만기전역</b><time>2020. 07 – 2022. 01</time></div><p>국군정보사령부</p></div>
+      </div>
+    </div>
+  </div>
+</article>
     </main>
 
     <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
