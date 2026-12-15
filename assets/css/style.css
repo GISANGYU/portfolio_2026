@@ -147,7 +147,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .wcard .ko { color: var(--mut); font-size: 15px; margin-top: 8px; }
 .wcard .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 18px; }
 .chip { font-family: var(--ui); font-size: 12.5px; border: 1px solid #2e2f36; border-radius: 4px; padding: 3px 10px; color: #c9c9ce; }
-.chip.ai { border-color: rgba(229,35,43,0.5); color: var(--red2); }
+.chip.ai { border-color: #3a3b42; color: #9a9aa2; }
 .chip.nonai { border-color: #d8d8dc; background: #f2f2f4; color: #0b0b0d; font-weight: 700; letter-spacing: 0.04em; }
 .p-ai { margin-top: 14px; display: flex; gap: 6px; }
 .row .nm .chip { font-size: 11px; padding: 1px 7px; vertical-align: 2px; }
@@ -451,3 +451,12 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
   .wcard { opacity: 1; transform: none; }
 }
+
+/* 12.15 최종 정리 */
+@media (max-width: 760px) { .hero-meta { top: 128px; } }
+details.fold-more { margin: 8px 0 24px; }
+details.fold-more > summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; padding: 13px 22px; border: 1px solid rgba(128,128,128,0.5); border-radius: 999px; font-size: 14px; font-weight: 600; color: inherit; margin: 8px 0 32px; }
+details.fold-more > summary::-webkit-details-marker { display: none; }
+details.fold-more > summary::after { content: "↓"; }
+details.fold-more[open] > summary::after { content: "↑"; }
+details.fold-more > summary:hover { border-color: var(--red); color: var(--red2); }
