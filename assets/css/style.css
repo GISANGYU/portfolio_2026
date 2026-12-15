@@ -163,7 +163,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 
 /* ═════════════ WALL (전체 작업 카드 벽) ═════════════ */
 .wall { position: relative; background: #0b0c10; padding: 40px 0 160px; overflow: hidden; }
-.wall-view { perspective: 1400px; height: 640px; position: relative; }
+.wall-view { perspective: 1400px; height: 640px; position: relative; overflow: hidden; isolation: isolate; }
 .wall-plane { position: absolute; left: 50%; top: 0; width: 160%; transform: translateX(-50%) rotateX(32deg) rotateZ(-8deg) skewX(8deg); transform-style: preserve-3d; transform-origin: 50% 0; }
 .wall-row { display: flex; gap: 18px; margin-bottom: 18px; width: max-content; will-change: transform; }
 .wall-card { position: relative; width: 300px; aspect-ratio: 16 / 10; flex: none; overflow: hidden; border-radius: 10px; background: #15161a; }
@@ -171,7 +171,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .wall-card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.75), transparent 55%); }
 .wall-card span { position: absolute; z-index: 1; left: 14px; right: 14px; bottom: 10px; display: flex; justify-content: space-between; font-size: 13px; font-weight: 600; }
 .wall-card span small { color: var(--mut); font-weight: 400; }
-.wall-fade { position: absolute; inset: 0; pointer-events: none; background: linear-gradient(to bottom, #0b0c10 0%, transparent 18%, transparent 55%, #0b0c10 92%); }
+.wall-plane { z-index: 0; }
+.wall-fade { position: absolute; inset: 0; z-index: 2; pointer-events: none; transform: translateZ(0); background: linear-gradient(to bottom, #0b0c10 0%, transparent 18%, transparent 55%, #0b0c10 92%), linear-gradient(to right, #0b0c10 0%, transparent 8%, transparent 92%, #0b0c10 100%); }
 .wall-cta { position: relative; z-index: 3; display: flex; justify-content: center; margin-top: -120px; }
 .btn-red { display: inline-flex; align-items: center; gap: 14px; background: var(--red); color: #fff; border-radius: 999px; padding: 18px 30px;
   font-family: var(--ui); font-weight: 700; font-size: 15px; letter-spacing: 0.04em; transition: background 0.2s, transform 0.2s; }
