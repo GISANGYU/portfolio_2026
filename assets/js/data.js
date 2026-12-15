@@ -669,3 +669,6 @@ window.CAPS = [
   { id: "design", ko: "그래픽 · 모션", en: "GRAPHIC · MOTION", desc: "UI · 게임 소스 · 영상 그래픽을 직접 만듭니다.", tools: ["Photoshop", "Illustrator", "Figma", "After Effects", "Premiere Pro"], projects: ["smilepizza", "chroma", "ludibrium-3d"],
     points: ["시각디자인 전공 · 디자인 국가자격 3종", "게임 캐릭터 · 배경 · UI 소스 직접 제작"] },
 ];
+
+/* ALL PROJECTS 목록 순서 (12.16) */
+window.ALL_ORDER = ["snooze-limen", "chroma", "weatherup", "smilepizza", "inside-gisang", "my-depth", "ludibrium-3d", "windup-town", "limen-web", "snooze-archive", "filtered"];

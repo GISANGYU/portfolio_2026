@@ -291,7 +291,8 @@
     document.querySelectorAll("[data-n-all]").forEach(function (el) { el.textContent = pad(P.length); });
 
     var tb = document.querySelector("[data-rows]"), pv = document.querySelector(".preview"), pvi = pv.querySelector("img"), rows = "";
-    P.forEach(function (p, i) {
+    var ord = window.ALL_ORDER || [], rank = function (p) { var k = ord.indexOf(p.id); return k < 0 ? ord.length + P.indexOf(p) : k; };
+    P.slice().sort(function (a, b) { return rank(a) - rank(b); }).forEach(function (p, i) {
       rows += '<tr class="row" data-cat="' + esc(p.cat) + '" data-href="' + href(p) + '" data-thumb="' + esc(p.thumb || p.kv || "") + '">' +
         '<td class="no">' + pad(i + 1) + '</td><td class="nm"><a href="' + href(p) + '"><b>' + esc(p.title) + "</b></a> " + aiChip(p) + "<small>" + esc(p.titleKo || p.summary || "") + "</small></td>" +
         '<td class="hide-m">' + esc(CATS[p.cat] || "") + '</td><td class="hide-m">' + esc(year(p)) + '</td><td class="hide-m">' +
