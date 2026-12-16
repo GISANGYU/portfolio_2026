@@ -5660,3 +5660,24 @@ button { font: inherit; border: 0; background: none; cursor: pointer; color: inh
   .prop.pen { display: none; }
   .mobile { width: 64px; height: 104px; }
 }
+
+/* ─────────────── 인트로 내레이션 ─────────────── */
+.intro{ position:fixed; inset:0; z-index:9999; display:flex; flex-direction:column; align-items:center; justify-content:center;
+  background:radial-gradient(70% 70% at 50% 42%, #1c1b18, #0b0b0a); color:var(--paper-light);
+  transition:opacity .7s ease; }
+.intro.is-out{ opacity:0; pointer-events:none; }
+.intro-text{ max-width:700px; padding:0 32px; font-family:var(--font); font-size:19px; font-weight:500; line-height:2.05;
+  letter-spacing:-0.01em; color:#e9e2cd; }
+.intro-text .ln{ opacity:0; animation:introUp .8s var(--ease) forwards; }
+.intro-text .ln.blank-ln{ height:.9em; }
+.intro-text.is-done .ln{ animation:none; opacity:1; }
+.intro-text .em{ color:#e2553a; font-weight:700; }
+@keyframes introUp{ from{ opacity:0; transform:translateY(8px); } to{ opacity:1; transform:none; } }
+.intro-next{ margin-top:34px; font-family:var(--font); font-size:15px; font-weight:700; letter-spacing:.12em;
+  background:var(--paper-card); color:var(--ink); border:2px solid var(--paper-card); padding:12px 32px; cursor:pointer;
+  animation:introUp .6s var(--ease) forwards; transition:background var(--t-fast), color var(--t-fast); }
+.intro-next:hover{ background:transparent; color:var(--paper-card); }
+.intro-skip{ position:absolute; right:28px; bottom:24px; background:none; border:0; color:#8a8480; font-family:var(--font);
+  font-size:13px; letter-spacing:.08em; cursor:pointer; text-decoration:underline; text-underline-offset:4px; }
+.intro-skip:hover{ color:#e9e2cd; }
+.intro [hidden]{ display:none; }

@@ -401,7 +401,10 @@
     }
   }
 
+  const DEV_KEYS = /[?&]dev=1/.test(location.search);   // 디버그 단축키는 ?dev=1에서만
+
   document.addEventListener('keydown', (e) => {
+    if (!DEV_KEYS) return;
     if (e.key === '`' || e.key === '~') {
       if (!els.devPanel) return;
       els.devPanel.hidden = !els.devPanel.hidden;
@@ -644,7 +647,7 @@
         ? '추적 중 — 내일 결과'
         : overBudget
           ? '슬롯 부족'
-          : '자세히 읽고 결정 →';
+          : '자세히 읽고 결정';
 
       const displayLabel = card.cardLabel || method.label;
       article.innerHTML = `
@@ -4060,6 +4063,8 @@
       return;
     }
     if (state.todaysCards.length === 0) generateTodaysCards();
+    const cardHead = els.cardOverlay.querySelector('.overlay-h');
+    if (cardHead) cardHead.textContent = `오늘의 정보 · ${DAYS_KO[state.dayOfWeek - 1]} · ${state.timeLabel}`;
     openOverlay(els.cardOverlay);
     refreshRecaseButton();   // 월요일 + 추적 전이면 "다시 고르기" 버튼 노출
     showTutorial('phone');
@@ -5429,14 +5434,14 @@
 
   // 데모: 0 키 — 현재 게이지/기록 기반으로 강제 엔딩 이벤트 트리거
   document.addEventListener('keydown', (e) => {
-    if (e.key !== '0') return;
+    if (!DEV_KEYS || e.key !== '0') return;
     const top = pickTopEvent(calculateEventMatchScores())
              || Object.keys(DATA.endingEvents)[0];
     if (top) triggerEndingEvent(top);
   });
 
   document.addEventListener('keydown', (e) => {
-    const preset = PRESETS[e.key];
+    const preset = DEV_KEYS ? PRESETS[e.key] : null;
     if (!preset) return;
 
     state.conscienceTier  = preset.conscienceTier;
@@ -5470,6 +5475,59 @@
   // ─────────────────────────────────────────────
   //  Init
   // ─────────────────────────────────────────────
+  // ─────────────────────────────────────────────
+  //  Intro — 한 줄씩 떠오르는 내레이션, 끝나면 게시판
+  // ─────────────────────────────────────────────
+  const INTRO_LINES = [
+    '월요일 아침 9시 42분. 출근 첫날.',
+    '직원 몇 명 안 되는 인터넷 매체, 그 책상 하나가 내 자리다.',
+    '',
+    '여기서 기사는 조회수로 값이 매겨진다. 조회수가 곧 월급이다.',
+    '매주 사무실 임대료와 아내에게 보내는 생활비가 잔고에서 빠져나간다.',
+    '오늘 아침에도 딸이 문자를 보냈다. "아빠 잘 다녀와요!"',
+    '',
+    '마감은 매주 금요일, 기사 한 편.',
+    '월요일부터 목요일까지 하루 다섯 번, 발로 뛰어 단서를 모은다.',
+    '단서가 모자라면 빈칸은 지어내서 채울 수 있다.',
+    '',
+    '지어낸 기사는 잘 팔린다.',
+    '들키기 전까지는.',
+    '',
+    '게시판에 이번 주 사건이 붙었다.',
+  ];
+  const INTRO_EM = /금요일|지어내서|들키기 전까지는/;
+
+  function playIntro(done) {
+    const root = document.getElementById('intro');
+    const box = document.getElementById('introText');
+    const next = document.getElementById('introNext');
+    const skip = document.getElementById('introSkip');
+    if (!root || !box) { done(); return; }
+    let delay = 0.4, timer;
+    INTRO_LINES.forEach((line) => {
+      const div = document.createElement('div');
+      if (line === '') div.className = 'ln blank-ln';
+      else {
+        div.className = 'ln';
+        div.innerHTML = line.replace(INTRO_EM, (m) => `<span class="em">${m}</span>`);
+      }
+      div.style.animationDelay = delay + 's';
+      box.appendChild(div);
+      delay += line === '' ? 0.25 : 0.75;
+    });
+    const showNext = () => { next.hidden = false; skip.hidden = true; };
+    timer = setTimeout(showNext, (delay + 0.3) * 1000);
+    let closed = false;
+    const close = () => {
+      if (closed) return; closed = true;
+      clearTimeout(timer);
+      root.classList.add('is-out');
+      setTimeout(() => { root.remove(); done(); }, 700);
+    };
+    skip.addEventListener('click', () => { box.classList.add('is-done'); showNext(); });
+    next.addEventListener('click', close);
+  }
+
   function init() {
     Audio.init();
     initSettingsPanel();
@@ -5483,7 +5541,7 @@
 
     // 첫 게임 시작 — 월요일 게시판 자동 표시 (잠시 지연 후)
     if (state.dayOfWeek === 1 && !state.weeklyCasePicked) {
-      setTimeout(() => showBulletinBoard(), 500);
+      playIntro(() => setTimeout(() => showBulletinBoard(), 400));
     }
 
     console.log(
@@ -5491,7 +5549,7 @@
       'font: 700 16px Pretendard; color: #0e0e0e; background: #f4ecd8; padding: 4px 10px;'
     );
     console.log(
-      '%c` → DEV 패널 / ↑↓ 양심±10 / ←→ 재력±200 / +- 신뢰±10 / 1~5 → 프리셋 / 0 → 엔딩 이벤트 / END DAY → 다음날',
+      '%c?dev=1 · ` → DEV 패널 / ↑↓ 양심±10 / ←→ 재력±200 / +- 신뢰±10 / 1~5 → 프리셋 / 0 → 엔딩 이벤트 / END DAY → 다음날',
       'color: #5a5a5a; font-style: italic; font-size: 11px;'
     );
     console.log(

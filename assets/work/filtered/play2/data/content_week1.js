@@ -7,7 +7,7 @@
     {
       "id": "ev_idol_dating",
       "weekIndex": 1,
-      "title": "차은우 · 카리나 연애설",
+      "title": "아이돌 ○○ · ○○ 연애설",
       "category": "entertainment",
       "potentialViews": "large",
       "lifespanDays": 4,
